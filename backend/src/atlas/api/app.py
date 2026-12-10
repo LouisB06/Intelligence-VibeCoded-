@@ -25,6 +25,7 @@ from atlas.api.routers import (
     graph,
     health,
     ingest,
+    investigations,
     observatory,
     ontology,
     resolution,
@@ -181,6 +182,7 @@ def create_app(settings: Settings | None = None, engine: Engine | None = None) -
         collect.router,
         graph.router,
         discovery.router,
+        investigations.router,
     ):
         app.include_router(r, prefix=API_PREFIX)
     return app
