@@ -1,18 +1,20 @@
 import { useState } from "react";
-import { NotImplemented } from "../components/NotImplemented";
+import { IngestPanel } from "../components/IngestPanel";
+import { ResolutionPanel } from "../components/ResolutionPanel";
 import { Empty, Panel } from "../components/Panel";
 import { useSystem } from "../stores/system";
 
 export function DataOps() {
   const ontology = useSystem((s) => s.ontology);
   const [sel, setSel] = useState<string | null>(null);
+  const [tick, setTick] = useState(0);
   const defn = ontology?.definition;
   const selected = defn?.entity_types.find((e) => e.name === sel) ?? defn?.entity_types[0];
 
   return (
     <div className="grid gap-4 grid-cols-12 auto-rows-min">
       <header className="col-span-12"><h1 className="text-[18px]">Data Operations</h1>
-        <p className="text-fg-faint text-[12px]">Schemas are live. Sources, ingestion jobs and pipeline health arrive in Phase 2.</p></header>
+        <p className="text-fg-faint text-[12px]">Load data, watch ingestion jobs, and review entity-resolution candidates. Every figure is read from the API.</p></header>
 
       <Panel title={`Ontology schema${ontology ? ` — v${ontology.version}` : ""}`} className="col-span-7" bodyClass="p-0">
         {!defn ? <div className="p-3"><Empty>Loading…</Empty></div> : (
@@ -42,10 +44,8 @@ export function DataOps() {
           </li>))}</ul>}
       </Panel>
 
-      <div className="col-span-12"><NotImplemented title="Sources & ingestion pipeline" spec={{
-        phase: 2, summary: "Connectors, schema detection, normalisation, validation, quality scoring and provenance for CSV, JSON, XML, PDF, REST and database sources.",
-        capabilities: ["Active ingestion jobs with records processed / rejected and throughput", "Per-source status and reliability prior", "Schema detection & field normalisation preview", "Per-record quality score and rejection log"],
-        endpoints: ["POST /sources · GET /sources", "POST /ingest/jobs · GET /ingest/jobs/{id}", "GET /ingest/jobs/{id}/errors", "POST /ingest/detect-schema"], dependsOn: ["ingestion_job / raw_record tables (schema ready)"] }} /></div>
+      <IngestPanel onChange={() => setTick((t) => t + 1)} />
+      <ResolutionPanel refreshKey={tick} />
     </div>
   );
 }

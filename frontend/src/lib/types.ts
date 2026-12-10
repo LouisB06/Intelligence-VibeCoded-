@@ -18,3 +18,24 @@ export interface OntologyDoc {
 }
 export type Epistemic = "VERIFIED" | "INFERRED" | "HYPOTHESIS" | "UNKNOWN";
 export type Origin = "SOURCE" | "SYNTHETIC" | "SIMULATED";
+
+export interface Job {
+  id: string; status: "QUEUED" | "RUNNING" | "SUCCEEDED" | "FAILED" | "CANCELLED"; source: string | null; dataset: string | null; dataset_id: string;
+  records_total: number; records_accepted: number; records_rejected: number; records_duplicate: number;
+  quality_score: number | null; started_at: string | null; finished_at: string | null; duration_s: number | null;
+  throughput_rps: number | null; error_summary: string | null; created_at: string;
+}
+export interface Dataset { id: string; name: string; origin: Origin; classification: string; description: string }
+export interface EntityRef { id: string; type: string; name: string; attributes: Record<string, unknown>; origin: Origin; epistemic_status: Epistemic; dataset_id: string }
+export interface Candidate {
+  id: string; status: "PENDING" | "CONFIRMED" | "REJECTED" | "DEFERRED"; posterior: number; score: number; model_version: string;
+  a: EntityRef | null; b: EntityRef | null; summary?: string; explanation?: Explanation; decision_note: string | null;
+}
+export interface ExplField { field: string; a: string | null; b: string | null; level: number | null; label: string; m: number | null; u: number | null; weight_log2: number; effect: string }
+export interface Explanation { summary: string; fields: ExplField[]; caveats: string[]; prior: number; total_weight_log2: number; model_version: string }
+export interface ErRun { id: string; status: string; dataset_id: string; created_at: string; summary: { families: Record<string, { records: number; candidate_pairs: number; persisted: { created: number }; evaluation_vs_synthetic_truth?: { thresholds: { threshold: number; precision: number; recall_vs_all_true_pairs: number }[] } }> } | null; error: string | null }
+export interface SchemaDetection {
+  format: string; sampled_rows: number; id_candidates: string[];
+  columns: { column: string; type: string; null_rate: number; examples: string[] }[];
+  entity_type_suggestions: { entity_type: string; fields: Record<string, string>; covers_required: boolean; score: number }[];
+}
