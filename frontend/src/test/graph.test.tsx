@@ -64,12 +64,12 @@ describe("EntityGraph", () => {
 });
 
 describe("GlobalMap", () => {
-  it("plots only returned features and states that there is no basemap", async () => {
+  it("plots only returned features and says the outlines are context only", async () => {
     vi.spyOn(globalThis, "fetch").mockResolvedValue(json({ features: [
       { type: "Feature", geometry: { type: "Point", coordinates: [-0.1, 51.5] }, properties: { id: "1", name: "Port", origin: "SYNTHETIC", country: "GB" } }] }));
     render(<GlobalMap />);
     expect(await screen.findByText("1 locations plotted")).toBeInTheDocument();
-    expect(screen.getByText(/Basemap, clustering and event layers are not implemented/)).toBeInTheDocument();
+    expect(screen.getByText(/Natural Earth 1:110m \(context only\)\. Clustering and event layers are not implemented/)).toBeInTheDocument();
   });
   it("shows an honest empty state", async () => {
     vi.spyOn(globalThis, "fetch").mockResolvedValue(json({ features: [] }));
