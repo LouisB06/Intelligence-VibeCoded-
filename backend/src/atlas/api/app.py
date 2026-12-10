@@ -16,7 +16,7 @@ from sqlalchemy.orm import Session, sessionmaker
 from starlette.exceptions import HTTPException as StarletteHTTPException
 
 from atlas import __version__
-from atlas.api.routers import audit, auth, collect, entities, health, ingest, observatory, ontology, resolution
+from atlas.api.routers import audit, auth, collect, entities, graph, health, ingest, observatory, ontology, resolution
 from atlas.core.config import Settings, get_settings
 from atlas.core.errors import AtlasError
 from atlas.core.ids import new_id
@@ -167,6 +167,7 @@ def create_app(settings: Settings | None = None, engine: Engine | None = None) -
         resolution.router,
         entities.router,
         collect.router,
+        graph.router,
     ):
         app.include_router(r, prefix=API_PREFIX)
     return app

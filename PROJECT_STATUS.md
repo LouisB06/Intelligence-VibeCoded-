@@ -1,6 +1,6 @@
 # ATLAS — Project status
 
-_Last updated: end of Phase 2._  Legend: ✅ done & tested · 🟡 partial · ⬜ not started
+_Last updated: Phase 3 (graph) delivered; see its section._  Legend: ✅ done & tested · 🟡 partial · ⬜ not started
 
 ## Verification performed (Phase 1)
 | Check | Result |
@@ -83,9 +83,30 @@ Small-scale tests would never have caught this.
 | Search | 🟡 | only substring search on entity names (`GET /entities?q=`); full-text / semantic search **not built** (Intelligence Search screen still "not implemented") |
 | Source reliability priors updating | ⬜ | columns exist (`reliability_alpha/beta`), nothing updates them yet (Phase 4 provenance work) |
 
-## Phases 3–7
-All ⬜ — see `docs/ROADMAP.md`. In particular **not implemented**: graph/Neo4j/OpenSearch/Kafka adapters, map, graph explorer,
-temporal reconstruction, anomaly detection, probabilistic reasoning, agents, simulation, reports. Their UI screens show an explicit
+## Phase 3 — Bitemporal graph, exploration, historical reconstruction (quick pass)
+| Check | Result |
+|---|---|
+| Backend tests | **95 passed** (11 new graph tests: valid-time, transaction-time, depth/limits, type filter, shortest path, supersede/retract history, diff on both axes, merged-entity collapse, dataset isolation, API + permissions) on SQLite and PostgreSQL 16 |
+| Frontend | `tsc` clean, **26 tests** (5 new), build OK (~132 kB gzip; D3 force + zoom added) |
+| Browser run (real API, SQLite) | Entity Graph: picked the top hub, depth 2 → 209 nodes / 212 relationships rendered, inspector showed valid/recorded dates; Global Map: 260 locations plotted; **0 console errors** |
+
+| Item | Status | Notes |
+|---|---|---|
+| As-of queries on both time axes (`valid_at`, `known_at`) | ✅ | implemented in SQL on PostgreSQL/SQLite; property-style tests on a hand-built graph |
+| Neighbourhood expansion (depth ≤ 4, 400 nodes / 1,500 edges cap, truncation flagged), type filter, shortest path (≤ 8 hops), diff between two moments, per-entity version history | ✅ | `GET /graph/*` |
+| Merged duplicates collapse to one node | ✅ | confirmed ER merges are honoured; reverting a merge splits them again |
+| Bitemporal corrections: supersede / retract (history never overwritten), audited, `investigation:write` + dataset WRITE | ✅ | API only — **no UI for corrections yet** |
+| Dataset-level isolation in all graph/map queries | ✅ | |
+| Entity Graph screen | ✅ | D3 force layout (positions only), valid/known date pickers, depth, type filter, inspector, history, two-moment diff. Edge colour = epistemic status; dashed ring = SYNTHETIC/SIMULATED |
+| Global Map screen | 🟡 | plots Location coordinates present in the data on an equirectangular grid. **No basemap, no MapLibre, no clustering, no event/relationship layers, no time filter** |
+| Neo4j projection / NetworkX engine / graph clusters (community detection) | ⬜ | Postgres is the only graph engine; deep traversals are per-hop queries (fine at demo scale, **not benchmarked at full scale**) |
+| 3D (Three.js) view | ⬜ | |
+| Evidence panel per relationship | ⬜ | evidence rows exist in the schema but ingestion does not populate them for relationships yet (only document references) |
+
+Known limits: a hub with hundreds of edges draws as a dense hairball (no clustering/edge bundling); the same logical relationship can appear several times when several feeds assert it (no cross-feed relationship de-duplication yet); `GET /graph/hubs` ranks by raw degree and is a navigation aid, **not** an anomaly score.
+
+## Phases 4–7
+All ⬜ — see `docs/ROADMAP.md`. In particular **not implemented**: OpenSearch/Kafka adapters, anomaly detection, probabilistic reasoning, agents, simulation, reports. Their UI screens show an explicit
 "not implemented" panel; Command Centre feeds for them are intentionally empty.
 
 ## Deliberate deviations / decisions

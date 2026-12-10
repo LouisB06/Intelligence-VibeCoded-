@@ -4,6 +4,8 @@ import { Shell } from "./components/Shell";
 import { api } from "./lib/api";
 import type { Me } from "./lib/types";
 import { CommandCentre } from "./screens/CommandCentre";
+import { EntityGraph } from "./screens/EntityGraph";
+import { GlobalMap } from "./screens/GlobalMap";
 import { DataOps } from "./screens/DataOps";
 import { Login } from "./screens/Login";
 import { Observatory } from "./screens/Observatory";
@@ -21,8 +23,8 @@ export function App() {
       <Routes>
         <Route element={<Shell />}>
           <Route index element={<CommandCentre />} />
-          <Route path="map" element={<Planned id="map" />} />
-          <Route path="graph" element={<Planned id="graph" />} />
+          <Route path="map" element={<GlobalMap />} />
+          <Route path="graph" element={<EntityGraph />} />
           <Route path="investigations" element={<Planned id="investigations" />} />
           <Route path="search" element={<Planned id="search" />} />
           <Route path="discovery" element={<Planned id="discovery" />} />

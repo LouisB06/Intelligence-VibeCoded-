@@ -39,3 +39,13 @@ export interface SchemaDetection {
   columns: { column: string; type: string; null_rate: number; examples: string[] }[];
   entity_type_suggestions: { entity_type: string; fields: Record<string, string>; covers_required: boolean; score: number }[];
 }
+
+export interface GNode { id: string; type: string; name: string; origin: Origin; epistemic_status: Epistemic; dataset_id: string; depth?: number }
+export interface GEdge {
+  id: string; type: string; source: string | GNode; target: string | GNode; valid_from: string | null; valid_to: string | null; recorded_at: string;
+  superseded_at: string | null; confidence: number | null; confidence_method: string | null; epistemic_status: Epistemic; origin: Origin;
+  properties: Record<string, unknown>; supersedes_id?: string | null; current?: boolean;
+}
+export interface Subgraph { nodes: GNode[]; edges: GEdge[]; truncated: boolean }
+export interface Hub { id: string; name: string; type: string; origin: Origin; degree: number }
+export interface GeoFeature { type: "Feature"; geometry: { type: "Point"; coordinates: [number, number] }; properties: { id: string; name: string; origin: Origin; country: string | null } }

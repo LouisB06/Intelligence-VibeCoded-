@@ -1,10 +1,6 @@
 import { NotImplemented, type PlannedSpec } from "../components/NotImplemented";
 
 const SPECS: Record<string, { title: string; spec: PlannedSpec }> = {
-  map: { title: "Global Intelligence Map", spec: { phase: 3, summary: "Full-screen MapLibre environment for entity locations, infrastructure layers, event markers and relationship overlays.",
-    capabilities: ["Entity & infrastructure layers with geographic clustering", "Event markers with temporal filter (valid time vs. recorded time)", "Relationship overlays", "All synthetic content labelled SYNTHETIC"], endpoints: ["GET /graph/neighbors/{id}", "GET /entities?bbox="], dependsOn: ["synthetic dataset (Phase 2)", "maplibre-gl (added when used)"] } },
-  graph: { title: "Entity Graph Explorer", spec: { phase: 3, summary: "Interactive bitemporal knowledge graph: expand, filter, search, cluster, compare historical states and inspect evidence.",
-    capabilities: ["Multi-hop expansion with depth caps", "Filter by relationship type and as-of time (valid_at / known_at)", "Evidence panel per relationship", "Cluster detection and graph diff between two states"], endpoints: ["GET /graph/neighbors/{id}?depth=&valid_at=&known_at=", "GET /graph/diff", "GET /graph/clusters"], dependsOn: ["relationship table (bitemporal schema ready)", "entity resolution (Phase 2)"] } },
   investigations: { title: "Investigation Workspace", spec: { phase: 5, summary: "Supervised multi-agent investigations with shared state, evidence requirements, hypotheses, timeline and approval checkpoints.",
     capabilities: ["Seven specialist agents over a permissioned tool registry", "Evidence gate: claims without resolvable evidence are rejected", "Explicit 'insufficient evidence' outcomes", "Human approval for consequential actions"], endpoints: ["POST /investigations", "POST /investigations/{id}/tasks/{t}/approve"], dependsOn: ["graph (Phase 3)", "reasoning (Phase 4)"] } },
   search: { title: "Intelligence Search", spec: { phase: 2, summary: "Full-text, entity and semantic search across indexed information with source inspection.",

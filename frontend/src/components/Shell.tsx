@@ -7,8 +7,8 @@ import { StatusDot } from "./Badges";
 
 export const NAV = [
   { to: "/", label: "Command Centre", n: "01", phase: 0 },
-  { to: "/map", label: "Global Map", n: "02", phase: 3 },
-  { to: "/graph", label: "Entity Graph", n: "03", phase: 3 },
+  { to: "/map", label: "Global Map", n: "02", phase: 0 },
+  { to: "/graph", label: "Entity Graph", n: "03", phase: 0 },
   { to: "/investigations", label: "Investigations", n: "04", phase: 5 },
   { to: "/search", label: "Intelligence Search", n: "05", phase: 2 },
   { to: "/discovery", label: "Discovery Centre", n: "06", phase: 4 },

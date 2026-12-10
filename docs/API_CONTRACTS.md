@@ -39,7 +39,7 @@ All reads are filtered by dataset permission; unreadable datasets return 404.
 `GET /resolution/metrics` (evaluation vs *synthetic* ground truth only).
 `CONFIRM` needs `entity:merge:approve` (reviewer/admin); `REJECT`/`DEFER` need `entity:resolve`. Nothing merges without a human decision.
 
-## Graph (Phase 3)
+## Graph (Phase 3) — ✅ implemented: `GET /graph/neighbourhood` `/graph/path` `/graph/diff` `/graph/timeline/{entity}` `/graph/stats` `/graph/hubs` `/map/features`, `POST /graph/relationships/{id}/supersede|retract`. ⏳ clusters, Neo4j-backed traversal. (Original plan below.)
 `GET /graph/neighbors/{id}?depth=&rel_types=&valid_at=&known_at=` · `GET /graph/path?from=&to=` ·
 `GET /graph/diff?t1=&t2=&known_at=` · `GET /graph/clusters` · `GET /graph/analytics/{id}` ·
 `GET /relationships/{id}` (evidence).
