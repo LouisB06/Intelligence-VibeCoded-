@@ -245,7 +245,7 @@ def plan_synthetic(
 ) -> tuple[list[JobSpec], dict[str, Any]]:
     """Generate the world to disk and create (QUEUED) jobs in dependency order: entities → relationships → documents."""
     world = generate(cfg)
-    out = Path(settings.data_dir) / "synthetic" / f"seed{cfg.seed}-scale{cfg.scale}"
+    out = Path(settings.data_dir) / "synthetic" / f"seed{cfg.seed}-persons{cfg.n_persons}-orgs{cfg.n_orgs}"
     manifest = write_world(world, out)
     ds = get_or_create_dataset(
         db,
@@ -290,3 +290,28 @@ def run_plan(sf: sessionmaker[Session], settings: Settings, specs: list[JobSpec]
             truth = json.loads((spec.file.parent / "truth.json").read_text())["record_truth"]
         fn: Callable[[], Iterator[ParsedRow]] = lambda s=spec: iter_file(s.file, s.fmt)  # type: ignore[misc]  # noqa: E731
         run_job(sf, settings, spec.job_id, fn, truth=truth if spec.truth else None)
+    _store_planted(sf, specs)
+
+
+def _store_planted(sf: sessionmaker[Session], specs: list[JobSpec]) -> None:
+    """Keep the planted-anomaly ground truth with the dataset so detection can be evaluated later (SYNTHETIC data only)."""
+    from atlas.db.models import IngestionJob, ModelEvaluation
+
+    if not specs:
+        return
+    planted = json.loads((specs[0].file.parent / "truth.json").read_text()).get("planted_anomalies", [])
+    with sf() as db:
+        job = db.get(IngestionJob, specs[0].job_id)
+        if job is None:
+            return
+        db.add(
+            ModelEvaluation(
+                model="synthetic-ground-truth",
+                version="1",
+                metric="planted_anomalies",
+                value=float(len(planted)),
+                dataset=job.dataset_id,
+                detail={"planted": planted},
+            )
+        )
+        db.commit()

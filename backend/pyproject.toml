@@ -21,6 +21,9 @@ dependencies = [
   "python-multipart>=0.0.9",
   "defusedxml>=0.7",
   "pypdf>=4.0",
+  "numpy>=1.26",
+  "scikit-learn>=1.4",
+  "scipy>=1.11",
 ]
 
 [project.optional-dependencies]
@@ -55,3 +58,7 @@ python_version = "3.11"
 strict = true
 plugins = ["pydantic.mypy"]
 files = ["src"]
+
+[[tool.mypy.overrides]]
+module = ["sklearn.*", "scipy.*"]
+ignore_missing_imports = true
