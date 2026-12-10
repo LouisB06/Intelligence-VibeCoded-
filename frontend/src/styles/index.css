@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root { height: 100%; }
+  body { @apply bg-void text-fg font-sans antialiased text-[13px] leading-snug; }
+  ::selection { background: #2dd4ee33; }
+  * { scrollbar-width: thin; scrollbar-color: #2c3a4a transparent; }
+  :focus-visible { outline: 1px solid #2dd4ee; outline-offset: 2px; }
+}
+
+@layer components {
+  .panel { @apply bg-ink-800 border border-line rounded-sm; }
+  .panel-h { @apply flex items-center justify-between px-3 h-8 border-b border-line text-[10.5px] uppercase tracking-[0.14em] text-fg-dim; }
+  .kv { @apply flex justify-between gap-3 py-1 border-b border-line/60 last:border-0; }
+  .btn { @apply inline-flex items-center gap-1.5 px-3 h-7 text-[12px] border border-line-strong rounded-sm text-fg hover:border-cyan-atlas hover:text-cyan-atlas transition-colors disabled:opacity-40 disabled:pointer-events-none; }
+  .btn-primary { @apply bg-cyan-atlas/10 border-cyan-atlas/50 text-cyan-atlas hover:bg-cyan-atlas/20; }
+  .input { @apply bg-ink-900 border border-line-strong rounded-sm h-8 px-2.5 text-[13px] text-fg placeholder:text-fg-faint focus:border-cyan-atlas focus:outline-none w-full; }
+  .grid-bg { background-image: linear-gradient(#ffffff06 1px, transparent 1px), linear-gradient(90deg, #ffffff06 1px, transparent 1px); background-size: 32px 32px; }
+}

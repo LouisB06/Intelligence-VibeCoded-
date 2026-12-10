@@ -1,0 +1,55 @@
+[project]
+name = "atlas-backend"
+version = "0.1.0"
+description = "ATLAS — Autonomous Temporal & Linked Analysis System (backend)"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.110",
+  "uvicorn[standard]>=0.27",
+  "sqlalchemy>=2.0",
+  "alembic>=1.13",
+  "psycopg[binary]>=3.1",
+  "pydantic>=2.6",
+  "pydantic-settings>=2.2",
+  "email-validator>=2.1",
+  "structlog>=24.1",
+  "pyjwt>=2.8",
+  "bcrypt>=4.1",
+  "jsonschema>=4.21",
+  "redis>=5.0",
+  "httpx>=0.27",
+  "python-multipart>=0.0.9",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-cov", "ruff", "mypy", "types-jsonschema"]
+# Later phases (declared now so the dependency surface is explicit):
+ml = ["numpy", "scikit-learn", "networkx", "pymc", "torch"]
+full = ["neo4j>=5", "opensearch-py>=2", "aiokafka>=0.10"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = ["B008"]  # FastAPI Depends() in defaults
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+plugins = ["pydantic.mypy"]
+files = ["src"]

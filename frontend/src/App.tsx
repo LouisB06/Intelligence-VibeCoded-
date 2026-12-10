@@ -1,0 +1,37 @@
+import { useEffect } from "react";
+import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
+import { Shell } from "./components/Shell";
+import { api } from "./lib/api";
+import type { Me } from "./lib/types";
+import { CommandCentre } from "./screens/CommandCentre";
+import { DataOps } from "./screens/DataOps";
+import { Login } from "./screens/Login";
+import { Observatory } from "./screens/Observatory";
+import { Planned } from "./screens/Planned";
+import { useAuth } from "./stores/auth";
+
+export function App() {
+  const { token, me, setMe } = useAuth();
+  useEffect(() => { if (token && !me) api<Me>("/auth/me").then(setMe).catch(() => undefined); }, [token, me, setMe]);
+
+  if (!token) return <Login />;
+  if (!me) return <div className="h-full grid place-items-center text-fg-faint">Restoring session…</div>;
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route element={<Shell />}>
+          <Route index element={<CommandCentre />} />
+          <Route path="map" element={<Planned id="map" />} />
+          <Route path="graph" element={<Planned id="graph" />} />
+          <Route path="investigations" element={<Planned id="investigations" />} />
+          <Route path="search" element={<Planned id="search" />} />
+          <Route path="discovery" element={<Planned id="discovery" />} />
+          <Route path="simulation" element={<Planned id="simulation" />} />
+          <Route path="data" element={<DataOps />} />
+          <Route path="observatory" element={<Observatory />} />
+          <Route path="*" element={<Navigate to="/" replace />} />
+        </Route>
+      </Routes>
+    </BrowserRouter>
+  );
+}
