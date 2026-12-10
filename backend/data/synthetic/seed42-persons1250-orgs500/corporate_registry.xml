@@ -1,0 +1,4700 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<registry>
+  <company>
+    <record_id>CORP-0001680</record_id>
+    <legal_name>Ember Retail Limited</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>NL-5084484</registration_id>
+    <jurisdiction>NL</jurisdiction>
+    <sector>logistics</sector>
+    <incorporated>2007-06-16</incorporated>
+    <registered_address>153 Chapel Court, Rotterdam</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001681</record_id>
+    <legal_name>Ember Retail Ltd</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>NL-5084484</registration_id>
+    <jurisdiction>NL</jurisdiction>
+    <sector>logistics</sector>
+    <incorporated>2007-06-16</incorporated>
+    <registered_address>153, chapel court, rotterdam</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001682</record_id>
+    <legal_name>Zenith Systems AG</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>EG-9023657</registration_id>
+    <jurisdiction>EG</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>1970-12-19</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001683</record_id>
+    <legal_name>The Zenith Systems AG</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>EG-9023657</registration_id>
+    <jurisdiction>EG</jurisdiction>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001684</record_id>
+    <legal_name>Ember Aerospace GmbH</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>ZA-6091238</registration_id>
+    <jurisdiction>ZA</jurisdiction>
+    <sector>mining</sector>
+    <incorporated>1981-12-12</incorporated>
+    <registered_address>25 Ash Boulevard, Durban</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001685</record_id>
+    <legal_name>Baltic Recycling Group</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>BR-9335208</registration_id>
+    <jurisdiction>BR</jurisdiction>
+    <sector>retail</sector>
+    <registered_address>233 Foundry Place, Sao Paulo</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001686</record_id>
+    <legal_name>Advanced Textiles AG</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>JP-1699941</registration_id>
+    <jurisdiction>JP</jurisdiction>
+    <sector>manufacturing</sector>
+    <incorporated>1994-12-01</incorporated>
+    <registered_address>260 Quay Lane, Tokyo</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001687</record_id>
+    <legal_name>Aurora Recycling SA</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>FI-5706837</registration_id>
+    <jurisdiction>FI</jurisdiction>
+    <sector>finance</sector>
+    <incorporated>1980-03-07</incorporated>
+    <registered_address>276 Chapel Street, Helsinki</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001688</record_id>
+    <legal_name>Western Partners Inc</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>NL-2779107</registration_id>
+    <jurisdiction>NL</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>2018-05-21</incorporated>
+    <registered_address>167 Windsor Place, Rotterdam</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001689</record_id>
+    <legal_name>Meridian Engineering Inc</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>BR-8054426</registration_id>
+    <jurisdiction>BR</jurisdiction>
+    <sector>healthcare</sector>
+    <incorporated>2010-12-02</incorporated>
+    <registered_address>5 Bridge Street, Santos</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001690</record_id>
+    <legal_name>Western Water Inc</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>JP-5479182</registration_id>
+    <jurisdiction>JP</jurisdiction>
+    <sector>healthcare</sector>
+    <incorporated>1995-05-04</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001691</record_id>
+    <legal_name>Stonegate Freight Holdings</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>CO-3346095</registration_id>
+    <jurisdiction>CO</jurisdiction>
+    <sector>mining</sector>
+    <incorporated>1970-10-27</incorporated>
+    <registered_address>142 Church Drive, Bogota</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001693</record_id>
+    <legal_name>Advanced Wholesale PLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>KR-2929050</registration_id>
+    <jurisdiction>KR</jurisdiction>
+    <sector>energy</sector>
+    <incorporated>1971-05-29</incorporated>
+    <registered_address>61 Ironworks Boulevard, Busan</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001694</record_id>
+    <legal_name>Global Electronics LLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CO-8099188</registration_id>
+    <jurisdiction>CO</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>2017-07-23</incorporated>
+    <registered_address>290 Spring Boulevard, Bogota</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001695</record_id>
+    <legal_name>Reliable Tools BV</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>NO-3394648</registration_id>
+    <jurisdiction>NO</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>1993-06-05</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001696</record_id>
+    <legal_name>Northern Electronics LLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>DK-5434015</registration_id>
+    <jurisdiction>DK</jurisdiction>
+    <sector>energy</sector>
+    <incorporated>2002-01-20</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001698</record_id>
+    <legal_name>Western Semiconductors Limited</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>US-2904929</registration_id>
+    <jurisdiction>US</jurisdiction>
+    <registered_address>71 Church Place, New York</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001700</record_id>
+    <legal_name>Keystone Trading Holdings</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>IN-5532107</registration_id>
+    <jurisdiction>IN</jurisdiction>
+    <sector>technology</sector>
+    <incorporated>1982-09-17</incorporated>
+    <registered_address>212 Hawthorn Road, Chennai</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001701</record_id>
+    <legal_name>Vertex Retail Limited</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>FR-6216787</registration_id>
+    <jurisdiction>FR</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>1972-10-25</incorporated>
+    <registered_address>94 London Avenue, Paris</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001702</record_id>
+    <legal_name>Willow Analytics LLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>NL-1507675</registration_id>
+    <jurisdiction>NL</jurisdiction>
+    <sector>retail</sector>
+    <incorporated>2000-02-25</incorporated>
+    <registered_address>15 Foundry Court, Rotterdam</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001703</record_id>
+    <legal_name>Sterling Automotive Holdings</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>JP-9198303</registration_id>
+    <jurisdiction>JP</jurisdiction>
+    <sector>mining</sector>
+    <registered_address>130 Grove Drive, Tokyo</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001704</record_id>
+    <legal_name>Premier Steel PLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>IT-8287859</registration_id>
+    <jurisdiction>IT</jurisdiction>
+    <sector>retail</sector>
+    <incorporated>1981-04-18</incorporated>
+    <registered_address>235 Pine Court, Genoa</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001705</record_id>
+    <legal_name>Maple Semiconductors Ltd</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>IN-7047539</registration_id>
+    <jurisdiction>IN</jurisdiction>
+    <incorporated>1992-09-21</incorporated>
+    <registered_address>182 Ash Lane, Chennai</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001707</record_id>
+    <legal_name>Nordic Waste Ltd</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>BR-7236644</registration_id>
+    <jurisdiction>BR</jurisdiction>
+    <sector>manufacturing</sector>
+    <incorporated>1975-04-09</incorporated>
+    <registered_address>119 Poplar Drive, Sao Paulo</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001708</record_id>
+    <legal_name>Maple Timber AG</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>PT-7948107</registration_id>
+    <jurisdiction>PT</jurisdiction>
+    <sector>technology</sector>
+    <incorporated>1993-07-22</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001709</record_id>
+    <legal_name>Solstice Security Group</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>IE-2786276</registration_id>
+    <jurisdiction>IE</jurisdiction>
+    <sector>mining</sector>
+    <incorporated>2017-06-20</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001710</record_id>
+    <legal_name>Ironbridge Software Holdings</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>IN-1678385</registration_id>
+    <jurisdiction>IN</jurisdiction>
+    <sector>technology</sector>
+    <incorporated>1994-12-15</incorporated>
+    <registered_address>200 Maple Court, Mumbai</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001711</record_id>
+    <legal_name>Ivory Steel BV</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>NL-3716822</registration_id>
+    <jurisdiction>NL</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>1973-05-25</incorporated>
+    <registered_address>245 Sycamore Drive, Amsterdam</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001712</record_id>
+    <legal_name>Granite Partners Inc</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CA-4641041</registration_id>
+    <jurisdiction>CA</jurisdiction>
+    <incorporated>1990-07-26</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001714</record_id>
+    <legal_name>Baltic Trading Co</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>ZA-6759052</registration_id>
+    <jurisdiction>ZA</jurisdiction>
+    <incorporated>1989-06-06</incorporated>
+    <registered_address>255 Park Court, Johannesburg</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001715</record_id>
+    <legal_name>Frontier Trading GmbH</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>US-4516378</registration_id>
+    <jurisdiction>US</jurisdiction>
+    <sector>mining</sector>
+    <incorporated>1990-11-24</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001716</record_id>
+    <legal_name>Cascade Packaging Co</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>PT-1449635</registration_id>
+    <jurisdiction>PT</jurisdiction>
+    <incorporated>2017-02-22</incorporated>
+    <registered_address>77 River Square, Lisbon</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001720</record_id>
+    <legal_name>Premier Consulting BV</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>CN-6864452</registration_id>
+    <jurisdiction>CN</jurisdiction>
+    <sector>mining</sector>
+    <registered_address>249 Elm Court, Shenzhen</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001721</record_id>
+    <legal_name>Ember Construction PLC</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>DE-7599252</registration_id>
+    <jurisdiction>DE</jurisdiction>
+    <sector>technology</sector>
+    <incorporated>1981-06-24</incorporated>
+    <registered_address>229 Green Square, Berlin</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001722</record_id>
+    <legal_name>Eastern Freight Co</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>GR-7733805</registration_id>
+    <jurisdiction>GR</jurisdiction>
+    <incorporated>1983-02-13</incorporated>
+    <registered_address>55 Foundry Place, Athens</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001724</record_id>
+    <legal_name>Vector Materials Corp</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>JP-9455779</registration_id>
+    <jurisdiction>JP</jurisdiction>
+    <incorporated>2010-02-26</incorporated>
+    <registered_address>121 Mount Boulevard, Tokyo</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001725</record_id>
+    <legal_name>Aurora Software GmbH</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>HK-9749939</registration_id>
+    <jurisdiction>HK</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>1983-03-18</incorporated>
+    <registered_address>133 Windsor Boulevard, Hong Kong</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001726</record_id>
+    <legal_name>Aurora Software GmbH</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>HK-9749939</registration_id>
+    <jurisdiction>HK</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>1983-03-18</incorporated>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001727</record_id>
+    <legal_name>Crimson Waste Inc</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>MX-8878965</registration_id>
+    <jurisdiction>MX</jurisdiction>
+    <sector>manufacturing</sector>
+    <incorporated>1988-09-09</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001728</record_id>
+    <legal_name>Premier Trading GmbH</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>ZA-2931710</registration_id>
+    <jurisdiction>ZA</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>2002-12-18</incorporated>
+    <registered_address>120 Market Drive, Johannesburg</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001729</record_id>
+    <legal_name>Reliable Freight Holdings</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>GR-1517177</registration_id>
+    <jurisdiction>GR</jurisdiction>
+    <sector>finance</sector>
+    <incorporated>1988-02-21</incorporated>
+    <registered_address>138 Park Lane, Athens</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001730</record_id>
+    <legal_name>Maple Plastics Holdings</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>AE-1463271</registration_id>
+    <jurisdiction>AE</jurisdiction>
+    <sector>mining</sector>
+    <incorporated>2014-09-16</incorporated>
+    <registered_address>23 Harbour Street, Dubai</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001731</record_id>
+    <legal_name>Nova Machinery Co</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>HK-5759893</registration_id>
+    <jurisdiction>HK</jurisdiction>
+    <sector>technology</sector>
+    <incorporated>1987-09-03</incorporated>
+    <registered_address>199 Chapel Boulevard, Hong Kong</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001732</record_id>
+    <legal_name>Ivory Networks Ltd</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>NZ-5277631</registration_id>
+    <jurisdiction>NZ</jurisdiction>
+    <incorporated>2003-08-12</incorporated>
+    <registered_address>257 Harbour Place, Auckland</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001733</record_id>
+    <legal_name>Falcon Mining Holdings</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>ZA-9440838</registration_id>
+    <jurisdiction>ZA</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>2014-11-28</incorporated>
+    <registered_address>241 Green Place, Johannesburg</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001734</record_id>
+    <legal_name>Cedar Pharma Limited</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>GB-1399472</registration_id>
+    <jurisdiction>GB</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>1971-04-14</incorporated>
+    <registered_address>237 Hawthorn Road, London</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001735</record_id>
+    <legal_name>Cedar Security Corp</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>KE-7373169</registration_id>
+    <jurisdiction>KE</jurisdiction>
+    <sector>mining</sector>
+    <incorporated>2005-01-15</incorporated>
+    <registered_address>4 Grove Court, Nairobi</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001736</record_id>
+    <legal_name>Ironbridge Recycling Co</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>US-7702473</registration_id>
+    <jurisdiction>US</jurisdiction>
+    <incorporated>2003-06-01</incorporated>
+    <registered_address>243 Ash Place, New York</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001737</record_id>
+    <legal_name>Precision Materials Corp</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>NL-4104547</registration_id>
+    <jurisdiction>NL</jurisdiction>
+    <sector>healthcare</sector>
+    <incorporated>1976-05-02</incorporated>
+    <registered_address>252 Pine Street, Rotterdam</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001738</record_id>
+    <legal_name>Coastal Power Co</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>BR-7070254</registration_id>
+    <jurisdiction>BR</jurisdiction>
+    <incorporated>1973-08-23</incorporated>
+    <registered_address>213 Cross Avenue, Sao Paulo</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001740</record_id>
+    <legal_name>Birch Agriculture Corp</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>MX-7719001</registration_id>
+    <jurisdiction>MX</jurisdiction>
+    <sector>logistics</sector>
+    <incorporated>2001-09-23</incorporated>
+    <registered_address>129 Ironworks Square, Mexico City</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001741</record_id>
+    <legal_name>Harbor Engineering AG</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>PL-6812334</registration_id>
+    <jurisdiction>PL</jurisdiction>
+    <sector>technology</sector>
+    <incorporated>2010-10-21</incorporated>
+    <registered_address>268 York Court, Warsaw</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001744</record_id>
+    <legal_name>Harbor Materials SA</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>BR-1815567</registration_id>
+    <jurisdiction>BR</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>1978-02-12</incorporated>
+    <registered_address>3 Bridge Boulevard, Santos</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001745</record_id>
+    <legal_name>Quantum Metals Group</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>IT-2262175</registration_id>
+    <jurisdiction>IT</jurisdiction>
+    <sector>healthcare</sector>
+    <registered_address>22 Bank Drive, Milan</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001746</record_id>
+    <legal_name>Ember Ventures Inc</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>HK-1611857</registration_id>
+    <jurisdiction>HK</jurisdiction>
+    <sector>healthcare</sector>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001747</record_id>
+    <legal_name>Maple Ventures Group</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>PE-2099675</registration_id>
+    <jurisdiction>PE</jurisdiction>
+    <sector>technology</sector>
+    <registered_address>82 Victoria Avenue, Lima</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001748</record_id>
+    <legal_name>Ember Biotech BV</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>US-8811985</registration_id>
+    <jurisdiction>US</jurisdiction>
+    <sector>telecom</sector>
+    <registered_address>72 Albert Drive, Los Angeles</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001749</record_id>
+    <legal_name>Cascade Electronics LLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>JP-8964398</registration_id>
+    <jurisdiction>JP</jurisdiction>
+    <sector>mining</sector>
+    <incorporated>1989-10-17</incorporated>
+    <registered_address>251 Harbour Court, Tokyo</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001750</record_id>
+    <legal_name>Orion Systems SA</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>PL-4015276</registration_id>
+    <jurisdiction>PL</jurisdiction>
+    <sector>energy</sector>
+    <incorporated>2004-12-15</incorporated>
+    <registered_address>209 Harbour Road, Gdansk</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001751</record_id>
+    <legal_name>Stonegate Analytics Limited</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>PA-4734330</registration_id>
+    <jurisdiction>PA</jurisdiction>
+    <sector>technology</sector>
+    <incorporated>1992-05-22</incorporated>
+    <registered_address>292 Victoria Place, Panama City</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001752</record_id>
+    <legal_name>Cedar Steel AG</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>JP-1728150</registration_id>
+    <jurisdiction>JP</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>1989-10-31</incorporated>
+    <registered_address>231 Queens Road, Tokyo</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001753</record_id>
+    <legal_name>Aurora Utilities PLC</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>PL-3974186</registration_id>
+    <jurisdiction>PL</jurisdiction>
+    <sector>manufacturing</sector>
+    <incorporated>1973-01-05</incorporated>
+    <registered_address>201 Mount Court, Gdansk</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001754</record_id>
+    <legal_name>Pioneer Tools Group</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>BR-2558682</registration_id>
+    <jurisdiction>BR</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>1992-09-08</incorporated>
+    <registered_address>76 Castle Street, Santos</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001757</record_id>
+    <legal_name>Sterling Engineering Co</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>BR-4083828</registration_id>
+    <jurisdiction>BR</jurisdiction>
+    <sector>finance</sector>
+    <incorporated>1995-10-02</incorporated>
+    <registered_address>194 Cedar Place, Sao Paulo</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001759</record_id>
+    <legal_name>Aurora Telecom LLC</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>SG-7629710</registration_id>
+    <jurisdiction>SG</jurisdiction>
+    <incorporated>1994-05-29</incorporated>
+    <registered_address>265 Albert Avenue, Singapore</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001760</record_id>
+    <legal_name>Cedar Machinery Inc</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>JP-4856279</registration_id>
+    <jurisdiction>JP</jurisdiction>
+    <incorporated>2013-06-25</incorporated>
+    <registered_address>204 River Street, Tokyo</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001761</record_id>
+    <legal_name>United Chemicals LLC</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>ZA-3394839</registration_id>
+    <jurisdiction>ZA</jurisdiction>
+    <sector>retail</sector>
+    <incorporated>1980-12-07</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001762</record_id>
+    <legal_name>Stonegate Networks AG</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>PL-5367107</registration_id>
+    <jurisdiction>PL</jurisdiction>
+    <sector>manufacturing</sector>
+    <incorporated>1972-04-18</incorporated>
+    <registered_address>236 Harbour Court, Warsaw</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001764</record_id>
+    <legal_name>Coastal Medical Ltd</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>AR-6189138</registration_id>
+    <jurisdiction>AR</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>1988-11-15</incorporated>
+    <registered_address>266 River Square, Buenos Aires</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001765</record_id>
+    <legal_name>Onyx Biotech PLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CL-3455225</registration_id>
+    <jurisdiction>CL</jurisdiction>
+    <sector>telecom</sector>
+    <registered_address>74 Elm Boulevard, Santiago</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001766</record_id>
+    <legal_name>Beacon Medical Inc</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>CA-8221310</registration_id>
+    <jurisdiction>CA</jurisdiction>
+    <sector>technology</sector>
+    <incorporated>2007-05-04</incorporated>
+    <registered_address>204 Kings Street, Toronto</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001767</record_id>
+    <legal_name>Boreal Tools Holdings</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CN-8899976</registration_id>
+    <jurisdiction>CN</jurisdiction>
+    <sector>retail</sector>
+    <incorporated>1985-03-14</incorporated>
+    <registered_address>140 Albert Drive, Shenzhen</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001768</record_id>
+    <legal_name>Vertex Wholesale BV</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>JP-2702834</registration_id>
+    <jurisdiction>JP</jurisdiction>
+    <sector>finance</sector>
+    <incorporated>2018-11-05</incorporated>
+    <registered_address>127 Meadow Street, Osaka</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001769</record_id>
+    <legal_name>United Ventures Group</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>DK-1039569</registration_id>
+    <jurisdiction>DK</jurisdiction>
+    <incorporated>1978-03-03</incorporated>
+    <registered_address>81 Castle Street, Copenhagen</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001771</record_id>
+    <legal_name>Crimson Logistics AG</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>ZA-2334618</registration_id>
+    <jurisdiction>ZA</jurisdiction>
+    <sector>manufacturing</sector>
+    <incorporated>1985-01-25</incorporated>
+    <registered_address>249 Station Avenue, Johannesburg</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001772</record_id>
+    <legal_name>CRIMSON LOGISTICS AG</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>ZA-2334618</registration_id>
+    <jurisdiction>ZA</jurisdiction>
+    <sector>manufacturing</sector>
+    <incorporated>1985-01-25</incorporated>
+    <registered_address>Station Ave 249, Johannesburg</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001773</record_id>
+    <legal_name>Atlas Devices Limited</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>AU-2328461</registration_id>
+    <jurisdiction>AU</jurisdiction>
+    <incorporated>2011-07-13</incorporated>
+    <registered_address>193 Maple Lane, Melbourne</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001774</record_id>
+    <legal_name>Keystone Metals Limited</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>IN-8586591</registration_id>
+    <jurisdiction>IN</jurisdiction>
+    <sector>logistics</sector>
+    <incorporated>1970-12-20</incorporated>
+    <registered_address>69 Quay Avenue, Chennai</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001775</record_id>
+    <legal_name>Solstice Foods Corp</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CA-2913141</registration_id>
+    <jurisdiction>CA</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>1986-01-13</incorporated>
+    <registered_address>105 Castle Road, Toronto</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001776</record_id>
+    <legal_name>Pacific Biotech Holdings</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>NG-3687329</registration_id>
+    <jurisdiction>NG</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>2002-05-20</incorporated>
+    <registered_address>76 Mount Street, Lagos</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001777</record_id>
+    <legal_name>Pioneer Aviation SA</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>HK-2703121</registration_id>
+    <jurisdiction>HK</jurisdiction>
+    <sector>logistics</sector>
+    <registered_address>206 Canal Square, Hong Kong</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001778</record_id>
+    <legal_name>Birch Semiconductors Group</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>US-8422634</registration_id>
+    <jurisdiction>US</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>1990-12-25</incorporated>
+    <registered_address>9 Castle Avenue, New York</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001779</record_id>
+    <legal_name>Harbor Power AG</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CN-2245874</registration_id>
+    <jurisdiction>CN</jurisdiction>
+    <sector>technology</sector>
+    <incorporated>1975-06-11</incorporated>
+    <registered_address>176 Church Boulevard, Shenzhen</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001780</record_id>
+    <legal_name>HARBOR POWER AG</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CN-2245874</registration_id>
+    <jurisdiction>CN</jurisdiction>
+    <sector>technology</sector>
+    <incorporated>1975-06-11</incorporated>
+    <registered_address>176, church boulevard, shenzhen</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001781</record_id>
+    <legal_name>Nordic Software Co</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>FR-6699933</registration_id>
+    <jurisdiction>FR</jurisdiction>
+    <sector>logistics</sector>
+    <incorporated>2015-10-01</incorporated>
+    <registered_address>119 Elm Court, Marseille</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001782</record_id>
+    <legal_name>Summit Trading Ltd</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>KE-4963753</registration_id>
+    <jurisdiction>KE</jurisdiction>
+    <sector>retail</sector>
+    <incorporated>1981-09-14</incorporated>
+    <registered_address>6 Pine Road, Nairobi</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001783</record_id>
+    <legal_name>Suamit Trading Ltd</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>KE-4963753</registration_id>
+    <jurisdiction>KE</jurisdiction>
+    <sector>retail</sector>
+    <incorporated>1981-09-14</incorporated>
+    <registered_address>6 Pine Rd, Nairobi</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001784</record_id>
+    <legal_name>Zenith Machinery Limited</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>PL-7591382</registration_id>
+    <jurisdiction>PL</jurisdiction>
+    <sector>logistics</sector>
+    <incorporated>1994-05-12</incorporated>
+    <registered_address>277 Cedar Boulevard, Warsaw</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001785</record_id>
+    <legal_name>Zenith Machinery Limtied</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>PL-7591382</registration_id>
+    <jurisdiction>PL</jurisdiction>
+    <sector>logistics</sector>
+    <incorporated>1994-05-12</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001786</record_id>
+    <legal_name>Helix Mining Group</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>US-6624867</registration_id>
+    <jurisdiction>US</jurisdiction>
+    <sector>technology</sector>
+    <incorporated>2006-07-03</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001787</record_id>
+    <legal_name>Onyx Mining SA</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CN-6555039</registration_id>
+    <jurisdiction>CN</jurisdiction>
+    <sector>technology</sector>
+    <incorporated>1976-09-26</incorporated>
+    <registered_address>248 Dock Street, Shenzhen</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001789</record_id>
+    <legal_name>United Biotech SA</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CL-4190596</registration_id>
+    <jurisdiction>CL</jurisdiction>
+    <sector>manufacturing</sector>
+    <incorporated>1989-04-14</incorporated>
+    <registered_address>174 Hawthorn Boulevard, Santiago</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001790</record_id>
+    <legal_name>Southern Waste PLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>GB-5798244</registration_id>
+    <jurisdiction>GB</jurisdiction>
+    <incorporated>1993-11-30</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001791</record_id>
+    <legal_name>Global Construction LLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>ZA-8941011</registration_id>
+    <jurisdiction>ZA</jurisdiction>
+    <sector>manufacturing</sector>
+    <incorporated>1992-05-01</incorporated>
+    <registered_address>171 Manor Lane, Johannesburg</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001792</record_id>
+    <legal_name>Quantum Utilities GmbH</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>KR-5285336</registration_id>
+    <jurisdiction>KR</jurisdiction>
+    <sector>finance</sector>
+    <registered_address>91 River Lane, Busan</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001793</record_id>
+    <legal_name>Helix Tools Co</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>US-4412247</registration_id>
+    <jurisdiction>US</jurisdiction>
+    <sector>technology</sector>
+    <incorporated>1994-04-21</incorporated>
+    <registered_address>149 Market Road, Los Angeles</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001794</record_id>
+    <legal_name>Nova Consulting BV</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>IN-4013721</registration_id>
+    <jurisdiction>IN</jurisdiction>
+    <sector>technology</sector>
+    <incorporated>1996-12-08</incorporated>
+    <registered_address>194 Windsor Square, Chennai</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001795</record_id>
+    <legal_name>Falcon Security PLC</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>GB-9407200</registration_id>
+    <jurisdiction>GB</jurisdiction>
+    <sector>manufacturing</sector>
+    <incorporated>2009-09-01</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001796</record_id>
+    <legal_name>Atlantic Analytics Limited</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>AE-4695034</registration_id>
+    <jurisdiction>AE</jurisdiction>
+    <sector>retail</sector>
+    <incorporated>1994-12-09</incorporated>
+    <registered_address>246 Abbey Avenue, Dubai</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001797</record_id>
+    <legal_name>Atlantic Analytics Limited</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <jurisdiction>AE</jurisdiction>
+    <sector>retail</sector>
+    <incorporated>1994-12-09</incorporated>
+    <registered_address>246, abbey avenue, dubai</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001799</record_id>
+    <legal_name>Orion Chemicals Group</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>AU-9705239</registration_id>
+    <jurisdiction>AU</jurisdiction>
+    <sector>energy</sector>
+    <registered_address>19 Lake Court, Melbourne</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001800</record_id>
+    <legal_name>Harbor Utilities PLC</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>FR-5266771</registration_id>
+    <jurisdiction>FR</jurisdiction>
+    <incorporated>1974-09-23</incorporated>
+    <registered_address>96 Quay Avenue, Paris</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001801</record_id>
+    <legal_name>Cascade Partners BV</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>FR-7239877</registration_id>
+    <jurisdiction>FR</jurisdiction>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001803</record_id>
+    <legal_name>Coastal Power Holdings</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>DE-7177606</registration_id>
+    <jurisdiction>DE</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>1985-03-22</incorporated>
+    <registered_address>266 Beech Court, Berlin</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001804</record_id>
+    <legal_name>Premier Pharma AG</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>JP-6704492</registration_id>
+    <jurisdiction>JP</jurisdiction>
+    <incorporated>1998-03-16</incorporated>
+    <registered_address>256 Quay Boulevard, Osaka</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001805</record_id>
+    <legal_name>Premier Pharma AG</legal_name>
+    <entity_kind>Company</entity_kind>
+    <jurisdiction>JP</jurisdiction>
+    <registered_address>256 Quay Boulevard, Osaka</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001806</record_id>
+    <legal_name>Ember Aerospace Group</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>TR-3237541</registration_id>
+    <jurisdiction>TR</jurisdiction>
+    <sector>logistics</sector>
+    <incorporated>2017-08-13</incorporated>
+    <registered_address>183 Sycamore Square, Istanbul</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001807</record_id>
+    <legal_name>United Telecom Limited</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>AE-2460835</registration_id>
+    <jurisdiction>AE</jurisdiction>
+    <sector>manufacturing</sector>
+    <incorporated>1975-02-09</incorporated>
+    <registered_address>46 Ironworks Drive, Dubai</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001808</record_id>
+    <legal_name>Precision Systems Ltd</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>NL-4928098</registration_id>
+    <jurisdiction>NL</jurisdiction>
+    <incorporated>1998-11-09</incorporated>
+    <registered_address>208 Pine Lane, Amsterdam</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001812</record_id>
+    <legal_name>Alpine Trading Holdings</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CA-6371452</registration_id>
+    <jurisdiction>CA</jurisdiction>
+    <sector>mining</sector>
+    <incorporated>1989-11-11</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001813</record_id>
+    <legal_name>Pioneer Shipping Corp</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>NL-6941937</registration_id>
+    <jurisdiction>NL</jurisdiction>
+    <sector>retail</sector>
+    <incorporated>1982-08-17</incorporated>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001814</record_id>
+    <legal_name>Pacific Ventures Inc</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>IE-9515926</registration_id>
+    <jurisdiction>IE</jurisdiction>
+    <incorporated>1973-09-07</incorporated>
+    <registered_address>147 Kings Road, Dublin</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001815</record_id>
+    <legal_name>Pacific VVentures Inc</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>IE-9515926</registration_id>
+    <jurisdiction>IE</jurisdiction>
+    <sector>finance</sector>
+    <incorporated>1973-09-07</incorporated>
+    <registered_address>147 Kings Road, Dublin</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001816</record_id>
+    <legal_name>Allied Wholesale BV</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>EG-2120954</registration_id>
+    <jurisdiction>EG</jurisdiction>
+    <sector>manufacturing</sector>
+    <incorporated>1972-10-26</incorporated>
+    <registered_address>298 Windsor Place, Cairo</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001817</record_id>
+    <legal_name>Southern Aerospace AG</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CO-4490119</registration_id>
+    <jurisdiction>CO</jurisdiction>
+    <incorporated>1992-06-12</incorporated>
+    <registered_address>259 Queens Court, Bogota</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001818</record_id>
+    <legal_name>Vertex Retail AG</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>ZA-4223585</registration_id>
+    <jurisdiction>ZA</jurisdiction>
+    <sector>manufacturing</sector>
+    <incorporated>1992-05-20</incorporated>
+    <registered_address>97 Mount Road, Johannesburg</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001819</record_id>
+    <legal_name>Coastal Steel Group</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>PL-1238332</registration_id>
+    <jurisdiction>PL</jurisdiction>
+    <sector>agriculture</sector>
+    <registered_address>226 Grove Road, Gdansk</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001821</record_id>
+    <legal_name>Pioneer Textiles Holdings</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>AE-9510197</registration_id>
+    <jurisdiction>AE</jurisdiction>
+    <sector>healthcare</sector>
+    <incorporated>1988-07-03</incorporated>
+    <registered_address>233 Dock Road, Dubai</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001822</record_id>
+    <legal_name>Reliable Marine Limited</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CA-2127758</registration_id>
+    <jurisdiction>CA</jurisdiction>
+    <sector>healthcare</sector>
+    <incorporated>2022-05-23</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001823</record_id>
+    <legal_name>The Reliable Marine Limited</legal_name>
+    <entity_kind>Company</entity_kind>
+    <jurisdiction>CA</jurisdiction>
+    <sector>healthcare</sector>
+    <incorporated>2022-05-23</incorporated>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001825</record_id>
+    <legal_name>Ironbridge Agriculture Holdings</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>IN-6194015</registration_id>
+    <jurisdiction>IN</jurisdiction>
+    <registered_address>237 Quay Street, Mumbai</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001826</record_id>
+    <legal_name>Ironbridge Agriculture Holdings</legal_name>
+    <entity_kind>Company</entity_kind>
+    <jurisdiction>IN</jurisdiction>
+    <sector>logistics</sector>
+    <incorporated>1976-11-18</incorporated>
+    <registered_address>237 Quay Street, Mumbai</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001827</record_id>
+    <legal_name>Pacific Systems Co</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>US-4375888</registration_id>
+    <jurisdiction>US</jurisdiction>
+    <sector>retail</sector>
+    <incorporated>1981-04-05</incorporated>
+    <registered_address>288 Chestnut Place, New York</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001828</record_id>
+    <legal_name>Aurora Packaging Limited</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>AR-7120423</registration_id>
+    <jurisdiction>AR</jurisdiction>
+    <sector>healthcare</sector>
+    <incorporated>2007-04-24</incorporated>
+    <registered_address>214 Mill Place, Buenos Aires</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001829</record_id>
+    <legal_name>Advanced Rail GmbH</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>KE-2955671</registration_id>
+    <jurisdiction>KE</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>1976-06-09</incorporated>
+    <registered_address>113 York Court, Nairobi</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001830</record_id>
+    <legal_name>Advanced Rail LLC</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <jurisdiction>KE</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>1976-06-09</incorporated>
+    <registered_address>113 York Court, Nairobi</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001831</record_id>
+    <legal_name>Integrated Networks BV</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>IN-9513896</registration_id>
+    <jurisdiction>IN</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>2006-08-20</incorporated>
+    <registered_address>102 Mill Place, Mumbai</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001832</record_id>
+    <legal_name>Pacific Trading Holdings</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>IT-5201680</registration_id>
+    <jurisdiction>IT</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>1981-12-11</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001833</record_id>
+    <legal_name>Premier Materials Inc</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>IN-9794036</registration_id>
+    <jurisdiction>IN</jurisdiction>
+    <sector>logistics</sector>
+    <incorporated>2002-07-20</incorporated>
+    <registered_address>178 Manor Place, Chennai</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001834</record_id>
+    <legal_name>Atlantic Construction AG</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>ZA-3788395</registration_id>
+    <jurisdiction>ZA</jurisdiction>
+    <sector>technology</sector>
+    <incorporated>2016-09-22</incorporated>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001835</record_id>
+    <legal_name>Continental Networks Holdings</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>CL-6450534</registration_id>
+    <jurisdiction>CL</jurisdiction>
+    <sector>finance</sector>
+    <incorporated>1981-06-04</incorporated>
+    <registered_address>118 Maple Place, Santiago</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001836</record_id>
+    <legal_name>Premier Security PLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>US-2125874</registration_id>
+    <jurisdiction>US</jurisdiction>
+    <sector>manufacturing</sector>
+    <incorporated>2020-06-08</incorporated>
+    <registered_address>172 London Road, Los Angeles</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001837</record_id>
+    <legal_name>Baltic Construction Inc</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>PL-6095551</registration_id>
+    <jurisdiction>PL</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>2013-01-28</incorporated>
+    <registered_address>90 Ironworks Road, Warsaw</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001838</record_id>
+    <legal_name>Summit Security Co</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>US-1517848</registration_id>
+    <jurisdiction>US</jurisdiction>
+    <sector>technology</sector>
+    <incorporated>1990-03-07</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001840</record_id>
+    <legal_name>Maple Partners Corp</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>PL-2212136</registration_id>
+    <jurisdiction>PL</jurisdiction>
+    <incorporated>2014-11-26</incorporated>
+    <registered_address>183 Castle Square, Gdansk</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001841</record_id>
+    <legal_name>Ember Construction Holdings</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>ES-6906398</registration_id>
+    <jurisdiction>ES</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>2009-07-08</incorporated>
+    <registered_address>212 Cedar Avenue, Barcelona</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001843</record_id>
+    <legal_name>Aurora Freight Holdings</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>US-2516726</registration_id>
+    <jurisdiction>US</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>2002-12-21</incorporated>
+    <registered_address>178 Ash Place, Houston</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001844</record_id>
+    <legal_name>Helix Capital Group</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>CA-3587621</registration_id>
+    <jurisdiction>CA</jurisdiction>
+    <sector>energy</sector>
+    <incorporated>2011-03-29</incorporated>
+    <registered_address>16 River Place, Toronto</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001845</record_id>
+    <legal_name>Helix Capital Inc</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <jurisdiction>CA</jurisdiction>
+    <sector>energy</sector>
+    <registered_address>16 River Place, Toronto</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001846</record_id>
+    <legal_name>Coastal Construction SA</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>US-8430216</registration_id>
+    <jurisdiction>US</jurisdiction>
+    <sector>finance</sector>
+    <incorporated>1984-09-14</incorporated>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001847</record_id>
+    <legal_name>Nordic Security GmbH</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>IE-4251201</registration_id>
+    <jurisdiction>IE</jurisdiction>
+    <incorporated>2022-11-02</incorporated>
+    <registered_address>209 Foundry Boulevard, Dublin</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001848</record_id>
+    <legal_name>Western Software PLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>MA-9936887</registration_id>
+    <jurisdiction>MA</jurisdiction>
+    <sector>retail</sector>
+    <incorporated>2014-06-04</incorporated>
+    <registered_address>124 Beech Street, Casablanca</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001849</record_id>
+    <legal_name>Summit Materials PLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CA-5565449</registration_id>
+    <jurisdiction>CA</jurisdiction>
+    <sector>healthcare</sector>
+    <incorporated>2014-06-10</incorporated>
+    <registered_address>261 Victoria Street, Toronto</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001850</record_id>
+    <legal_name>Solstice Logistics Ltd</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CN-1932739</registration_id>
+    <jurisdiction>CN</jurisdiction>
+    <sector>energy</sector>
+    <incorporated>1973-02-18</incorporated>
+    <registered_address>231 York Square, Shanghai</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001851</record_id>
+    <legal_name>Advanced Consulting Ltd</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>ZA-5635450</registration_id>
+    <jurisdiction>ZA</jurisdiction>
+    <incorporated>1979-05-22</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001854</record_id>
+    <legal_name>Dynamic Automotive SA</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>HK-8856102</registration_id>
+    <jurisdiction>HK</jurisdiction>
+    <incorporated>2004-11-30</incorporated>
+    <registered_address>221 Station Place, Hong Kong</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001855</record_id>
+    <legal_name>Dynamic Packaging Corp</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>US-1358146</registration_id>
+    <jurisdiction>US</jurisdiction>
+    <sector>finance</sector>
+    <incorporated>2017-05-17</incorporated>
+    <registered_address>52 Ironworks Lane, Los Angeles</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001856</record_id>
+    <legal_name>Helix Marine Corp</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>PT-6464405</registration_id>
+    <jurisdiction>PT</jurisdiction>
+    <sector>energy</sector>
+    <incorporated>1980-07-08</incorporated>
+    <registered_address>114 Manor Road, Lisbon</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001857</record_id>
+    <legal_name>Helix Marine Holdings</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <jurisdiction>PT</jurisdiction>
+    <sector>energy</sector>
+    <incorporated>1980-07-08</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001858</record_id>
+    <legal_name>Continental Telecom Group</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>FI-1561977</registration_id>
+    <jurisdiction>FI</jurisdiction>
+    <sector>technology</sector>
+    <incorporated>2002-01-28</incorporated>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001859</record_id>
+    <legal_name>Boreal Ventures SA</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>KE-7341872</registration_id>
+    <jurisdiction>KE</jurisdiction>
+    <sector>manufacturing</sector>
+    <incorporated>1999-01-13</incorporated>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001860</record_id>
+    <legal_name>Continental Marine Group</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>US-8439058</registration_id>
+    <jurisdiction>US</jurisdiction>
+    <sector>healthcare</sector>
+    <incorporated>1996-12-15</incorporated>
+    <registered_address>153 Willow Square, New York</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001863</record_id>
+    <legal_name>Zenith Capital Inc</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>IN-6429290</registration_id>
+    <jurisdiction>IN</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>1975-06-07</incorporated>
+    <registered_address>91 Chestnut Boulevard, Chennai</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001864</record_id>
+    <legal_name>Ember Networks AG</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>BR-3322079</registration_id>
+    <jurisdiction>BR</jurisdiction>
+    <sector>healthcare</sector>
+    <incorporated>1995-01-08</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001868</record_id>
+    <legal_name>Cedar Retail AG</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>ZA-9889191</registration_id>
+    <jurisdiction>ZA</jurisdiction>
+    <sector>healthcare</sector>
+    <incorporated>1991-06-12</incorporated>
+    <registered_address>44 Albert Street, Johannesburg</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001869</record_id>
+    <legal_name>Southern Partners Ltd</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CO-7380431</registration_id>
+    <jurisdiction>CO</jurisdiction>
+    <incorporated>2002-04-28</incorporated>
+    <registered_address>227 Kings Place, Bogota</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001870</record_id>
+    <legal_name>Dynamic Engineering BV</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>GB-5901835</registration_id>
+    <jurisdiction>GB</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>1988-11-13</incorporated>
+    <registered_address>153 Canal Place, London</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001871</record_id>
+    <legal_name>Northern Construction SA</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>NO-7592298</registration_id>
+    <jurisdiction>NO</jurisdiction>
+    <sector>finance</sector>
+    <incorporated>1988-10-12</incorporated>
+    <registered_address>40 Hill Lane, Oslo</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001872</record_id>
+    <legal_name>Ember Beverages Holdings</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>NZ-6227720</registration_id>
+    <jurisdiction>NZ</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>1974-05-28</incorporated>
+    <registered_address>264 Grove Boulevard, Auckland</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001873</record_id>
+    <legal_name>Orion Energy Holdings</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>JP-7512733</registration_id>
+    <jurisdiction>JP</jurisdiction>
+    <sector>energy</sector>
+    <incorporated>2006-12-20</incorporated>
+    <registered_address>121 Sycamore Place, Tokyo</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001875</record_id>
+    <legal_name>Nova Freight PLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>ZA-1734162</registration_id>
+    <jurisdiction>ZA</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>1975-05-25</incorporated>
+    <registered_address>94 Lake Street, Johannesburg</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001876</record_id>
+    <legal_name>Amber Machinery PLC</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>MA-6238913</registration_id>
+    <jurisdiction>MA</jurisdiction>
+    <sector>manufacturing</sector>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001878</record_id>
+    <legal_name>Ember Security Co</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>CN-1510553</registration_id>
+    <jurisdiction>CN</jurisdiction>
+    <sector>healthcare</sector>
+    <registered_address>223 Canal Road, Shanghai</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001879</record_id>
+    <legal_name>Aurora Power LLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>BR-3782239</registration_id>
+    <jurisdiction>BR</jurisdiction>
+    <sector>retail</sector>
+    <incorporated>1996-04-05</incorporated>
+    <registered_address>297 Green Avenue, Santos</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001881</record_id>
+    <legal_name>Birch Construction</legal_name>
+    <entity_kind>Company</entity_kind>
+    <jurisdiction>NG</jurisdiction>
+    <sector>energy</sector>
+    <incorporated>2007-06-02</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001882</record_id>
+    <legal_name>Nordic Chemicals Group</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>AT-4864695</registration_id>
+    <jurisdiction>AT</jurisdiction>
+    <sector>finance</sector>
+    <incorporated>2015-05-19</incorporated>
+    <registered_address>145 Grove Street, Vienna</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001883</record_id>
+    <legal_name>Aurora Fisheries Ltd</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>ES-1441248</registration_id>
+    <jurisdiction>ES</jurisdiction>
+    <sector>finance</sector>
+    <incorporated>2016-11-24</incorporated>
+    <registered_address>211 Bank Drive, Barcelona</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001884</record_id>
+    <legal_name>AURORA FISHERIES LTD</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>ES-1441248</registration_id>
+    <jurisdiction>ES</jurisdiction>
+    <sector>finance</sector>
+    <registered_address>211 Bank Drive, Barcelona</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001885</record_id>
+    <legal_name>Ironbridge Beverages SA</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>HK-2757793</registration_id>
+    <jurisdiction>HK</jurisdiction>
+    <sector>manufacturing</sector>
+    <incorporated>1975-04-29</incorporated>
+    <registered_address>27 Quay Drive, Hong Kong</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001886</record_id>
+    <legal_name>Tidal Semiconductors GmbH</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>PL-9457812</registration_id>
+    <jurisdiction>PL</jurisdiction>
+    <sector>retail</sector>
+    <incorporated>1994-11-09</incorporated>
+    <registered_address>272 Hill Court, Warsaw</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001887</record_id>
+    <legal_name>Baltic Machinery Ltd</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>DK-8884678</registration_id>
+    <jurisdiction>DK</jurisdiction>
+    <sector>technology</sector>
+    <incorporated>1993-08-16</incorporated>
+    <registered_address>54 Market Street, Copenhagen</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001888</record_id>
+    <legal_name>Precision Consulting Corp</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>AT-4622956</registration_id>
+    <jurisdiction>AT</jurisdiction>
+    <sector>technology</sector>
+    <incorporated>2022-02-10</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001889</record_id>
+    <legal_name>Northern Wholesale Ltd</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>BR-8169805</registration_id>
+    <jurisdiction>BR</jurisdiction>
+    <sector>energy</sector>
+    <incorporated>1987-08-12</incorporated>
+    <registered_address>205 Quay Square, Sao Paulo</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001890</record_id>
+    <legal_name>Willow Agriculture Inc</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>JP-4694570</registration_id>
+    <jurisdiction>JP</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>1971-01-10</incorporated>
+    <registered_address>108 Spring Court, Tokyo</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001891</record_id>
+    <legal_name>Tidal Shipping Limited</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>ES-9201294</registration_id>
+    <jurisdiction>ES</jurisdiction>
+    <sector>technology</sector>
+    <incorporated>1997-04-29</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001892</record_id>
+    <legal_name>Zenith Ventures Corp</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CA-6643721</registration_id>
+    <jurisdiction>CA</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>2021-08-01</incorporated>
+    <registered_address>246 Canal Lane, Toronto</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001894</record_id>
+    <legal_name>Global Security SA</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>AE-8119299</registration_id>
+    <jurisdiction>AE</jurisdiction>
+    <sector>energy</sector>
+    <registered_address>52 Lake Court, Dubai</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001895</record_id>
+    <legal_name>Integrated Automotive PLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>NG-3439186</registration_id>
+    <jurisdiction>NG</jurisdiction>
+    <sector>energy</sector>
+    <incorporated>2004-07-17</incorporated>
+    <registered_address>168 Quay Avenue, Lagos</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001896</record_id>
+    <legal_name>Ironbridge Analytics LLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>IN-2073428</registration_id>
+    <jurisdiction>IN</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>2006-04-11</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001897</record_id>
+    <legal_name>Redwood Engineering Inc</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>JP-6383220</registration_id>
+    <jurisdiction>JP</jurisdiction>
+    <sector>retail</sector>
+    <incorporated>2003-01-20</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001898</record_id>
+    <legal_name>Vertex Tools Holdings</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>FR-8458524</registration_id>
+    <jurisdiction>FR</jurisdiction>
+    <sector>logistics</sector>
+    <incorporated>2003-02-27</incorporated>
+    <registered_address>211 Station Avenue, Paris</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001899</record_id>
+    <legal_name>Summit Machinery BV</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>NL-6125508</registration_id>
+    <jurisdiction>NL</jurisdiction>
+    <sector>healthcare</sector>
+    <incorporated>1983-10-21</incorporated>
+    <registered_address>233 York Drive, Amsterdam</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001900</record_id>
+    <legal_name>Cascade Foods Group</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>US-6397278</registration_id>
+    <jurisdiction>US</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>1994-10-01</incorporated>
+    <registered_address>229 Ash Court, Los Angeles</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001901</record_id>
+    <legal_name>Horizon Automotive AG</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>AR-9314204</registration_id>
+    <jurisdiction>AR</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>2011-03-26</incorporated>
+    <registered_address>62 Chapel Court, Buenos Aires</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001902</record_id>
+    <legal_name>Baltic Recycling Ltd</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>FR-3028659</registration_id>
+    <jurisdiction>FR</jurisdiction>
+    <incorporated>1988-01-12</incorporated>
+    <registered_address>51 River Place, Paris</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001903</record_id>
+    <legal_name>Global Mining SA</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>US-6465937</registration_id>
+    <jurisdiction>US</jurisdiction>
+    <sector>finance</sector>
+    <incorporated>1970-10-31</incorporated>
+    <registered_address>211 Chestnut Drive, Houston</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001906</record_id>
+    <legal_name>QUANTUM AEROSPACE PLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>US-7441613</registration_id>
+    <jurisdiction>US</jurisdiction>
+    <incorporated>2011-12-07</incorporated>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001907</record_id>
+    <legal_name>Vertex Automotive PLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CA-8305250</registration_id>
+    <jurisdiction>CA</jurisdiction>
+    <sector>mining</sector>
+    <incorporated>2006-06-03</incorporated>
+    <registered_address>166 Grove Street, Vancouver</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001908</record_id>
+    <legal_name>Pioneer Agriculture Holdings</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>TR-8824253</registration_id>
+    <jurisdiction>TR</jurisdiction>
+    <sector>energy</sector>
+    <incorporated>2019-05-11</incorporated>
+    <registered_address>7 Pine Square, Istanbul</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001909</record_id>
+    <legal_name>Stonegate Analytics BV</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CA-6987756</registration_id>
+    <jurisdiction>CA</jurisdiction>
+    <sector>technology</sector>
+    <incorporated>1999-10-23</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001910</record_id>
+    <legal_name>Atlantic Freight BV</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>NZ-9266335</registration_id>
+    <jurisdiction>NZ</jurisdiction>
+    <sector>retail</sector>
+    <incorporated>1993-12-12</incorporated>
+    <registered_address>149 Mill Avenue, Auckland</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001911</record_id>
+    <legal_name>Horizon Biotech GmbH</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>SG-2055431</registration_id>
+    <jurisdiction>SG</jurisdiction>
+    <sector>healthcare</sector>
+    <incorporated>2002-11-08</incorporated>
+    <registered_address>45 Quay Boulevard, Singapore</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001913</record_id>
+    <legal_name>Vector Devices Group</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>IE-6626848</registration_id>
+    <jurisdiction>IE</jurisdiction>
+    <incorporated>1992-04-10</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001914</record_id>
+    <legal_name>Keystone Wholesale BV</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>FR-5212260</registration_id>
+    <jurisdiction>FR</jurisdiction>
+    <sector>logistics</sector>
+    <incorporated>1992-02-04</incorporated>
+    <registered_address>230 Sycamore Drive, Paris</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001915</record_id>
+    <legal_name>Meridian Telecom BV</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>PE-1199966</registration_id>
+    <jurisdiction>PE</jurisdiction>
+    <sector>telecom</sector>
+    <registered_address>261 Station Square, Lima</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001916</record_id>
+    <legal_name>Vertex Aerospace PLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>US-6725632</registration_id>
+    <jurisdiction>US</jurisdiction>
+    <sector>finance</sector>
+    <incorporated>2016-06-28</incorporated>
+    <registered_address>222 Priory Street, New York</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001919</record_id>
+    <legal_name>Tidal Metals Group</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>ES-6946228</registration_id>
+    <jurisdiction>ES</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>2014-01-18</incorporated>
+    <registered_address>263 Bank Road, Madrid</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001920</record_id>
+    <legal_name>Sterling Marine Ltd</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>IN-3418737</registration_id>
+    <jurisdiction>IN</jurisdiction>
+    <sector>agriculture</sector>
+    <registered_address>166 London Avenue, Chennai</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001921</record_id>
+    <legal_name>Sterling Marine AG</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>IN-3418737</registration_id>
+    <jurisdiction>IN</jurisdiction>
+    <incorporated>2020-07-23</incorporated>
+    <registered_address>166, london avenue, chennai</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001923</record_id>
+    <legal_name>Coastal Partners PLC</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>PL-4290759</registration_id>
+    <jurisdiction>PL</jurisdiction>
+    <sector>agriculture</sector>
+    <registered_address>190 Rose Place, Warsaw</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001925</record_id>
+    <legal_name>Atlantic Shipping LLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CN-5802704</registration_id>
+    <jurisdiction>CN</jurisdiction>
+    <incorporated>1993-12-30</incorporated>
+    <registered_address>233 Manor Court, Shanghai</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001926</record_id>
+    <legal_name>Strategic Materials Co</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>CN-8862814</registration_id>
+    <jurisdiction>CN</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>2021-06-01</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001927</record_id>
+    <legal_name>Atlas Wholesale Inc</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>NL-5142288</registration_id>
+    <jurisdiction>NL</jurisdiction>
+    <sector>technology</sector>
+    <incorporated>2012-01-05</incorporated>
+    <registered_address>286 Green Place, Rotterdam</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001928</record_id>
+    <legal_name>Eastern Beverages AG</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>CN-3175531</registration_id>
+    <jurisdiction>CN</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>1982-01-06</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001929</record_id>
+    <legal_name>Strategic Fisheries GmbH</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CA-2674492</registration_id>
+    <jurisdiction>CA</jurisdiction>
+    <sector>energy</sector>
+    <incorporated>1995-04-19</incorporated>
+    <registered_address>270 Oak Place, Toronto</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001932</record_id>
+    <legal_name>Onyx Power BV</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>JP-9670140</registration_id>
+    <jurisdiction>JP</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>2008-12-25</incorporated>
+    <registered_address>111 Beech Place, Osaka</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001934</record_id>
+    <legal_name>Advanced Materials LLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>NZ-9475540</registration_id>
+    <jurisdiction>NZ</jurisdiction>
+    <sector>finance</sector>
+    <incorporated>2022-05-05</incorporated>
+    <registered_address>195 Cedar Drive, Auckland</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001935</record_id>
+    <legal_name>Integrated Automotive Co</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>JP-1505971</registration_id>
+    <jurisdiction>JP</jurisdiction>
+    <incorporated>1978-09-28</incorporated>
+    <registered_address>131 Green Square, Tokyo</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001937</record_id>
+    <legal_name>Allied Medical Co</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>FR-7611522</registration_id>
+    <jurisdiction>FR</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>2007-12-31</incorporated>
+    <registered_address>179 Beech Avenue, Marseille</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001938</record_id>
+    <legal_name>Granite Semiconductors Inc</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>JP-6495320</registration_id>
+    <jurisdiction>JP</jurisdiction>
+    <sector>finance</sector>
+    <incorporated>1990-10-25</incorporated>
+    <registered_address>222 Dock Court, Osaka</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001940</record_id>
+    <legal_name>Onyx Engineering Limited</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>PL-1591068</registration_id>
+    <jurisdiction>PL</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>2013-03-09</incorporated>
+    <registered_address>136 Hill Place, Gdansk</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001941</record_id>
+    <legal_name>Pioneer Systems Group</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>JP-7543922</registration_id>
+    <jurisdiction>JP</jurisdiction>
+    <sector>healthcare</sector>
+    <incorporated>2007-12-20</incorporated>
+    <registered_address>257 Rose Lane, Osaka</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001942</record_id>
+    <legal_name>Baltic Timber Inc</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CA-8961607</registration_id>
+    <jurisdiction>CA</jurisdiction>
+    <sector>logistics</sector>
+    <incorporated>2020-04-05</incorporated>
+    <registered_address>48 Poplar Street, Toronto</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001944</record_id>
+    <legal_name>Precision Telecom Limited</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>SE-6652152</registration_id>
+    <jurisdiction>SE</jurisdiction>
+    <sector>telecom</sector>
+    <registered_address>206 York Street, Stockholm</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001945</record_id>
+    <legal_name>Premier Packaging Holdings</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>US-6040881</registration_id>
+    <jurisdiction>US</jurisdiction>
+    <sector>logistics</sector>
+    <incorporated>2014-12-26</incorporated>
+    <registered_address>56 Mill Lane, Los Angeles</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001946</record_id>
+    <legal_name>Reliable Telecom AG</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CN-7586181</registration_id>
+    <jurisdiction>CN</jurisdiction>
+    <sector>retail</sector>
+    <incorporated>2009-07-14</incorporated>
+    <registered_address>236 Quay Street, Shanghai</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001948</record_id>
+    <legal_name>Pioneer Power Inc</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>TR-9988298</registration_id>
+    <jurisdiction>TR</jurisdiction>
+    <sector>retail</sector>
+    <incorporated>1995-10-05</incorporated>
+    <registered_address>39 Pine Boulevard, Istanbul</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001949</record_id>
+    <legal_name>Alpine Water Limited</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>JP-7116762</registration_id>
+    <jurisdiction>JP</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>2000-02-22</incorporated>
+    <registered_address>286 Cross Avenue, Tokyo</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001950</record_id>
+    <legal_name>Onyx Security LLC</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>DK-3975201</registration_id>
+    <jurisdiction>DK</jurisdiction>
+    <sector>manufacturing</sector>
+    <incorporated>1989-12-27</incorporated>
+    <registered_address>121 Cedar Avenue, Copenhagen</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001952</record_id>
+    <legal_name>Pacific Machinery Co</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>EG-1824058</registration_id>
+    <jurisdiction>EG</jurisdiction>
+    <sector>retail</sector>
+    <incorporated>2018-06-07</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001953</record_id>
+    <legal_name>Pacific Machinery</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>EG-1824058</registration_id>
+    <jurisdiction>EG</jurisdiction>
+    <sector>retail</sector>
+    <registered_address>Elm Pl 246, Cairo</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001954</record_id>
+    <legal_name>Granite Plastics BV</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>PA-8159988</registration_id>
+    <jurisdiction>PA</jurisdiction>
+    <sector>retail</sector>
+    <incorporated>2003-10-26</incorporated>
+    <registered_address>100 Lake Drive, Panama City</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001957</record_id>
+    <legal_name>Sterling Marine AG</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>HK-4963497</registration_id>
+    <jurisdiction>HK</jurisdiction>
+    <sector>mining</sector>
+    <incorporated>2006-10-03</incorporated>
+    <registered_address>194 Church Square, Hong Kong</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001958</record_id>
+    <legal_name>Strategic Fisheries GmbH</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>PE-6023750</registration_id>
+    <jurisdiction>PE</jurisdiction>
+    <sector>mining</sector>
+    <incorporated>2015-05-24</incorporated>
+    <registered_address>178 Mount Court, Lima</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001959</record_id>
+    <legal_name>Ironbridge Materials Inc</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CN-6370937</registration_id>
+    <jurisdiction>CN</jurisdiction>
+    <incorporated>1986-03-31</incorporated>
+    <registered_address>174 Quay Drive, Shanghai</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001960</record_id>
+    <legal_name>Redwood Power Group</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>AU-2365387</registration_id>
+    <jurisdiction>AU</jurisdiction>
+    <sector>telecom</sector>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001961</record_id>
+    <legal_name>Pacific Tools Limited</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>FI-7371718</registration_id>
+    <jurisdiction>FI</jurisdiction>
+    <sector>finance</sector>
+    <incorporated>1998-11-24</incorporated>
+    <registered_address>282 Pine Drive, Helsinki</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001962</record_id>
+    <legal_name>Allied Mining LLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>ES-4930783</registration_id>
+    <jurisdiction>ES</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>1992-02-27</incorporated>
+    <registered_address>29 Sycamore Place, Barcelona</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001963</record_id>
+    <legal_name>Ivory Pharma BV</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CA-7766911</registration_id>
+    <jurisdiction>CA</jurisdiction>
+    <sector>energy</sector>
+    <incorporated>1970-01-04</incorporated>
+    <registered_address>269 Foundry Square, Toronto</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001965</record_id>
+    <legal_name>Western Logistics Group</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>PA-5904590</registration_id>
+    <jurisdiction>PA</jurisdiction>
+    <sector>logistics</sector>
+    <registered_address>187 Rose Street, Panama City</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001966</record_id>
+    <legal_name>Vector Construction GmbH</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>ZA-9670359</registration_id>
+    <jurisdiction>ZA</jurisdiction>
+    <sector>mining</sector>
+    <registered_address>177 Grove Place, Durban</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001967</record_id>
+    <legal_name>Crimson Machinery Group</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>ES-5663408</registration_id>
+    <jurisdiction>ES</jurisdiction>
+    <sector>manufacturing</sector>
+    <incorporated>1998-04-29</incorporated>
+    <registered_address>284 Mill Square, Madrid</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001968</record_id>
+    <legal_name>Aurora Construction GmbH</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>PL-3381277</registration_id>
+    <jurisdiction>PL</jurisdiction>
+    <sector>mining</sector>
+    <incorporated>2009-03-29</incorporated>
+    <registered_address>268 York Court, Warsaw</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001969</record_id>
+    <legal_name>Dynamic Mining GmbH</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>ZA-5065656</registration_id>
+    <jurisdiction>ZA</jurisdiction>
+    <incorporated>2019-08-05</incorporated>
+    <registered_address>231 Church Avenue, Johannesburg</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001970</record_id>
+    <legal_name>Allied Mining SA</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>ES-8148834</registration_id>
+    <jurisdiction>ES</jurisdiction>
+    <sector>logistics</sector>
+    <incorporated>1987-03-31</incorporated>
+    <registered_address>290 Station Square, Madrid</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001972</record_id>
+    <legal_name>Aurora Water Group</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>NO-2685833</registration_id>
+    <jurisdiction>NO</jurisdiction>
+    <sector>technology</sector>
+    <incorporated>1970-04-09</incorporated>
+    <registered_address>164 Poplar Boulevard, Oslo</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001973</record_id>
+    <legal_name>Premier Wholesale Limited</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CN-6371339</registration_id>
+    <jurisdiction>CN</jurisdiction>
+    <registered_address>271 Canal Avenue, Shanghai</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001974</record_id>
+    <legal_name>Nova Rail Ltd</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>US-6083078</registration_id>
+    <jurisdiction>US</jurisdiction>
+    <sector>mining</sector>
+    <incorporated>2022-01-08</incorporated>
+    <registered_address>126 Queens Place, Chicago</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001975</record_id>
+    <legal_name>Northern Shipping Holdings</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>SE-6977619</registration_id>
+    <jurisdiction>SE</jurisdiction>
+    <incorporated>1974-01-15</incorporated>
+    <registered_address>22 Station Drive, Stockholm</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001976</record_id>
+    <legal_name>Apex Analytics PLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>SE-6163197</registration_id>
+    <jurisdiction>SE</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>1991-09-17</incorporated>
+    <registered_address>171 Harbour Court, Stockholm</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001977</record_id>
+    <legal_name>Eastern Waste BV</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>IE-9128784</registration_id>
+    <jurisdiction>IE</jurisdiction>
+    <sector>energy</sector>
+    <incorporated>1973-06-11</incorporated>
+    <registered_address>269 Ash Lane, Dublin</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001978</record_id>
+    <legal_name>Cascade Electronics Co</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>EG-1681601</registration_id>
+    <jurisdiction>EG</jurisdiction>
+    <sector>logistics</sector>
+    <incorporated>1973-02-16</incorporated>
+    <registered_address>134 Cedar Lane, Cairo</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001979</record_id>
+    <legal_name>Baltic Metals Holdings</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>FI-9421521</registration_id>
+    <jurisdiction>FI</jurisdiction>
+    <sector>logistics</sector>
+    <registered_address>108 Park Boulevard, Helsinki</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001980</record_id>
+    <legal_name>Orion Medical LLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>IN-7120905</registration_id>
+    <jurisdiction>IN</jurisdiction>
+    <sector>energy</sector>
+    <incorporated>1974-11-26</incorporated>
+    <registered_address>52 Lake Drive, Chennai</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001981</record_id>
+    <legal_name>Nordic Capital BV</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>NG-3889293</registration_id>
+    <jurisdiction>NG</jurisdiction>
+    <incorporated>1984-07-07</incorporated>
+    <registered_address>182 Foundry Drive, Lagos</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001983</record_id>
+    <legal_name>Ironbridge Waste Corp</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>KE-8002686</registration_id>
+    <jurisdiction>KE</jurisdiction>
+    <sector>energy</sector>
+    <incorporated>1999-11-15</incorporated>
+    <registered_address>19 Albert Drive, Nairobi</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001984</record_id>
+    <legal_name>Aurora Ventures Corp</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CN-5310929</registration_id>
+    <jurisdiction>CN</jurisdiction>
+    <sector>healthcare</sector>
+    <registered_address>294 Queens Lane, Shenzhen</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001986</record_id>
+    <legal_name>Coastal Devices Limited</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>ES-4209174</registration_id>
+    <jurisdiction>ES</jurisdiction>
+    <sector>healthcare</sector>
+    <incorporated>1995-05-04</incorporated>
+    <registered_address>80 Elm Court, Barcelona</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001987</record_id>
+    <legal_name>Pacific Power Ltd</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>KE-5583039</registration_id>
+    <jurisdiction>KE</jurisdiction>
+    <sector>healthcare</sector>
+    <incorporated>1981-11-21</incorporated>
+    <registered_address>186 Sycamore Avenue, Nairobi</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001988</record_id>
+    <legal_name>Continental Pharma SA</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>US-7564783</registration_id>
+    <jurisdiction>US</jurisdiction>
+    <sector>manufacturing</sector>
+    <incorporated>1986-11-18</incorporated>
+    <registered_address>106 Oak Street, Miami</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001989</record_id>
+    <legal_name>Vector Engineering LLC</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>KE-8206562</registration_id>
+    <jurisdiction>KE</jurisdiction>
+    <sector>mining</sector>
+    <incorporated>2009-05-20</incorporated>
+    <registered_address>150 Harbour Court, Nairobi</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001992</record_id>
+    <legal_name>Ironbridge Beverages BV</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>AR-4717968</registration_id>
+    <jurisdiction>AR</jurisdiction>
+    <sector>retail</sector>
+    <incorporated>1986-12-29</incorporated>
+    <registered_address>103 Kings Court, Buenos Aires</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001993</record_id>
+    <legal_name>Birch Metals AG</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>ZA-9866857</registration_id>
+    <jurisdiction>ZA</jurisdiction>
+    <sector>retail</sector>
+    <incorporated>2002-10-12</incorporated>
+    <registered_address>100 Park Road, Johannesburg</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001994</record_id>
+    <legal_name>Nova Shipping Co</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>AR-1206563</registration_id>
+    <jurisdiction>AR</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>2014-11-13</incorporated>
+    <registered_address>216 Green Lane, Buenos Aires</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001995</record_id>
+    <legal_name>Birch Timber BV</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>US-3211698</registration_id>
+    <jurisdiction>US</jurisdiction>
+    <sector>telecom</sector>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001996</record_id>
+    <legal_name>Birch Paper AG</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>NZ-9328535</registration_id>
+    <jurisdiction>NZ</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>1971-08-02</incorporated>
+    <registered_address>203 Bridge Square, Auckland</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0001997</record_id>
+    <legal_name>Integrated Utilities Group</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>PL-3750775</registration_id>
+    <jurisdiction>PL</jurisdiction>
+    <sector>retail</sector>
+    <incorporated>1980-03-15</incorporated>
+    <registered_address>149 Station Boulevard, Warsaw</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001998</record_id>
+    <legal_name>Redwood Chemicals Ltd</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>PT-6725882</registration_id>
+    <jurisdiction>PT</jurisdiction>
+    <sector>logistics</sector>
+    <incorporated>2005-02-03</incorporated>
+    <registered_address>91 Hill Street, Lisbon</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0001999</record_id>
+    <legal_name>Cedar Fisheries AG</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>US-4876149</registration_id>
+    <jurisdiction>US</jurisdiction>
+    <incorporated>1985-02-03</incorporated>
+    <registered_address>237 Manor Square, New York</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002000</record_id>
+    <legal_name>Apex Metals Corp</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>ZA-5961687</registration_id>
+    <jurisdiction>ZA</jurisdiction>
+    <sector>finance</sector>
+    <registered_address>189 Grove Lane, Durban</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002002</record_id>
+    <legal_name>Apex Logistics Holdings</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>US-1525944</registration_id>
+    <jurisdiction>US</jurisdiction>
+    <sector>mining</sector>
+    <incorporated>2022-02-17</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002003</record_id>
+    <legal_name>Ivory Water GmbH</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>JP-8055228</registration_id>
+    <jurisdiction>JP</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>1993-09-28</incorporated>
+    <registered_address>10 Queens Street, Tokyo</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002004</record_id>
+    <legal_name>Ivory Water</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>JP-8055228</registration_id>
+    <jurisdiction>JP</jurisdiction>
+    <incorporated>1993-09-28</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002005</record_id>
+    <legal_name>Nordic Textiles Inc</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>DK-2585295</registration_id>
+    <jurisdiction>DK</jurisdiction>
+    <incorporated>1996-04-09</incorporated>
+    <registered_address>27 Chapel Avenue, Copenhagen</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002006</record_id>
+    <legal_name>Apex Aerospace Group</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>KE-7072992</registration_id>
+    <jurisdiction>KE</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>1972-08-03</incorporated>
+    <registered_address>284 Park Street, Nairobi</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002007</record_id>
+    <legal_name>Coastal Electronics GmbH</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>SG-2835886</registration_id>
+    <jurisdiction>SG</jurisdiction>
+    <sector>technology</sector>
+    <incorporated>1991-07-08</incorporated>
+    <registered_address>15 Market Avenue, Singapore</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002009</record_id>
+    <legal_name>Cedar Timber Holdings</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>US-3738287</registration_id>
+    <jurisdiction>US</jurisdiction>
+    <incorporated>2005-04-29</incorporated>
+    <registered_address>63 Elm Square, Chicago</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002010</record_id>
+    <legal_name>Falcon Pharma Holdings</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>SG-3637613</registration_id>
+    <jurisdiction>SG</jurisdiction>
+    <incorporated>1996-04-07</incorporated>
+    <registered_address>257 Oak Court, Singapore</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002011</record_id>
+    <legal_name>Advanced Logistics Co</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>NL-6388446</registration_id>
+    <jurisdiction>NL</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>1997-11-01</incorporated>
+    <registered_address>163 Mount Street, Amsterdam</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002012</record_id>
+    <legal_name>Ironbridge Utilities SA</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>IN-2749291</registration_id>
+    <jurisdiction>IN</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>1988-07-04</incorporated>
+    <registered_address>19 Queens Road, Mumbai</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002013</record_id>
+    <legal_name>Ironbridge Utilities Inc</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>IN-2749291</registration_id>
+    <jurisdiction>IN</jurisdiction>
+    <registered_address>19 Queens Road, Mumbai</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002014</record_id>
+    <legal_name>Maple Analytics Holdings</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>PT-5878302</registration_id>
+    <jurisdiction>PT</jurisdiction>
+    <sector>healthcare</sector>
+    <incorporated>1981-08-26</incorporated>
+    <registered_address>205 Ash Street, Lisbon</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002015</record_id>
+    <legal_name>Frontier Automotive Limited</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CL-5252670</registration_id>
+    <jurisdiction>CL</jurisdiction>
+    <sector>energy</sector>
+    <incorporated>2012-06-09</incorporated>
+    <registered_address>163 Grove Place, Santiago</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002016</record_id>
+    <legal_name>Nova Materials BV</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>IN-1919628</registration_id>
+    <jurisdiction>IN</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>1990-02-15</incorporated>
+    <registered_address>266 Cross Court, Chennai</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002018</record_id>
+    <legal_name>Stonegate Analytics Limited</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>NO-5875471</registration_id>
+    <jurisdiction>NO</jurisdiction>
+    <sector>finance</sector>
+    <incorporated>2008-02-26</incorporated>
+    <registered_address>124 Bank Road, Oslo</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002019</record_id>
+    <legal_name>Integrated Waste BV</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>JP-5601813</registration_id>
+    <jurisdiction>JP</jurisdiction>
+    <sector>logistics</sector>
+    <incorporated>1979-07-22</incorporated>
+    <registered_address>166 Bank Drive, Osaka</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002021</record_id>
+    <legal_name>Falcon Logistics Group</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>BR-8948512</registration_id>
+    <jurisdiction>BR</jurisdiction>
+    <sector>finance</sector>
+    <registered_address>43 Poplar Road, Santos</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002022</record_id>
+    <legal_name>Solstice Recycling Co</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>PL-1545415</registration_id>
+    <jurisdiction>PL</jurisdiction>
+    <sector>healthcare</sector>
+    <registered_address>248 Abbey Avenue, Gdansk</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002023</record_id>
+    <legal_name>Landmark Biotech Corp</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>BR-2591306</registration_id>
+    <jurisdiction>BR</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>1978-02-09</incorporated>
+    <registered_address>178 Richmond Street, Sao Paulo</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002024</record_id>
+    <legal_name>Ivory Foods Limited</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>NL-3518143</registration_id>
+    <jurisdiction>NL</jurisdiction>
+    <sector>energy</sector>
+    <incorporated>1980-07-25</incorporated>
+    <registered_address>236 Priory Court, Amsterdam</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002025</record_id>
+    <legal_name>Amber Devices Holdings</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>HK-9709107</registration_id>
+    <jurisdiction>HK</jurisdiction>
+    <sector>finance</sector>
+    <incorporated>2000-11-12</incorporated>
+    <registered_address>220 Queens Place, Hong Kong</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002026</record_id>
+    <legal_name>Eastern Analytics SA</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>HK-5267792</registration_id>
+    <jurisdiction>HK</jurisdiction>
+    <sector>mining</sector>
+    <incorporated>1986-02-20</incorporated>
+    <registered_address>52 Willow Drive, Hong Kong</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002027</record_id>
+    <legal_name>Zenith Partners Holdings</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CA-3407094</registration_id>
+    <jurisdiction>CA</jurisdiction>
+    <sector>technology</sector>
+    <incorporated>2000-09-19</incorporated>
+    <registered_address>26 Rose Court, Toronto</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002028</record_id>
+    <legal_name>Tidal Ventures Inc</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>KR-4055717</registration_id>
+    <jurisdiction>KR</jurisdiction>
+    <sector>technology</sector>
+    <registered_address>108 Dock Court, Busan</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002030</record_id>
+    <legal_name>Solstice Mining LLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CN-3115640</registration_id>
+    <jurisdiction>CN</jurisdiction>
+    <sector>manufacturing</sector>
+    <incorporated>1986-04-09</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002032</record_id>
+    <legal_name>Continental Power GmbH</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>NO-4890386</registration_id>
+    <jurisdiction>NO</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>1976-09-07</incorporated>
+    <registered_address>230 Meadow Drive, Oslo</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002034</record_id>
+    <legal_name>Ironbridge Textiles GmbH</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>FR-9703758</registration_id>
+    <jurisdiction>FR</jurisdiction>
+    <sector>retail</sector>
+    <incorporated>1981-09-05</incorporated>
+    <registered_address>105 Albert Square, Paris</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002036</record_id>
+    <legal_name>Apex Plastics Group</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>DE-7894856</registration_id>
+    <jurisdiction>DE</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>2007-05-01</incorporated>
+    <registered_address>253 Victoria Place, Hamburg</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002037</record_id>
+    <legal_name>Cobalt Shipping AG</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>EG-4448751</registration_id>
+    <jurisdiction>EG</jurisdiction>
+    <sector>mining</sector>
+    <incorporated>1980-03-27</incorporated>
+    <registered_address>98 Albert Street, Cairo</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002039</record_id>
+    <legal_name>Stonegate Paper Inc</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>ZA-6389984</registration_id>
+    <jurisdiction>ZA</jurisdiction>
+    <sector>healthcare</sector>
+    <incorporated>1975-06-10</incorporated>
+    <registered_address>218 Maple Avenue, Durban</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002040</record_id>
+    <legal_name>Continental Pharma Holdings</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>CN-6797931</registration_id>
+    <jurisdiction>CN</jurisdiction>
+    <sector>logistics</sector>
+    <incorporated>2012-10-07</incorporated>
+    <registered_address>281 Rose Street, Shenzhen</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002041</record_id>
+    <legal_name>Ivory Tools Corp</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>JP-8305392</registration_id>
+    <jurisdiction>JP</jurisdiction>
+    <sector>healthcare</sector>
+    <incorporated>1999-04-22</incorporated>
+    <registered_address>229 Poplar Square, Tokyo</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002044</record_id>
+    <legal_name>Landmark Paper Ltd</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>IT-5275554</registration_id>
+    <jurisdiction>IT</jurisdiction>
+    <incorporated>1994-05-20</incorporated>
+    <registered_address>222 Cedar Drive, Genoa</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002045</record_id>
+    <legal_name>Global Aviation BV</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>US-5960869</registration_id>
+    <jurisdiction>US</jurisdiction>
+    <sector>finance</sector>
+    <incorporated>2018-01-15</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002046</record_id>
+    <legal_name>Harbor Fisheries Ltd</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>FI-6559996</registration_id>
+    <jurisdiction>FI</jurisdiction>
+    <incorporated>1977-02-05</incorporated>
+    <registered_address>46 Ironworks Road, Helsinki</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002047</record_id>
+    <legal_name>Ember Mining GmbH</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>PL-8368426</registration_id>
+    <jurisdiction>PL</jurisdiction>
+    <sector>logistics</sector>
+    <incorporated>1976-05-03</incorporated>
+    <registered_address>255 Albert Road, Gdansk</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002048</record_id>
+    <legal_name>Redwood Textiles Group</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>US-5152442</registration_id>
+    <jurisdiction>US</jurisdiction>
+    <sector>manufacturing</sector>
+    <incorporated>1980-11-29</incorporated>
+    <registered_address>299 Dock Place, Los Angeles</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002049</record_id>
+    <legal_name>Atlantic Water Co</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>KE-4020122</registration_id>
+    <jurisdiction>KE</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>1992-07-18</incorporated>
+    <registered_address>158 Mill Square, Nairobi</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002050</record_id>
+    <legal_name>Stonegate Automotive AG</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CO-8676557</registration_id>
+    <jurisdiction>CO</jurisdiction>
+    <sector>manufacturing</sector>
+    <incorporated>1999-02-14</incorporated>
+    <registered_address>295 Mill Drive, Bogota</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002051</record_id>
+    <legal_name>Willow Recycling AG</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>MX-9441248</registration_id>
+    <jurisdiction>MX</jurisdiction>
+    <sector>technology</sector>
+    <incorporated>2014-05-08</incorporated>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002053</record_id>
+    <legal_name>Nova Capital Limited</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>US-7120008</registration_id>
+    <jurisdiction>US</jurisdiction>
+    <sector>finance</sector>
+    <incorporated>1984-09-07</incorporated>
+    <registered_address>195 Albert Avenue, New York</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002055</record_id>
+    <legal_name>Granite Recycling Holdings</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>ZA-9135888</registration_id>
+    <jurisdiction>ZA</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>1974-03-01</incorporated>
+    <registered_address>156 Richmond Boulevard, Durban</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002056</record_id>
+    <legal_name>Aurora Shipping Holdings</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>ES-7182871</registration_id>
+    <jurisdiction>ES</jurisdiction>
+    <sector>healthcare</sector>
+    <incorporated>1995-04-23</incorporated>
+    <registered_address>132 Spring Drive, Barcelona</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002058</record_id>
+    <legal_name>Atlas Medical SA</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>DE-8887794</registration_id>
+    <jurisdiction>DE</jurisdiction>
+    <incorporated>1981-09-24</incorporated>
+    <registered_address>271 Bank Avenue, Berlin</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002061</record_id>
+    <legal_name>Northern Trading Limited</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>DE-7536255</registration_id>
+    <jurisdiction>DE</jurisdiction>
+    <sector>energy</sector>
+    <registered_address>220 Priory Court, Hamburg</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002062</record_id>
+    <legal_name>Strategic Energy SA</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>DE-3381086</registration_id>
+    <jurisdiction>DE</jurisdiction>
+    <incorporated>1988-09-03</incorporated>
+    <registered_address>28 Quay Street, Berlin</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002064</record_id>
+    <legal_name>Redwood Semiconductors Ltd</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>DK-2794806</registration_id>
+    <jurisdiction>DK</jurisdiction>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002066</record_id>
+    <legal_name>Willow Systems LLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>IN-6031648</registration_id>
+    <jurisdiction>IN</jurisdiction>
+    <sector>retail</sector>
+    <incorporated>2004-07-13</incorporated>
+    <registered_address>125 Quay Boulevard, Chennai</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002067</record_id>
+    <legal_name>Onyx Utilities SA</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>KE-2251915</registration_id>
+    <jurisdiction>KE</jurisdiction>
+    <sector>finance</sector>
+    <incorporated>2005-12-23</incorporated>
+    <registered_address>82 Cedar Street, Nairobi</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002068</record_id>
+    <legal_name>Ember Devices SA</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>IE-8740454</registration_id>
+    <jurisdiction>IE</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>2013-09-23</incorporated>
+    <registered_address>124 Ash Square, Dublin</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002069</record_id>
+    <legal_name>United Recycling BV</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CA-2400311</registration_id>
+    <jurisdiction>CA</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>1974-09-01</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002070</record_id>
+    <legal_name>Frontier Agriculture Ltd</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>IE-5792596</registration_id>
+    <jurisdiction>IE</jurisdiction>
+    <sector>logistics</sector>
+    <incorporated>1971-10-24</incorporated>
+    <registered_address>136 Park Street, Dublin</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002071</record_id>
+    <legal_name>Atlantic Plastics BV</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>NL-5883940</registration_id>
+    <jurisdiction>NL</jurisdiction>
+    <sector>energy</sector>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002072</record_id>
+    <legal_name>Nordic Plastics Inc</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>GR-4672517</registration_id>
+    <jurisdiction>GR</jurisdiction>
+    <incorporated>2012-10-22</incorporated>
+    <registered_address>30 Hawthorn Street, Athens</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002074</record_id>
+    <legal_name>Zenith Wholesale AG</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>ES-3672467</registration_id>
+    <jurisdiction>ES</jurisdiction>
+    <sector>manufacturing</sector>
+    <registered_address>8 High Place, Madrid</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002075</record_id>
+    <legal_name>Sterling Electronics GmbH</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>PE-5643044</registration_id>
+    <jurisdiction>PE</jurisdiction>
+    <sector>logistics</sector>
+    <incorporated>2012-04-02</incorporated>
+    <registered_address>43 Park Square, Lima</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002076</record_id>
+    <legal_name>Eastern Partners Co</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>NL-3535074</registration_id>
+    <jurisdiction>NL</jurisdiction>
+    <sector>logistics</sector>
+    <incorporated>2013-03-27</incorporated>
+    <registered_address>208 Cross Lane, Amsterdam</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002078</record_id>
+    <legal_name>Solstice Water SA</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>CA-2776602</registration_id>
+    <jurisdiction>CA</jurisdiction>
+    <sector>technology</sector>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002079</record_id>
+    <legal_name>Western Marine SA</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>EG-3858903</registration_id>
+    <jurisdiction>EG</jurisdiction>
+    <sector>retail</sector>
+    <incorporated>2006-01-08</incorporated>
+    <registered_address>252 Poplar Square, Cairo</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002081</record_id>
+    <legal_name>Summit Engineering BV</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CA-8453196</registration_id>
+    <jurisdiction>CA</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>1973-11-10</incorporated>
+    <registered_address>151 Market Drive, Toronto</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002082</record_id>
+    <legal_name>Coastal Retail Limited</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>TR-4690369</registration_id>
+    <jurisdiction>TR</jurisdiction>
+    <sector>technology</sector>
+    <incorporated>2008-03-19</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002083</record_id>
+    <legal_name>Apex Shipping Group</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>FI-1233244</registration_id>
+    <jurisdiction>FI</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>1977-03-17</incorporated>
+    <registered_address>235 Cedar Road, Helsinki</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002084</record_id>
+    <legal_name>Landmark Materials SA</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>IN-8272396</registration_id>
+    <jurisdiction>IN</jurisdiction>
+    <sector>logistics</sector>
+    <registered_address>250 Bridge Road, Mumbai</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002085</record_id>
+    <legal_name>Pioneer Plastics LLC</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>DE-9141592</registration_id>
+    <jurisdiction>DE</jurisdiction>
+    <sector>healthcare</sector>
+    <incorporated>2017-12-22</incorporated>
+    <registered_address>114 London Place, Berlin</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002086</record_id>
+    <legal_name>Northern Devices SA</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CA-9949043</registration_id>
+    <jurisdiction>CA</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>2018-05-27</incorporated>
+    <registered_address>15 Mill Avenue, Toronto</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002087</record_id>
+    <legal_name>United Security Ltd</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>US-7768461</registration_id>
+    <jurisdiction>US</jurisdiction>
+    <sector>energy</sector>
+    <incorporated>1985-02-09</incorporated>
+    <registered_address>25 Poplar Place, Chicago</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002088</record_id>
+    <legal_name>Redwood Aviation Group</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>BR-7934865</registration_id>
+    <jurisdiction>BR</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>1983-08-11</incorporated>
+    <registered_address>294 Hill Court, Sao Paulo</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002089</record_id>
+    <legal_name>Vector Energy AG</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>ZA-6473180</registration_id>
+    <jurisdiction>ZA</jurisdiction>
+    <sector>manufacturing</sector>
+    <incorporated>1994-10-02</incorporated>
+    <registered_address>185 Station Square, Durban</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002093</record_id>
+    <legal_name>Meridian Pharma SA</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CN-7179525</registration_id>
+    <jurisdiction>CN</jurisdiction>
+    <sector>technology</sector>
+    <incorporated>1980-03-10</incorporated>
+    <registered_address>97 High Street, Shenzhen</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002094</record_id>
+    <legal_name>Atlas Retail Corp</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>SG-6158270</registration_id>
+    <jurisdiction>SG</jurisdiction>
+    <sector>mining</sector>
+    <incorporated>1972-03-09</incorporated>
+    <registered_address>196 Castle Square, Singapore</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002095</record_id>
+    <legal_name>Zenith Telecom GmbH</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>US-2964047</registration_id>
+    <jurisdiction>US</jurisdiction>
+    <sector>logistics</sector>
+    <incorporated>1986-11-30</incorporated>
+    <registered_address>169 Castle Drive, Houston</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002096</record_id>
+    <legal_name>Birch Partners Holdings</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>AR-9901963</registration_id>
+    <jurisdiction>AR</jurisdiction>
+    <sector>energy</sector>
+    <incorporated>1993-12-22</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002098</record_id>
+    <legal_name>Apex Trading LLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>JP-3989152</registration_id>
+    <jurisdiction>JP</jurisdiction>
+    <incorporated>1988-04-09</incorporated>
+    <registered_address>25 Lake Street, Tokyo</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002099</record_id>
+    <legal_name>Maple Networks AG</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>PE-6250224</registration_id>
+    <jurisdiction>PE</jurisdiction>
+    <sector>manufacturing</sector>
+    <incorporated>2018-01-06</incorporated>
+    <registered_address>36 Abbey Lane, Lima</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002100</record_id>
+    <legal_name>Redwood Tools GmbH</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>AR-5696756</registration_id>
+    <jurisdiction>AR</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>2003-06-13</incorporated>
+    <registered_address>216 Chapel Road, Buenos Aires</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002101</record_id>
+    <legal_name>Integrated Capital SA</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>DK-4829651</registration_id>
+    <jurisdiction>DK</jurisdiction>
+    <incorporated>1991-07-09</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002102</record_id>
+    <legal_name>Solstice Automotive Co</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>MX-1271030</registration_id>
+    <jurisdiction>MX</jurisdiction>
+    <sector>mining</sector>
+    <incorporated>1993-03-11</incorporated>
+    <registered_address>3 Church Drive, Mexico City</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002103</record_id>
+    <legal_name>Global Telecom SA</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>ZA-8020676</registration_id>
+    <jurisdiction>ZA</jurisdiction>
+    <sector>retail</sector>
+    <incorporated>2008-04-10</incorporated>
+    <registered_address>104 River Square, Johannesburg</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002104</record_id>
+    <legal_name>Maple Freight AG</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>PL-2566448</registration_id>
+    <jurisdiction>PL</jurisdiction>
+    <registered_address>278 Castle Drive, Warsaw</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002105</record_id>
+    <legal_name>Cedar Engineering Inc</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>NO-9848332</registration_id>
+    <jurisdiction>NO</jurisdiction>
+    <sector>mining</sector>
+    <incorporated>1985-08-07</incorporated>
+    <registered_address>259 Mount Road, Oslo</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002107</record_id>
+    <legal_name>Landmark Systems Limited</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>SG-8656125</registration_id>
+    <jurisdiction>SG</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>2009-09-24</incorporated>
+    <registered_address>5 York Road, Singapore</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002108</record_id>
+    <legal_name>Strategic Packaging BV</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>IT-5558809</registration_id>
+    <jurisdiction>IT</jurisdiction>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002109</record_id>
+    <legal_name>Coastal Automotive PLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CN-5993646</registration_id>
+    <jurisdiction>CN</jurisdiction>
+    <sector>agriculture</sector>
+    <registered_address>164 Bank Boulevard, Shanghai</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002110</record_id>
+    <legal_name>Horizon Waste GmbH</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>KR-8362096</registration_id>
+    <jurisdiction>KR</jurisdiction>
+    <sector>finance</sector>
+    <incorporated>1979-08-05</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002111</record_id>
+    <legal_name>Tidal Power Corp</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CO-3003899</registration_id>
+    <jurisdiction>CO</jurisdiction>
+    <sector>manufacturing</sector>
+    <incorporated>2012-11-19</incorporated>
+    <registered_address>174 Lake Avenue, Bogota</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002112</record_id>
+    <legal_name>Apex Marine Co</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>JP-9012676</registration_id>
+    <jurisdiction>JP</jurisdiction>
+    <sector>telecom</sector>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002113</record_id>
+    <legal_name>Baltic Steel Limited</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>US-9150018</registration_id>
+    <jurisdiction>US</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>2015-11-05</incorporated>
+    <registered_address>163 Harbour Court, New York</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002114</record_id>
+    <legal_name>Reliable Energy SA</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>DE-8046825</registration_id>
+    <jurisdiction>DE</jurisdiction>
+    <sector>manufacturing</sector>
+    <incorporated>2012-05-12</incorporated>
+    <registered_address>139 Station Place, Berlin</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002115</record_id>
+    <legal_name>Dynamic Fisheries Inc</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CO-3264229</registration_id>
+    <jurisdiction>CO</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>1988-03-15</incorporated>
+    <registered_address>275 Rose Square, Bogota</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002116</record_id>
+    <legal_name>Dynamic Fisheries PLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CO-3264229</registration_id>
+    <jurisdiction>CO</jurisdiction>
+    <incorporated>1988-03-15</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002117</record_id>
+    <legal_name>Crimson Capital LLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>US-9070512</registration_id>
+    <jurisdiction>US</jurisdiction>
+    <sector>manufacturing</sector>
+    <incorporated>1990-10-19</incorporated>
+    <registered_address>188 High Place, Los Angeles</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002118</record_id>
+    <legal_name>CRIMSON CAPITAL LLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <jurisdiction>US</jurisdiction>
+    <incorporated>1990-10-19</incorporated>
+    <registered_address>High Pl 188, Los Angeles</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002119</record_id>
+    <legal_name>Frontier Capital GmbH</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>SE-6217409</registration_id>
+    <jurisdiction>SE</jurisdiction>
+    <sector>healthcare</sector>
+    <incorporated>1992-04-21</incorporated>
+    <registered_address>20 Victoria Road, Stockholm</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002121</record_id>
+    <legal_name>Dynamic Medical Co</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>NO-2978786</registration_id>
+    <jurisdiction>NO</jurisdiction>
+    <sector>energy</sector>
+    <registered_address>48 York Drive, Oslo</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002122</record_id>
+    <legal_name>Ember Networks AG</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>DE-7944046</registration_id>
+    <jurisdiction>DE</jurisdiction>
+    <incorporated>2000-05-12</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002123</record_id>
+    <legal_name>Willow Marine Inc</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>NL-9363994</registration_id>
+    <jurisdiction>NL</jurisdiction>
+    <sector>retail</sector>
+    <incorporated>2000-10-21</incorporated>
+    <registered_address>184 Cross Square, Amsterdam</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002124</record_id>
+    <legal_name>Onyx Pharma Group</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>JP-2660439</registration_id>
+    <jurisdiction>JP</jurisdiction>
+    <sector>logistics</sector>
+    <incorporated>2005-10-30</incorporated>
+    <registered_address>141 Ash Lane, Osaka</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002125</record_id>
+    <legal_name>Vector Capital Holdings</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>SE-8659624</registration_id>
+    <jurisdiction>SE</jurisdiction>
+    <sector>healthcare</sector>
+    <incorporated>2017-02-16</incorporated>
+    <registered_address>220 Foundry Drive, Stockholm</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002126</record_id>
+    <legal_name>Onyx Recycling Holdings</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>SE-4541490</registration_id>
+    <jurisdiction>SE</jurisdiction>
+    <sector>retail</sector>
+    <incorporated>1996-07-16</incorporated>
+    <registered_address>53 Abbey Street, Stockholm</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002127</record_id>
+    <legal_name>Ember Power PLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>ZA-3200071</registration_id>
+    <jurisdiction>ZA</jurisdiction>
+    <sector>technology</sector>
+    <incorporated>1980-11-12</incorporated>
+    <registered_address>66 Ironworks Avenue, Durban</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002128</record_id>
+    <legal_name>Western Analytics GmbH</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>KR-2486356</registration_id>
+    <jurisdiction>KR</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>2002-06-12</incorporated>
+    <registered_address>271 Poplar Drive, Busan</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002129</record_id>
+    <legal_name>Vertex Automotive SA</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>AR-9625375</registration_id>
+    <jurisdiction>AR</jurisdiction>
+    <sector>logistics</sector>
+    <incorporated>1971-10-21</incorporated>
+    <registered_address>213 Mount Lane, Buenos Aires</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002130</record_id>
+    <legal_name>Eastern Partners Ltd</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>DE-4510988</registration_id>
+    <jurisdiction>DE</jurisdiction>
+    <sector>mining</sector>
+    <registered_address>80 Orchard Avenue, Berlin</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002131</record_id>
+    <legal_name>Eastern Partners Group</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>DE-4510988</registration_id>
+    <jurisdiction>DE</jurisdiction>
+    <sector>mining</sector>
+    <incorporated>1981-01-30</incorporated>
+    <registered_address>Orchard Ave 80, Berlin</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002132</record_id>
+    <legal_name>Meridian Plastics Ltd</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>DE-1334878</registration_id>
+    <jurisdiction>DE</jurisdiction>
+    <sector>healthcare</sector>
+    <incorporated>2006-01-30</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002133</record_id>
+    <legal_name>Vertex Semiconductors Holdings</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>IE-9074261</registration_id>
+    <jurisdiction>IE</jurisdiction>
+    <sector>logistics</sector>
+    <incorporated>2016-01-23</incorporated>
+    <registered_address>124 Canal Square, Dublin</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002134</record_id>
+    <legal_name>Atlantic Software Corp</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>NO-4767003</registration_id>
+    <jurisdiction>NO</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>2015-06-25</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002135</record_id>
+    <legal_name>Pioneer Paper Corp</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>KE-9290143</registration_id>
+    <jurisdiction>KE</jurisdiction>
+    <incorporated>1978-11-14</incorporated>
+    <registered_address>185 Mount Court, Nairobi</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002136</record_id>
+    <legal_name>Baltic Power AG</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>FI-2589943</registration_id>
+    <jurisdiction>FI</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>2011-09-13</incorporated>
+    <registered_address>195 Pine Street, Helsinki</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002139</record_id>
+    <legal_name>Willow Marine LLC</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>MX-4462916</registration_id>
+    <jurisdiction>MX</jurisdiction>
+    <sector>technology</sector>
+    <incorporated>2018-05-12</incorporated>
+    <registered_address>252 Bridge Street, Mexico City</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002140</record_id>
+    <legal_name>Advanced Aviation Co</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>FR-7448559</registration_id>
+    <jurisdiction>FR</jurisdiction>
+    <sector>healthcare</sector>
+    <incorporated>1985-10-09</incorporated>
+    <registered_address>135 Rose Lane, Paris</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002141</record_id>
+    <legal_name>Western Logistics Co</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>ES-6376993</registration_id>
+    <jurisdiction>ES</jurisdiction>
+    <sector>logistics</sector>
+    <incorporated>1979-11-08</incorporated>
+    <registered_address>278 Market Court, Madrid</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002142</record_id>
+    <legal_name>Cedar Tools GmbH</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>GR-2294732</registration_id>
+    <jurisdiction>GR</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>2006-08-15</incorporated>
+    <registered_address>207 Ash Boulevard, Athens</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002144</record_id>
+    <legal_name>Stonegate Construction GmbH</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>DE-4230962</registration_id>
+    <jurisdiction>DE</jurisdiction>
+    <sector>mining</sector>
+    <incorporated>1982-06-30</incorporated>
+    <registered_address>245 Quay Drive, Berlin</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002145</record_id>
+    <legal_name>Keystone Recycling Corp</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>MA-4117525</registration_id>
+    <jurisdiction>MA</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>1980-07-10</incorporated>
+    <registered_address>160 Hawthorn Boulevard, Casablanca</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002146</record_id>
+    <legal_name>Granite Waste Corp</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>ZA-1001172</registration_id>
+    <jurisdiction>ZA</jurisdiction>
+    <sector>retail</sector>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002147</record_id>
+    <legal_name>Helix Construction AG</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>US-8272338</registration_id>
+    <jurisdiction>US</jurisdiction>
+    <sector>finance</sector>
+    <incorporated>2011-03-28</incorporated>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002148</record_id>
+    <legal_name>Continental Freight AG</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>NO-7496849</registration_id>
+    <jurisdiction>NO</jurisdiction>
+    <incorporated>1974-05-15</incorporated>
+    <registered_address>282 Dock Drive, Oslo</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002149</record_id>
+    <legal_name>Continental Trading BV</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>NL-3569105</registration_id>
+    <jurisdiction>NL</jurisdiction>
+    <sector>retail</sector>
+    <incorporated>1992-12-18</incorporated>
+    <registered_address>111 Dock Court, Rotterdam</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002150</record_id>
+    <legal_name>Birch Waste Ltd</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>BR-2087206</registration_id>
+    <jurisdiction>BR</jurisdiction>
+    <sector>mining</sector>
+    <incorporated>1999-02-09</incorporated>
+    <registered_address>132 Foundry Court, Santos</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002151</record_id>
+    <legal_name>The Birch Waste Ltd</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>BR-2087206</registration_id>
+    <jurisdiction>BR</jurisdiction>
+    <sector>mining</sector>
+    <incorporated>1999-02-09</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002152</record_id>
+    <legal_name>Cedar Construction Corp</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>PL-2996833</registration_id>
+    <jurisdiction>PL</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>1991-07-13</incorporated>
+    <registered_address>231 Mill Place, Gdansk</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002153</record_id>
+    <legal_name>Onyx Textiles Limited</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>PA-2052513</registration_id>
+    <jurisdiction>PA</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>2002-09-16</incorporated>
+    <registered_address>55 Ironworks Road, Panama City</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002154</record_id>
+    <legal_name>Crimson Marine Co</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>SE-2089011</registration_id>
+    <jurisdiction>SE</jurisdiction>
+    <sector>retail</sector>
+    <incorporated>1999-06-25</incorporated>
+    <registered_address>51 Cross Lane, Stockholm</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002155</record_id>
+    <legal_name>Coastal Recycling BV</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CO-1354144</registration_id>
+    <jurisdiction>CO</jurisdiction>
+    <sector>logistics</sector>
+    <incorporated>2014-11-27</incorporated>
+    <registered_address>219 Willow Street, Bogota</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002156</record_id>
+    <legal_name>Boreal Packaging Co</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>ES-5669200</registration_id>
+    <jurisdiction>ES</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>1984-08-22</incorporated>
+    <registered_address>2 River Boulevard, Barcelona</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002157</record_id>
+    <legal_name>Beacon Capital Holdings</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>FR-3963519</registration_id>
+    <jurisdiction>FR</jurisdiction>
+    <incorporated>1995-07-23</incorporated>
+    <registered_address>4 Station Lane, Paris</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002158</record_id>
+    <legal_name>Beacon Networks AG</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>DE-8035440</registration_id>
+    <jurisdiction>DE</jurisdiction>
+    <sector>mining</sector>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002160</record_id>
+    <legal_name>Atlantic Tools GmbH</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>SG-5668388</registration_id>
+    <jurisdiction>SG</jurisdiction>
+    <sector>finance</sector>
+    <incorporated>1992-12-21</incorporated>
+    <registered_address>276 Green Road, Singapore</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002161</record_id>
+    <legal_name>Atlantic Mining Inc</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>DE-7081785</registration_id>
+    <jurisdiction>DE</jurisdiction>
+    <incorporated>2003-01-20</incorporated>
+    <registered_address>128 Castle Lane, Berlin</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002162</record_id>
+    <legal_name>Tidal Textiles LLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>JP-5213016</registration_id>
+    <jurisdiction>JP</jurisdiction>
+    <sector>finance</sector>
+    <incorporated>1982-12-27</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002163</record_id>
+    <legal_name>Meridian Logistics PLC</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>SE-6464271</registration_id>
+    <jurisdiction>SE</jurisdiction>
+    <sector>technology</sector>
+    <incorporated>1999-04-03</incorporated>
+    <registered_address>268 Station Drive, Stockholm</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002164</record_id>
+    <legal_name>Advanced Foods Holdings</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CN-1390876</registration_id>
+    <jurisdiction>CN</jurisdiction>
+    <sector>mining</sector>
+    <incorporated>2008-05-18</incorporated>
+    <registered_address>81 Bank Court, Shanghai</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002165</record_id>
+    <legal_name>Harbor Automotive Co</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>ES-8720628</registration_id>
+    <jurisdiction>ES</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>2003-06-28</incorporated>
+    <registered_address>11 Park Road, Barcelona</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002166</record_id>
+    <legal_name>Stonegate Aerospace Group</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CL-9545034</registration_id>
+    <jurisdiction>CL</jurisdiction>
+    <sector>retail</sector>
+    <incorporated>2007-10-23</incorporated>
+    <registered_address>109 Poplar Boulevard, Santiago</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002167</record_id>
+    <legal_name>Stonegate Capital BV</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>NZ-3950047</registration_id>
+    <jurisdiction>NZ</jurisdiction>
+    <sector>energy</sector>
+    <incorporated>1983-06-18</incorporated>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002170</record_id>
+    <legal_name>Solstice Aviation Ltd</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CO-9132648</registration_id>
+    <jurisdiction>CO</jurisdiction>
+    <sector>manufacturing</sector>
+    <incorporated>2015-06-22</incorporated>
+    <registered_address>192 Hawthorn Boulevard, Bogota</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002172</record_id>
+    <legal_name>Redwood Logistics SA</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>PL-3926279</registration_id>
+    <jurisdiction>PL</jurisdiction>
+    <sector>technology</sector>
+    <incorporated>1988-05-01</incorporated>
+    <registered_address>205 Church Lane, Gdansk</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002173</record_id>
+    <legal_name>Helix Foods LLC</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>US-9317850</registration_id>
+    <jurisdiction>US</jurisdiction>
+    <sector>mining</sector>
+    <incorporated>2007-05-20</incorporated>
+    <registered_address>109 Chapel Lane, Houston</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002175</record_id>
+    <legal_name>Helix Wholesale Group</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>CL-2102375</registration_id>
+    <jurisdiction>CL</jurisdiction>
+    <sector>logistics</sector>
+    <incorporated>2017-02-26</incorporated>
+    <registered_address>242 Richmond Boulevard, Santiago</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002176</record_id>
+    <legal_name>Vertex Steel Co</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>CN-3230214</registration_id>
+    <jurisdiction>CN</jurisdiction>
+    <sector>energy</sector>
+    <incorporated>1976-06-22</incorporated>
+    <registered_address>251 Orchard Road, Shenzhen</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002177</record_id>
+    <legal_name>Keystone Pharma Ltd</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>GR-1407787</registration_id>
+    <jurisdiction>GR</jurisdiction>
+    <incorporated>1993-06-24</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002178</record_id>
+    <legal_name>Keystone Pharma</legal_name>
+    <entity_kind>Company</entity_kind>
+    <jurisdiction>GR</jurisdiction>
+    <sector>finance</sector>
+    <registered_address>60 Lake Court, Athens</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002179</record_id>
+    <legal_name>Vector Foods BV</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>EG-2261002</registration_id>
+    <jurisdiction>EG</jurisdiction>
+    <incorporated>1989-04-26</incorporated>
+    <registered_address>230 Station Avenue, Cairo</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002180</record_id>
+    <legal_name>Tidal Electronics PLC</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>CO-9310277</registration_id>
+    <jurisdiction>CO</jurisdiction>
+    <sector>mining</sector>
+    <incorporated>1982-10-25</incorporated>
+    <registered_address>252 Castle Street, Bogota</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002183</record_id>
+    <legal_name>Nordic Plastics Inc</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>AR-3513725</registration_id>
+    <jurisdiction>AR</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>1996-04-28</incorporated>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002184</record_id>
+    <legal_name>Strategic Rail SA</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>JP-4712546</registration_id>
+    <jurisdiction>JP</jurisdiction>
+    <sector>finance</sector>
+    <incorporated>1979-01-29</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002185</record_id>
+    <legal_name>Ember Analytics Limited</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>GB-7085481</registration_id>
+    <jurisdiction>GB</jurisdiction>
+    <incorporated>1970-06-28</incorporated>
+    <registered_address>10 Manor Drive, Manchester</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002186</record_id>
+    <legal_name>Granite Pharma Ltd</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>CA-6839429</registration_id>
+    <jurisdiction>CA</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>1979-06-08</incorporated>
+    <registered_address>268 Chapel Street, Vancouver</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002188</record_id>
+    <legal_name>Aurora Consulting BV</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>FI-3762665</registration_id>
+    <jurisdiction>FI</jurisdiction>
+    <sector>mining</sector>
+    <incorporated>1970-11-29</incorporated>
+    <registered_address>73 High Drive, Helsinki</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002189</record_id>
+    <legal_name>Aurora Consulting LLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <jurisdiction>FI</jurisdiction>
+    <sector>mining</sector>
+    <incorporated>1970-11-29</incorporated>
+    <registered_address>73 High Drive, Helsinki</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002190</record_id>
+    <legal_name>Granite Power Corp</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CA-7177419</registration_id>
+    <jurisdiction>CA</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>2001-11-10</incorporated>
+    <registered_address>8 Chapel Street, Toronto</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002191</record_id>
+    <legal_name>Ivory Plastics Holdings</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>JP-5264872</registration_id>
+    <jurisdiction>JP</jurisdiction>
+    <sector>telecom</sector>
+    <registered_address>212 Bank Road, Tokyo</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002192</record_id>
+    <legal_name>Vector Foods PLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>AT-5959372</registration_id>
+    <jurisdiction>AT</jurisdiction>
+    <sector>mining</sector>
+    <incorporated>1980-01-30</incorporated>
+    <registered_address>252 Victoria Place, Vienna</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002193</record_id>
+    <legal_name>Continental Engineering LLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CA-1472528</registration_id>
+    <jurisdiction>CA</jurisdiction>
+    <sector>retail</sector>
+    <incorporated>2021-09-04</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002194</record_id>
+    <legal_name>Pioneer Wholesale Limited</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>KE-4425337</registration_id>
+    <jurisdiction>KE</jurisdiction>
+    <registered_address>208 Spring Road, Nairobi</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002195</record_id>
+    <legal_name>Solstice Engineering SA</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>AR-8776848</registration_id>
+    <jurisdiction>AR</jurisdiction>
+    <sector>technology</sector>
+    <incorporated>2019-10-17</incorporated>
+    <registered_address>183 Lake Avenue, Buenos Aires</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002197</record_id>
+    <legal_name>Beacon Chemicals GmbH</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>AR-3364836</registration_id>
+    <jurisdiction>AR</jurisdiction>
+    <sector>healthcare</sector>
+    <incorporated>1971-01-03</incorporated>
+    <registered_address>127 Green Square, Buenos Aires</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002198</record_id>
+    <legal_name>Willow Freight GmbH</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>MA-8265605</registration_id>
+    <jurisdiction>MA</jurisdiction>
+    <sector>logistics</sector>
+    <incorporated>2013-11-14</incorporated>
+    <registered_address>113 High Square, Casablanca</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002199</record_id>
+    <legal_name>Zenith Capital Co</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>JP-6509331</registration_id>
+    <jurisdiction>JP</jurisdiction>
+    <sector>logistics</sector>
+    <incorporated>1971-02-21</incorporated>
+    <registered_address>251 Kings Boulevard, Tokyo</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002201</record_id>
+    <legal_name>Advanced Aviation LLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>ZA-4801392</registration_id>
+    <jurisdiction>ZA</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>1984-09-20</incorporated>
+    <registered_address>244 York Avenue, Johannesburg</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002202</record_id>
+    <legal_name>Ivory Mining Corp</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>NL-6170589</registration_id>
+    <jurisdiction>NL</jurisdiction>
+    <sector>finance</sector>
+    <incorporated>1987-02-26</incorporated>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002203</record_id>
+    <legal_name>Stonegate Marine Group</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>GB-2732656</registration_id>
+    <jurisdiction>GB</jurisdiction>
+    <sector>energy</sector>
+    <incorporated>2012-03-27</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002204</record_id>
+    <legal_name>Falcon Foods Corp</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>BR-6779049</registration_id>
+    <jurisdiction>BR</jurisdiction>
+    <sector>finance</sector>
+    <incorporated>2013-03-15</incorporated>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002205</record_id>
+    <legal_name>Allied Recycling Group</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>JP-6235092</registration_id>
+    <jurisdiction>JP</jurisdiction>
+    <sector>healthcare</sector>
+    <incorporated>1980-11-10</incorporated>
+    <registered_address>144 Elm Court, Osaka</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002206</record_id>
+    <legal_name>Solstice Shipping Ltd</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>MA-5505259</registration_id>
+    <jurisdiction>MA</jurisdiction>
+    <sector>retail</sector>
+    <incorporated>1990-01-22</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002207</record_id>
+    <legal_name>Beacon Recycling Corp</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>US-9527110</registration_id>
+    <jurisdiction>US</jurisdiction>
+    <sector>energy</sector>
+    <incorporated>1973-05-21</incorporated>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002208</record_id>
+    <legal_name>Granite Water Group</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>TR-2311851</registration_id>
+    <jurisdiction>TR</jurisdiction>
+    <sector>finance</sector>
+    <incorporated>1993-07-01</incorporated>
+    <registered_address>289 London Road, Istanbul</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002209</record_id>
+    <legal_name>Granite Water Group</legal_name>
+    <entity_kind>Company</entity_kind>
+    <jurisdiction>TR</jurisdiction>
+    <sector>finance</sector>
+    <incorporated>1993-07-01</incorporated>
+    <registered_address>289 London Road, Istanbul</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002210</record_id>
+    <legal_name>Falcon Capital LLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CA-4314984</registration_id>
+    <jurisdiction>CA</jurisdiction>
+    <sector>mining</sector>
+    <incorporated>2020-04-26</incorporated>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002212</record_id>
+    <legal_name>Nordic Timber Limited</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>NL-5001732</registration_id>
+    <jurisdiction>NL</jurisdiction>
+    <sector>logistics</sector>
+    <incorporated>1991-12-03</incorporated>
+    <registered_address>258 Oak Road, Amsterdam</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002213</record_id>
+    <legal_name>Falcon Fisheries BV</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>US-6679143</registration_id>
+    <jurisdiction>US</jurisdiction>
+    <sector>logistics</sector>
+    <incorporated>1972-09-19</incorporated>
+    <registered_address>128 Priory Road, Miami</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002215</record_id>
+    <legal_name>Ember Waste LLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>EG-3808393</registration_id>
+    <jurisdiction>EG</jurisdiction>
+    <sector>mining</sector>
+    <incorporated>1996-12-17</incorporated>
+    <registered_address>262 River Road, Cairo</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002216</record_id>
+    <legal_name>Ember Waste LLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>EG-3808393</registration_id>
+    <jurisdiction>EG</jurisdiction>
+    <sector>mining</sector>
+    <incorporated>1996-12-17</incorporated>
+    <registered_address>262 River Rd, Cairo</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002217</record_id>
+    <legal_name>Continental Mining LLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CO-4381382</registration_id>
+    <jurisdiction>CO</jurisdiction>
+    <sector>retail</sector>
+    <incorporated>2007-08-31</incorporated>
+    <registered_address>66 Grove Square, Bogota</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002218</record_id>
+    <legal_name>Stonegate Textiles Group</legal_name>
+    <entity_kind>Organisation</entity_kind>
+    <registration_id>AE-8585015</registration_id>
+    <jurisdiction>AE</jurisdiction>
+    <sector>manufacturing</sector>
+    <incorporated>2011-03-13</incorporated>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002219</record_id>
+    <legal_name>Zenith Devices PLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>ZA-5211212</registration_id>
+    <jurisdiction>ZA</jurisdiction>
+    <sector>retail</sector>
+    <incorporated>1989-09-04</incorporated>
+    <registered_address>213 Hill Lane, Durban</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002221</record_id>
+    <legal_name>Willow Aviation Ltd</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CA-5507588</registration_id>
+    <jurisdiction>CA</jurisdiction>
+    <sector>manufacturing</sector>
+    <incorporated>1993-12-14</incorporated>
+    <registered_address>167 High Avenue, Toronto</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0002222</record_id>
+    <legal_name>Ironbridge Power PLC</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>JP-1056501</registration_id>
+    <jurisdiction>JP</jurisdiction>
+    <sector>energy</sector>
+    <incorporated>1991-01-03</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002223</record_id>
+    <legal_name>Amber Wholesale Ltd</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>FR-6348981</registration_id>
+    <jurisdiction>FR</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>1998-08-15</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0002224</record_id>
+    <legal_name>Pioneer Medical SA</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>PL-5881017</registration_id>
+    <jurisdiction>PL</jurisdiction>
+    <sector>healthcare</sector>
+    <incorporated>1986-04-18</incorporated>
+    <registered_address>184 Station Road, Gdansk</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0005113</record_id>
+    <legal_name>Helix Waste AG</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CO-7484089</registration_id>
+    <jurisdiction>CO</jurisdiction>
+    <sector>logistics</sector>
+    <incorporated>2013-11-08</incorporated>
+    <registered_address>87 Kings Road, Bogota</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0005114</record_id>
+    <legal_name>Vertex Foods Group</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CO-1011275</registration_id>
+    <jurisdiction>CO</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>2012-08-21</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0005115</record_id>
+    <legal_name>Premier Security Holdings</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CO-1694025</registration_id>
+    <jurisdiction>CO</jurisdiction>
+    <sector>telecom</sector>
+    <incorporated>1997-06-13</incorporated>
+    <registered_address>87 Kings Road, Bogota</registered_address>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0005116</record_id>
+    <legal_name>Southern Water AG</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CO-8422351</registration_id>
+    <jurisdiction>CO</jurisdiction>
+    <sector>energy</sector>
+    <incorporated>1995-01-02</incorporated>
+    <status>active</status>
+  </company>
+  <company>
+    <record_id>CORP-0005117</record_id>
+    <legal_name>Western Ventures Group</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CO-8393922</registration_id>
+    <jurisdiction>CO</jurisdiction>
+    <sector>healthcare</sector>
+    <incorporated>2005-08-10</incorporated>
+    <registered_address>87 Kings Road, Bogota</registered_address>
+    <status>dissolved</status>
+  </company>
+  <company>
+    <record_id>CORP-0005118</record_id>
+    <legal_name>Baltic Engineering Co</legal_name>
+    <entity_kind>Company</entity_kind>
+    <registration_id>CO-4246041</registration_id>
+    <jurisdiction>CO</jurisdiction>
+    <sector>agriculture</sector>
+    <incorporated>1973-01-02</incorporated>
+    <registered_address>87 Kings Road, Bogota</registered_address>
+    <status>active</status>
+  </company>
+</registry>

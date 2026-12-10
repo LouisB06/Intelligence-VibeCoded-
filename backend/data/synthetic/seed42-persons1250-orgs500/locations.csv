@@ -1,0 +1,261 @@
+record_id,name,location_kind,latitude,longitude,country,address,postcode
+LOC-0000001,Lagos Mill District,district,6.41,3.31151,NG,"115 Bridge Road, Lagos",YU12 7BA
+LOC-0000002,LAGOS MILL DISTRICT,district,6.4106,3.31169,NG,"115 Bridge Road, Lagos",
+LOC-0000003,Vienna Chestnut Office Park,office_park,48.22942,16.46683,AT,"4 Chestnut Avenue, Vienna",
+LOC-0000004,Santos Abbey Industrial Zone,industrial_zone,-23.93511,-46.24086,BR,"236 Meadow Road, Santos",
+LOC-0000005,Toronto York Industrial Zone,industrial_zone,43.76945,-79.2764,CA,"52 Lake Drive, Toronto",RX47 3QQ
+LOC-0000006,Hamburg Manor Logistics Hub,logistics_hub,53.58339,10.00424,DE,"126 Castle Boulevard, Hamburg",NJ82 4PB
+LOC-0000007,Hamburg Windsor Port Area,port_area,53.65015,10.01415,DE,"162 York Boulevard, Hamburg",NX59 3LF
+LOC-0000008,Shanghai Cross Logistics Hub,,31.20586,121.3898,CN,"71 Ironworks Boulevard, Shanghai",CB15 3GS
+LOC-0000009,Mumbai Grove Industrial Zone,industrial_zone,19.18906,72.98623,IN,"6 Willow Road, Mumbai",YU97 5PE
+LOC-0000010,Santiago Chestnut Residential Area,residential_area,-33.50579,-70.66882,CL,"92 Ironworks Road, Santiago",XK82 4FQ
+LOC-0000011,Bogota Park District,district,4.73475,-74.07542,CO,"58 Pine Drive, Bogota",HB31 2DU
+LOC-0000012,Cairo Rose Office Park,office_park,30.15124,31.13554,EG,"271 Cross Place, Cairo",GU97 4NR
+LOC-0000013,Paris Station Port Area,port_area,48.79093,2.30343,FR,"284 Manor Lane, Paris",
+LOC-0000014,Cairo Rose Office Park,office_park,29.97542,31.12569,EG,"293 Abbey Boulevard, Cairo",HS53 4EE
+LOC-0000015,Los Angeles Canal District,district,34.09361,-118.09875,US,"51 Victoria Place, Los Angeles",LD32 4HX
+LOC-0000016,Buenos Aires River District,district,-34.61765,-58.2736,AR,"282 Kings Street, Buenos Aires",XU2 2JG
+LOC-0000017,Amsterdam Grove Port Area,port_area,52.34095,5.04059,NL,"136 Dock Drive, Amsterdam",
+LOC-0000018,Amsterdam Cross Residential Area,,52.32527,4.76004,NL,"245 Ironworks Square, Amsterdam",FB66 2GD
+LOC-0000019,Santiago Hill Logistics Hub,logistics_hub,-33.50991,-70.64064,CL,"42 River Square, Santiago",LJ27 6JL
+LOC-0000020,Miami Park District,district,25.64424,-80.15565,US,"289 Kings Road, Miami",UG65 5FQ
+LOC-0000021,Sao Paulo Kings Logistics Hub,logistics_hub,-23.50215,-46.5995,BR,"271 High Square, Sao Paulo",KY14 3LE
+LOC-0000022,Genoa High Residential Area,residential_area,44.36829,8.99025,IT,"136 Ironworks Boulevard, Genoa",JB12 7LB
+LOC-0000023,Barcelona Chapel Residential Area,residential_area,41.37104,2.2347,ES,"288 High Road, Barcelona",CZ20 1QY
+LOC-0000024,Lima Green District,district,-11.95026,-77.12998,PE,"128 Rose Road, Lima",
+LOC-0000025,Dublin London Office Park,office_park,53.42254,-6.15078,IE,"128 Richmond Avenue, Dublin",ZD49 1UJ
+LOC-0000026,Vancouver Church Port Area,port_area,49.2165,-123.07299,CA,"205 Maple Drive, Vancouver",CJ45 7XP
+LOC-0000027,Gdansk Beech District,district,54.25802,18.62637,PL,"161 Harbour Square, Gdansk",DN74 4LB
+LOC-0000028,Casablanca Ironworks Residential Area,residential_area,33.67866,-7.51889,MA,"101 Pine Place, Casablanca",CY43 6EN
+LOC-0000029,Oslo Oak Logistics Hub,logistics_hub,59.82455,10.72813,NO,"195 Willow Avenue, Oslo",WV39 7XA
+LOC-0000030,Nairobi Maple Industrial Zone,,-1.2944,36.79965,KE,"110 Ironworks Boulevard, Nairobi",FY11 5WZ
+LOC-0000031,Copenhagen Beech Port Area,port_area,55.74958,12.46221,DK,"24 Windsor Boulevard, Copenhagen",WC59 7YH
+LOC-0000032,Nairobi Windsor Residential Area,residential_area,-1.40467,36.89229,KE,"55 Sycamore Place, Nairobi",HF90 8BX
+LOC-0000033,Tokyo Canal Residential Area,residential_area,35.68947,139.70968,JP,"163 Chestnut Boulevard, Tokyo",WT55 8GU
+LOC-0000034,Toronto Bridge Logistics Hub,logistics_hub,43.6493,-79.46123,CA,"226 Park Drive, Toronto",HJ43 6XD
+LOC-0000035,Genoa Quay District,,44.38557,8.88326,IT,"239 River Street, Genoa",GP50 1YR
+LOC-0000036,Santos Rose Office Park,office_park,-23.95083,-46.26261,BR,"113 Foundry Lane, Santos",JP63 1RP
+LOC-0000037,Tokyo Victoria Port Area,port_area,35.79737,139.70224,JP,"202 Priory Street, Tokyo",CX55 3TG
+LOC-0000038,Dublin Mount Office Park,,53.29678,-6.12464,IE,"216 Albert Road, Dublin",SA96 1QJ
+LOC-0000039,DUBLIN MOUNT OFFICE PARK,,53.29577,-6.12328,IE,"216 Albert Road, Dublin",
+LOC-0000040,Durban Cross Port Area,port_area,-29.92175,31.01407,ZA,"59 Abbey Lane, Durban",RZ33 6GZ
+LOC-0000041,Barcelona Kings Industrial Zone,industrial_zone,41.29094,2.0307,ES,"160 Abbey Place, Barcelona",NZ26 2YJ
+LOC-0000042,Mexico City High District,district,19.50409,-99.11322,MX,"22 Cedar Square, Mexico City",PY48 2WP
+LOC-0000043,Istanbul Ash Residential Area,residential_area,41.10198,28.96592,TR,"79 Harbour Avenue, Istanbul",TX35 8TS
+LOC-0000044,Berlin York Industrial Zone,industrial_zone,52.61159,13.32816,DE,"238 Abbey Place, Berlin",LA64 6GU
+LOC-0000045,Johannesburg Canal Residential Area,residential_area,-26.11277,28.06374,ZA,"265 London Road, Johannesburg",
+LOC-0000046,New York Richmond Port Area,port_area,40.66649,-73.98153,US,"243 Chapel Square, New York",MP96 6QT
+LOC-0000047,Helsinki Grove District,district,60.22829,25.07326,FI,"95 London Lane, Helsinki",SJ93 5EH
+LOC-0000048,Helsinki rGove District,district,60.23019,25.07348,FI,"95 London Lane, Helsinki",
+LOC-0000049,New York Albert Port Area,port_area,40.74609,-73.93016,US,"53 High Drive, New York",SS57 6GB
+LOC-0000050,Singapore Chestnut Office Park,office_park,1.24978,103.85883,SG,"28 Market Avenue, Singapore",VK11 4EX
+LOC-0000051,Toronto Chestnut Logistics Hub,logistics_hub,43.62429,-79.26045,CA,"153 Priory Place, Toronto",KV80 1ZE
+LOC-0000052,Barcelona Grove Port Area,port_area,41.30672,2.04552,ES,"2 River Boulevard, Barcelona",ZW61 5BJ
+LOC-0000053,Casablanca Park Port Area,,33.67474,-7.50365,MA,"102 Harbour Road, Casablanca",UH83 3LF
+LOC-0000054,Panama City Cross Logistics Hub,,9.08409,-79.53525,PA,"240 Hawthorn Drive, Panama City",ZN35 8TD
+LOC-0000055,Gdansk Orchard District,district,54.25392,18.78457,PL,"295 Priory Street, Gdansk",YJ74 1GU
+LOC-0000056,Auckland River Office Park,office_park,-36.81665,174.76052,NZ,"47 Quay Court, Auckland",PL42 2GP
+LOC-0000057,Panama City London Logistics Hub,logistics_hub,8.87181,-79.64058,PA,"130 Elm Road, Panama City",NT1 8SB
+LOC-0000058,Shenzhen Chapel District,,22.47185,114.07277,CN,"148 Canal Boulevard, Shenzhen",DA81 4GN
+LOC-0000059,Sao Paulo Windsor District,district,-23.56025,-46.74776,BR,"79 Foundry Drive, Sao Paulo",TZ35 7UU
+LOC-0000060,Johannesburg Priory Logistics Hub,logistics_hub,-26.14489,27.93795,ZA,"36 Richmond Place, Johannesburg",LT35 1NN
+LOC-0000061,Shenzhen Manor Logistics Hub,logistics_hub,22.53924,114.00773,CN,"279 Lake Boulevard, Shenzhen",LG90 4YR
+LOC-0000062,Osaka Kings Residential Area,residential_area,34.79322,135.46637,JP,"78 Foundry Street, Osaka",ET76 6ET
+LOC-0000063,Hong Kong Meadow Residential Area,,22.43279,114.04145,HK,"136 Maple Place, Hong Kong",
+LOC-0000064,Bogota Elm Industrial Zone,industrial_zone,4.83038,-73.99797,CO,"223 Kings Road, Bogota",RF89 5AB
+LOC-0000065,Madrid Market Port Area,port_area,40.42448,-3.68422,ES,"93 Castle Avenue, Madrid",CW49 4UY
+LOC-0000066,Cairo Bank District,district,30.13974,31.22558,EG,"148 Willow Square, Cairo",FC57 6YN
+LOC-0000067,Copenhagen Rose Port Area,port_area,55.79585,12.674,DK,"55 Windsor Place, Copenhagen",
+LOC-0000068,Toronto Willow Residential Area,residential_area,43.76666,-79.25981,CA,"255 Grove Lane, Toronto",WM29 4ZL
+LOC-0000069,Marseille Elm Residential Area,residential_area,43.19932,5.40824,FR,"21 Oak Boulevard, Marseille",BV47 3DN
+LOC-0000070,Chennai Chestnut Industrial Zone,industrial_zone,13.0904,80.39505,IN,"85 Albert Boulevard, Chennai",KL15 8DF
+LOC-0000071,Singapore Bank Logistics Hub,logistics_hub,1.31979,103.9072,SG,"8 Albert Square, Singapore",DR48 5YR
+LOC-0000072,Manchester Bridge Logistics Hub,,53.57322,-2.22458,GB,"114 Mount Road, Manchester",
+LOC-0000073,Paris River District,district,48.79335,2.36326,FR,"199 Dock Court, Paris",YZ70 7YF
+LOC-0000074,Stockholm Richmond District,district,59.37467,17.98418,SE,"228 Windsor Court, Stockholm",DY48 6BR
+LOC-0000075,Tokyo York District,district,35.72106,139.73451,JP,"11 Victoria Court, Tokyo",HE73 4DX
+LOC-0000076,Toronto High Port Area,port_area,43.72227,-79.35421,CA,"142 Market Avenue, Toronto",UJ23 2AF
+LOC-0000077,Manchester Kings Port Area,port_area,53.42469,-2.35497,GB,"216 Orchard Road, Manchester",CS58 6WY
+LOC-0000078,Los Angeles Park Residential Area,residential_area,34.05715,-118.25659,US,"16 Victoria Boulevard, Los Angeles",NP88 2UT
+LOC-0000079,Marseille Mount Industrial Zone,industrial_zone,43.32584,5.39561,FR,"167 Lake Square, Marseille",KR65 7EE
+LOC-0000080,Genoa Pine Office Park,office_park,44.39437,8.85255,IT,"174 Dock Place, Genoa",PD41 7PL
+LOC-0000081,Berlin Cedar District,district,52.42238,13.28397,DE,"191 Bridge Square, Berlin",BV72 6ES
+LOC-0000082,Bogota Kings Residential Area,residential_area,4.60335,-74.13571,CO,"160 Cedar Road, Bogota",VT28 3UJ
+LOC-0000083,Stockholm Richmond Logistics Hub,logistics_hub,59.26328,18.04773,SE,"288 Sycamore Square, Stockholm",AW85 5AG
+LOC-0000084,London Dock Port Area,port_area,51.59577,-0.1081,GB,"206 Park Avenue, London",XA12 4RS
+LOC-0000085,Toronto Cross Logistics Hub,logistics_hub,43.67609,-79.268,CA,"80 Castle Street, Toronto",YC35 8SU
+LOC-0000086,Paris Oak Industrial Zone,industrial_zone,48.84018,2.28697,FR,"250 Orchard Drive, Paris",BH51 1AH
+LOC-0000087,Oslo Rose Industrial Zone,industrial_zone,59.8228,10.75122,NO,"221 Green Avenue, Oslo",
+LOC-0000088,Rotterdam Hill Office Park,,51.8085,4.60435,NL,"161 Abbey Place, Rotterdam",VN91 7NE
+LOC-0000089,Durban Hill Office Park,office_park,-29.77931,31.14793,ZA,"46 Harbour Road, Durban",HP76 7WD
+LOC-0000090,Toronto Market Port Area,port_area,43.55133,-79.34303,CA,"272 Ironworks Lane, Toronto",MM94 3JE
+LOC-0000091,Miami Canal Residential Area,,25.66008,-80.05661,US,"253 Dock Boulevard, Miami",YV83 6PF
+LOC-0000092,Stockholm Spring Logistics Hub,logistics_hub,59.22248,18.0712,SE,"159 Dock Boulevard, Stockholm",BB48 5DD
+LOC-0000093,Vancouver Kings Residential Area,residential_area,49.37801,-123.13608,CA,"293 Mount Lane, Vancouver",LW61 3BT
+LOC-0000094,Berlin Lake Logistics Hub,logistics_hub,52.55507,13.26674,DE,"225 Canal Square, Berlin",TW21 6QN
+LOC-0000095,Vancouver Priory Residential Area,residential_area,49.31835,-123.25123,CA,"49 Chapel Place, Vancouver",KJ93 3PD
+LOC-0000096,Nairobi Mount Residential Area,residential_area,-1.24709,36.70569,KE,"44 Oak Square, Nairobi",NX43 3WD
+LOC-0000097,NAIROBI MOUNT RESIDENTIAL AREA,residential_area,-1.24528,36.70505,KE,"44 Oak Square, Nairobi",
+LOC-0000098,Toronto Bridge Office Park,office_park,43.57908,-79.23301,CA,"80 Park Drive, Toronto",DT70 1PZ
+LOC-0000099,New York Grove Logistics Hub,logistics_hub,40.78717,-74.10634,US,"225 Station Place, New York",MY93 4TZ
+LOC-0000100,Warsaw Cross Industrial Zone,industrial_zone,52.34174,21.09731,PL,"100 Pine Boulevard, Warsaw",RK49 7GH
+LOC-0000101,Buenos Aires Harbour Industrial Zone,,-34.59091,-58.50122,AR,"265 Queens Drive, Buenos Aires",CF35 8WF
+LOC-0000102,Santiago Elm Industrial Zone,industrial_zone,-33.34569,-70.69453,CL,"203 Ironworks Court, Santiago",HN11 6JA
+LOC-0000103,Vancouver Albert Port Area,port_area,49.19602,-123.18494,CA,"242 Hawthorn Avenue, Vancouver",ZS58 1DA
+LOC-0000104,Johannesburg Foundry Logistics Hub,logistics_hub,-26.22242,28.12985,ZA,"122 Oak Road, Johannesburg",
+LOC-0000105,Warsaw Park Residential Area,residential_area,52.14446,20.99077,PL,"181 Windsor Place, Warsaw",FY86 2WQ
+LOC-0000106,Busan Cedar Logistics Hub,logistics_hub,35.06488,129.188,KR,"23 Bank Place, Busan",MJ96 1QD
+LOC-0000107,Auckland Bridge Residential Area,,-36.7874,174.65302,NZ,"181 Meadow Court, Auckland",XF88 8UG
+LOC-0000108,Oslo Chestnut Port Area,port_area,59.80451,10.66184,NO,"22 Elm Drive, Oslo",TN70 8LB
+LOC-0000109,Amsterdam Pine Residential Area,residential_area,52.32966,4.78234,NL,"189 Harbour Place, Amsterdam",RN44 3UU
+LOC-0000110,Los Angeles Canal Office Park,office_park,33.95094,-118.21326,US,"93 Meadow Drive, Los Angeles",LD11 6NN
+LOC-0000111,Athens Ironworks Office Park,office_park,37.87417,23.83901,GR,"181 Spring Place, Athens",JX8 2RQ
+LOC-0000112,Madrid Cross Logistics Hub,logistics_hub,40.45974,-3.72255,ES,"65 Park Lane, Madrid",XM47 7YB
+LOC-0000113,Shenzhen Lake District,district,22.56074,114.06684,CN,"204 Elm Drive, Shenzhen",HD4 3UW
+LOC-0000114,Houston Willow Office Park,office_park,29.6915,-95.33644,US,"252 London Road, Houston",EC58 3TD
+LOC-0000115,Houston Windsor District,district,29.772,-95.43289,US,"154 Castle Avenue, Houston",
+LOC-0000116,Istanbul Sycamore Office Park,office_park,41.08088,28.99349,TR,"45 Park Drive, Istanbul",NZ93 8WS
+LOC-0000117,Helsinki Ironworks Residential Area,residential_area,60.0678,24.92775,FI,"265 Cedar Avenue, Helsinki",
+LOC-0000118,Madrid Bridge Industrial Zone,industrial_zone,40.33652,-3.7572,ES,"116 Cedar Square, Madrid",KC33 4XL
+LOC-0000119,Nairobi Albert Port Area,port_area,-1.26397,36.84119,KE,"88 Rose Court, Nairobi",VB4 2BY
+LOC-0000120,Lagos Park District,district,6.52353,3.41715,NG,"149 Mount Drive, Lagos",SH88 7NT
+LOC-0000121,Tokyo Kings Port Area,port_area,35.64365,139.5851,JP,"164 Ash Court, Tokyo",NE98 6WX
+LOC-0000122,Warsaw Foundry Port Area,port_area,52.13323,20.94906,PL,"197 Spring Place, Warsaw",HF42 6HG
+LOC-0000123,Seoul Cross District,district,37.46861,126.94597,KR,"235 Windsor Lane, Seoul",VM7 1NU
+LOC-0000124,Chennai Chapel District,district,13.16632,80.25028,IN,"136 Ash Court, Chennai",NM6 7BY
+LOC-0000125,Busan Cross Office Park,office_park,35.24346,129.00992,KR,"61 Bridge Road, Busan",NM44 6FH
+LOC-0000126,BUSAN CROSS OFFICE PARK,office_park,35.24279,129.00981,KR,"61 Bridge Road, Busan",
+LOC-0000127,Tokyo Ironworks Port Area,port_area,35.7075,139.69665,JP,"168 Spring Court, Tokyo",FN79 5YP
+LOC-0000128,Copenhagen Abbey Office Park,office_park,55.75178,12.52851,DK,"57 River Drive, Copenhagen",
+LOC-0000129,Mumbai Canal Residential Area,residential_area,19.12908,72.96038,IN,"195 Market Lane, Mumbai",BV90 2HA
+LOC-0000130,Hong Kong Lake Logistics Hub,logistics_hub,22.38599,114.29516,HK,"32 Beech Avenue, Hong Kong",TG72 6UW
+LOC-0000131,Dublin Sycamore Logistics Hub,logistics_hub,53.31503,-6.1784,IE,"136 Spring Boulevard, Dublin",GH36 5JN
+LOC-0000132,Helsinki Sycamore Office Park,office_park,60.13371,25.06811,FI,"141 Grove Road, Helsinki",VY70 7RQ
+LOC-0000133,Houston Bridge District,district,29.72313,-95.38729,US,"132 Poplar Boulevard, Houston",GG69 5XL
+LOC-0000134,Amsterdam High Residential Area,residential_area,52.46724,4.8127,NL,"120 Victoria Road, Amsterdam",PL92 8EF
+LOC-0000135,Nairobi Green Office Park,office_park,-1.29141,36.72684,KE,"148 Elm Drive, Nairobi",XB12 4XB
+LOC-0000136,Rotterdam Dock Office Park,office_park,51.99311,4.38389,NL,"149 Station Street, Rotterdam",KV78 2PN
+LOC-0000137,Marseille Grove Logistics Hub,logistics_hub,43.28832,5.27784,FR,"58 Maple Avenue, Marseille",RX33 3AP
+LOC-0000138,Santos Elm Residential Area,residential_area,-23.86471,-46.2349,BR,"264 Elm Road, Santos",
+LOC-0000139,Shenzhen Dock Industrial Zone,industrial_zone,22.65197,113.99858,CN,"294 High Drive, Shenzhen",XM89 4BE
+LOC-0000140,Lima Pine Residential Area,residential_area,-11.98124,-76.98591,PE,"152 Pine Lane, Lima",HE62 3TZ
+LOC-0000141,Chennai Victoria Residential Area,residential_area,13.16114,80.34956,IN,"42 Orchard Boulevard, Chennai",TZ47 2YE
+LOC-0000142,Chennai Victoria Port Area,port_area,13.00249,80.37735,IN,"227 Queens Lane, Chennai",ZV63 2WT
+LOC-0000143,Amsterdam Cedar Logistics Hub,logistics_hub,52.36097,4.98707,NL,"12 Hill Drive, Amsterdam",AG75 2BS
+LOC-0000144,Lima Canal District,district,-11.92933,-77.05138,PE,"147 River Avenue, Lima",EX94 7QR
+LOC-0000145,Casablanca Chestnut Residential Area,,33.66289,-7.7001,MA,"179 Queens Avenue, Casablanca",UN68 3JA
+LOC-0000146,Chennai Spring Office Park,office_park,13.09066,80.36801,IN,"127 Dock Court, Chennai",EJ25 2BS
+LOC-0000147,CHENNAI SPRING OFFICE PARK,office_park,13.08907,80.36614,IN,"127 Dock Court, Chennai",
+LOC-0000148,Johannesburg Grove Residential Area,residential_area,-26.15521,27.9116,ZA,"23 Hill Boulevard, Johannesburg",HU28 1FW
+LOC-0000149,Melbourne Victoria Logistics Hub,logistics_hub,-37.74859,145.05851,AU,"122 Oak Avenue, Melbourne",YT29 7NL
+LOC-0000150,Lisbon Oak Residential Area,residential_area,38.7649,-9.12224,PT,"25 Cedar Place, Lisbon",TL90 7SF
+LOC-0000151,Santos Albert Port Area,port_area,-24.00782,-46.27073,BR,"238 Victoria Square, Santos",PP72 3RJ
+LOC-0000152,Santos Chestnut Industrial Zone,industrial_zone,-24.05781,-46.26562,BR,"98 Victoria Drive, Santos",NY78 1DH
+LOC-0000153,Genoa Chapel Industrial Zone,industrial_zone,44.35877,9.0567,IT,"109 London Road, Genoa",SH90 4RJ
+LOC-0000154,Nairobi Station Industrial Zone,industrial_zone,-1.33198,36.77489,KE,"255 Dock Road, Nairobi",SL27 6PS
+LOC-0000155,Gdansk Foundry Logistics Hub,logistics_hub,54.45634,18.66974,PL,"214 Grove Avenue, Gdansk",GL30 7YJ
+LOC-0000156,Miami Mount Office Park,office_park,25.87396,-80.14949,US,"252 Dock Avenue, Miami",MF18 8GX
+LOC-0000157,Hamburg Dock Residential Area,residential_area,53.44264,9.84592,DE,"71 Bank Lane, Hamburg",CZ20 1HW
+LOC-0000158,Durban Church Office Park,office_park,-29.82077,30.87672,ZA,"273 Chapel Place, Durban",AA68 5XN
+LOC-0000159,Bogota Mill Port Area,port_area,4.61668,-74.19311,CO,"77 Windsor Lane, Bogota",WT33 6LR
+LOC-0000160,New York Victoria Port Area,port_area,40.66499,-73.90758,US,"42 Mount Street, New York",CN49 7XU
+LOC-0000161,Santos Park Office Park,office_park,-23.92522,-46.38362,BR,"49 Orchard Street, Santos",HG89 8LB
+LOC-0000162,Cairo Windsor District,district,29.96705,31.34113,EG,"9 York Avenue, Cairo",ZN10 5GY
+LOC-0000163,Chennai Cross Industrial Zone,industrial_zone,13.05512,80.34292,IN,"41 Ironworks Court, Chennai",BD56 4DP
+LOC-0000164,Toronto Rose Industrial Zone,industrial_zone,43.54011,-79.451,CA,"231 Foundry Lane, Toronto",MU49 7GY
+LOC-0000165,Warsaw Oak Residential Area,residential_area,52.12764,20.94239,PL,"195 Beech Avenue, Warsaw",NL47 2DA
+LOC-0000166,Berlin Elm Port Area,port_area,52.50344,13.4221,DE,"263 River Road, Berlin",
+LOC-0000167,Toronto Oak District,district,43.70696,-79.36514,CA,"125 Abbey Square, Toronto",FY49 3FL
+LOC-0000168,Stockholm Bridge Office Park,office_park,59.28094,18.1538,SE,"185 Albert Lane, Stockholm",XS77 4TE
+LOC-0000169,Durban Green Office Park,office_park,-29.78602,30.97086,ZA,"172 Harbour Avenue, Durban",KL78 4UP
+LOC-0000170,New York Priory Residential Area,residential_area,40.71084,-73.98324,US,"125 Elm Place, New York",JN47 2YH
+LOC-0000171,Manchester Albert Residential Area,residential_area,53.47179,-2.18049,GB,"225 Grove Road, Manchester",PY64 3NJ
+LOC-0000172,Hamburg Cross Office Park,office_park,53.66877,9.98777,DE,"206 Meadow Square, Hamburg",
+LOC-0000173,Cairo Manor Residential Area,residential_area,30.0092,31.2801,EG,"23 Abbey Place, Cairo",LP14 1EL
+LOC-0000174,Melbourne Queens Port Area,port_area,-37.82701,144.93034,AU,"257 Market Court, Melbourne",AS14 5SD
+LOC-0000175,Dublin Station Office Park,office_park,53.41822,-6.25367,IE,"179 Quay Road, Dublin",RZ58 6DN
+LOC-0000176,Nairobi Hill District,district,-1.24349,36.71631,KE,"125 Orchard Avenue, Nairobi",UF43 7TJ
+LOC-0000177,Singapore Chestnut District,district,1.40897,103.93493,SG,"231 Priory Place, Singapore",NA91 4HL
+LOC-0000178,Mexico City Spring Logistics Hub,logistics_hub,19.35787,-99.1852,MX,"235 Queens Drive, Mexico City",YS68 6ZR
+LOC-0000179,Tokyo Queens Logistics Hub,logistics_hub,35.60341,139.74408,JP,"153 Spring Road, Tokyo",YE41 2JN
+LOC-0000180,Hong Kong Bridge Logistics Hub,logistics_hub,22.23309,114.13411,HK,"96 Foundry Square, Hong Kong",ZX23 3UN
+LOC-0000181,Buenos Aires Beech Industrial Zone,industrial_zone,-34.49556,-58.38662,AR,"100 Lake Square, Buenos Aires",TX64 7US
+LOC-0000182,Manchester Queens Port Area,port_area,53.4311,-2.31054,GB,"276 Grove Avenue, Manchester",RV96 8XW
+LOC-0000183,Istanbul Canal Logistics Hub,logistics_hub,41.08543,28.84048,TR,"226 Meadow Lane, Istanbul",PD95 4NB
+LOC-0000184,Buenos Aires Abbey District,district,-34.53785,-58.46092,AR,"180 Beech Place, Buenos Aires",FW18 4HB
+LOC-0000185,Helsinki Windsor Residential Area,residential_area,60.12023,24.95982,FI,"264 Willow Road, Helsinki",EP8 5FF
+LOC-0000186,Sao Paulo Poplar Residential Area,residential_area,-23.57675,-46.74035,BR,"138 Bank Place, Sao Paulo",NR10 2RW
+LOC-0000187,Seoul Hill Industrial Zone,industrial_zone,37.58667,127.08867,KR,"48 Ash Boulevard, Seoul",XY90 6DX
+LOC-0000188,Stockholm Bank Industrial Zone,industrial_zone,59.4078,18.02033,SE,"296 Bridge Boulevard, Stockholm",LY98 1BE
+LOC-0000189,Santos Albert Port Area,,-23.97409,-46.4828,BR,"220 London Avenue, Santos",XK21 5DQ
+LOC-0000190,Amsterdam Bridge Office Park,office_park,52.40015,4.9628,NL,"120 Harbour Road, Amsterdam",ZD1 4UD
+LOC-0000191,London Kings Residential Area,residential_area,51.46946,-0.24182,GB,"217 Hawthorn Avenue, London",SC30 7DE
+LOC-0000192,Toronto Bank Port Area,port_area,43.68698,-79.32986,CA,"36 Orchard Street, Toronto",WX22 8QH
+LOC-0000193,Shenzhen Mount Port Area,,22.44381,113.93814,CN,"64 Priory Place, Shenzhen",MP41 3JL
+LOC-0000194,Johannesburg Windsor Industrial Zone,industrial_zone,-26.13705,28.10414,ZA,"155 York Square, Johannesburg",WT25 7NB
+LOC-0000195,Johannesburg Chestnut District,district,-26.19721,28.19031,ZA,"185 Elm Avenue, Johannesburg",NV54 6XG
+LOC-0000196,Auckland Mill District,district,-36.96569,174.67772,NZ,"31 Hill Square, Auckland",KX92 7SR
+LOC-0000197,Berlin Ash Industrial Zone,industrial_zone,52.41897,13.53128,DE,"80 Meadow Court, Berlin",NV82 2NS
+LOC-0000198,Shanghai Foundry District,district,31.21881,121.50665,CN,"159 Rose Avenue, Shanghai",DA91 3AG
+LOC-0000199,Los Angeles Albert Industrial Zone,industrial_zone,33.97207,-118.35592,US,"138 Ash Road, Los Angeles",AL55 5WD
+LOC-0000200,Tokyo High Logistics Hub,,35.64843,139.69188,JP,"291 Castle Court, Tokyo",FJ14 2JW
+LOC-0000201,Osaka Park Industrial Zone,industrial_zone,34.66592,135.39703,JP,"19 Chapel Place, Osaka",HL32 7PL
+LOC-0000202,Amsterdam Dock Port Area,,52.30356,4.89973,NL,"24 Hill Road, Amsterdam",RK40 6DX
+LOC-0000203,Copenhagen Manor Residential Area,residential_area,55.70545,12.55718,DK,"253 Sycamore Lane, Copenhagen",UH20 1SA
+LOC-0000204,London Beech Industrial Zone,industrial_zone,51.38735,-0.08081,GB,"158 Kings Lane, London",
+LOC-0000205,Santos Priory Logistics Hub,logistics_hub,-23.98087,-46.21433,BR,"235 Poplar Road, Santos",VD65 3RD
+LOC-0000206,Warsaw Bridge Industrial Zone,industrial_zone,52.17264,20.9565,PL,"202 Hawthorn Court, Warsaw",LR35 4DH
+LOC-0000207,Barcelona Castle Office Park,office_park,41.37685,2.14495,ES,"275 Cedar Lane, Barcelona",RK60 5ED
+LOC-0000208,Johannesburg Green District,,-26.2724,28.15397,ZA,"76 Mill Lane, Johannesburg",MN66 1NL
+LOC-0000209,Chicago Willow Logistics Hub,logistics_hub,41.81796,-87.64139,US,"72 Queens Street, Chicago",BH17 4RQ
+LOC-0000210,Gdansk Abbey District,district,54.23723,18.51534,PL,"228 Bridge Road, Gdansk",LD6 8BG
+LOC-0000211,Dubai River Residential Area,residential_area,25.1874,55.22718,AE,"96 Richmond Drive, Dubai",RE5 4NU
+LOC-0000212,Dubai Foundry Port Area,port_area,25.18562,55.3138,AE,"270 Windsor Square, Dubai",AN92 6UX
+LOC-0000213,Stockholm Castle Port Area,port_area,59.21526,18.09813,SE,"16 Sycamore Drive, Stockholm",BS68 6YJ
+LOC-0000214,Panama City Poplar Residential Area,residential_area,8.87642,-79.36808,PA,"113 Abbey Place, Panama City",MF23 4YP
+LOC-0000215,Panama Cit Poplar Residential Area,residential_area,8.87776,-79.36684,PA,"113 Abbey Place, Panama City",
+LOC-0000216,Seoul Spring Logistics Hub,logistics_hub,37.52117,126.97513,KR,"47 Victoria Lane, Seoul",WH3 8AP
+LOC-0000217,Bogota Kings Industrial Zone,industrial_zone,4.60529,-74.17769,CO,"73 Sycamore Road, Bogota",TM10 6RY
+LOC-0000218,Los Angeles Lake Office Park,office_park,34.12204,-118.1058,US,"163 Green Square, Los Angeles",ZW46 4YG
+LOC-0000219,Los Angeles Foundry District,district,34.15971,-118.10939,US,"201 Sycamore Street, Los Angeles",FW41 4YE
+LOC-0000220,Helsinki Kings Port Area,port_area,60.20268,25.07692,FI,"172 Canal Street, Helsinki",
+LOC-0000221,Hong Kong Park Port Area,port_area,22.41229,114.16692,HK,"194 Cedar Square, Hong Kong",
+LOC-0000222,HONG KONG PARK PORT AREA,port_area,22.41071,114.16629,HK,"194 Cedar Square, Hong Kong",
+LOC-0000223,Santiago Castle Office Park,,-33.53038,-70.7965,CL,"48 Maple Boulevard, Santiago",ZA56 3ZS
+LOC-0000224,Hong Kong Chapel Residential Area,residential_area,22.33299,114.29667,HK,"277 Albert Drive, Hong Kong",KH13 1RY
+LOC-0000225,Shanghai Queens District,district,31.18069,121.52261,CN,"246 London Road, Shanghai",AG22 5DU
+LOC-0000226,Cairo Dock Industrial Zone,industrial_zone,29.94587,31.24924,EG,"95 Pine Place, Cairo",MF58 1LT
+LOC-0000227,Madrid River Residential Area,residential_area,40.45719,-3.82829,ES,"177 Meadow Place, Madrid",VH71 1RW
+LOC-0000228,Melbourne Green Port Area,port_area,-37.8197,144.83669,AU,"18 Ironworks Square, Melbourne",VY80 3ET
+LOC-0000229,Milan Chapel Port Area,port_area,45.35424,9.06351,IT,"223 London Avenue, Milan",WJ41 2DR
+LOC-0000230,Tokyo Sycamore District,district,35.75077,139.72892,JP,"268 River Road, Tokyo",PE19 2EY
+LOC-0000231,Athens Cross Office Park,office_park,37.92739,23.77444,GR,"293 Cross Boulevard, Athens",BF36 7FZ
+LOC-0000232,Santiago Hawthorn Industrial Zone,industrial_zone,-33.40328,-70.80421,CL,"244 Richmond Court, Santiago",AL39 5LU
+LOC-0000233,Copenhagen River Residential Area,residential_area,55.66235,12.66575,DK,"138 Ash Place, Copenhagen",WX12 4TH
+LOC-0000234,Panama City London District,district,8.98666,-79.61931,PA,"160 Beech Square, Panama City",NE68 1GH
+LOC-0000235,Bogota Foundry Industrial Zone,industrial_zone,4.76011,-74.13981,CO,"238 Ironworks Place, Bogota",XD88 1JQ
+LOC-0000236,Auckland Sycamore Logistics Hub,logistics_hub,-36.88506,174.66205,NZ,"133 Poplar Road, Auckland",KA50 1GY
+LOC-0000237,Casablanca Manor Port Area,port_area,33.51758,-7.61715,MA,"11 Sycamore Street, Casablanca",SE83 3ZA
+LOC-0000238,Houston High Residential Area,residential_area,29.70609,-95.25136,US,"179 Dock Drive, Houston",GR39 7YE
+LOC-0000239,Istanbul Albert Logistics Hub,logistics_hub,41.04336,29.01072,TR,"153 Willow Road, Istanbul",SC44 5PL
+LOC-0000240,Milan Grove Port Area,port_area,45.46815,9.11209,IT,"30 Cross Place, Milan",YL88 3AU
+LOC-0000241,Rotterdam Oak Logistics Hub,logistics_hub,51.97394,4.49961,NL,"98 Maple Lane, Rotterdam",YU82 8QW
+LOC-0000242,Lisbon Manor Industrial Zone,industrial_zone,38.62542,-9.25062,PT,"133 Ash Square, Lisbon",FY43 2JQ
+LOC-0000243,Dublin Ironworks Industrial Zone,industrial_zone,53.29253,-6.32178,IE,"61 Quay Street, Dublin",XV75 2UH
+LOC-0000244,Hong Kong Foundry District,district,22.409,114.06423,HK,"103 Maple Place, Hong Kong",VR19 6GD
+LOC-0000245,Amsterdam Harbour District,district,52.35849,4.80781,NL,"87 Abbey Avenue, Amsterdam",SC17 7SR
+LOC-0000246,AMSTERDAM HARBOUR DISTRICT,district,52.35799,4.80587,NL,"87 Abbey Avenue, Amsterdam",
+LOC-0000247,Helsinki Oak Logistics Hub,logistics_hub,60.09574,24.99102,FI,"128 Manor Court, Helsinki",KE14 7WY
+LOC-0000248,Oslo Church Office Park,office_park,59.96868,10.78091,NO,"173 Harbour Avenue, Oslo",LS46 4GR
+LOC-0000249,Los Angeles Rose District,district,34.07353,-118.3433,US,"188 Beech Street, Los Angeles",NX33 1ZB
+LOC-0000250,LOS ANGELES ROSE DISTRICT,district,34.0733,-118.34481,US,"188 Beech Street, Los Angeles",
+LOC-0000251,Gdansk Hawthorn Office Park,office_park,54.40045,18.55765,PL,"5 Oak Place, Gdansk",YD85 5ZZ
+LOC-0000252,Los Angeles Grove Logistics Hub,logistics_hub,33.96026,-118.3598,US,"55 Foundry Lane, Los Angeles",WG34 4QS
+LOC-0000253,New York Mount Office Park,office_park,40.67234,-74.15518,US,"46 Queens Boulevard, New York",EC66 2EL
+LOC-0000254,Tokyo High District,district,35.58595,139.59441,JP,"21 Grove Court, Tokyo",YL55 2EB
+LOC-0000255,Athens Lake Office Park,office_park,38.09322,23.65849,GR,"48 Pine Court, Athens",FD52 7TL
+LOC-0000256,Santiago Lake Port Area,port_area,-33.54187,-70.61015,CL,"31 Castle Road, Santiago",PV62 8GZ
+LOC-0000257,Santiago Beech Residential Area,residential_area,-33.33537,-70.7798,CL,"250 Queens Place, Santiago",RB9 5PA
+LOC-0000258,Los Angeles Quay Logistics Hub,logistics_hub,33.98576,-118.10727,US,"174 Orchard Square, Los Angeles",ZZ80 2SJ
+LOC-0000259,Sao Paulo Elm Logistics Hub,logistics_hub,-23.45691,-46.59913,BR,"6 Mount Avenue, Sao Paulo",TS64 3DU
+LOC-0000260,Vienna Elm Logistics Hub,logistics_hub,48.2424,16.34498,AT,"121 Mill Boulevard, Vienna",RV58 2UT

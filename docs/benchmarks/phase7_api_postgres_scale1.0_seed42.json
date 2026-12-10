@@ -1,0 +1,88 @@
+{
+  "machine": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v1478-x86_64-with-glibc2.39"
+  },
+  "db": "postgresql+psycopg",
+  "reps": 10,
+  "endpoints": {
+    "GET /entities?q=a (search)": {
+      "status": 200,
+      "bytes": 4966,
+      "p50_ms": 101.6,
+      "p95_ms": 115.9,
+      "max_ms": 117.3
+    },
+    "GET /graph/hubs": {
+      "status": 200,
+      "bytes": 1807,
+      "p50_ms": 770.1,
+      "p95_ms": 781.1,
+      "max_ms": 838.6
+    },
+    "GET /graph/neighbourhood (top hub, depth 1)": {
+      "status": 200,
+      "bytes": 248511,
+      "p50_ms": 110.5,
+      "p95_ms": 122.4,
+      "max_ms": 132.4
+    },
+    "GET /graph/neighbourhood (top hub, depth 2)": {
+      "status": 200,
+      "bytes": 248937,
+      "p50_ms": 611.3,
+      "p95_ms": 791.6,
+      "max_ms": 843.3
+    },
+    "GET /graph/path": {
+      "status": 200,
+      "bytes": 64,
+      "p50_ms": 5271.5,
+      "p95_ms": 6297.4,
+      "max_ms": 6491.2
+    },
+    "GET /graph/stats": {
+      "status": 200,
+      "bytes": 389,
+      "p50_ms": 106.3,
+      "p95_ms": 119.6,
+      "max_ms": 128.9
+    },
+    "GET /map/features": {
+      "status": 200,
+      "bytes": 1044443,
+      "p50_ms": 189.5,
+      "p95_ms": 322.7,
+      "max_ms": 518.5
+    },
+    "GET /anomalies": {
+      "status": 200,
+      "bytes": 64528,
+      "p50_ms": 36.9,
+      "p95_ms": 40.7,
+      "max_ms": 41.7
+    },
+    "GET /discovery/evaluation": {
+      "status": 200,
+      "bytes": 963,
+      "p50_ms": 13.7,
+      "p95_ms": 14.4,
+      "max_ms": 15.6
+    },
+    "GET /reasoning/sources": {
+      "status": 200,
+      "bytes": 2358,
+      "p50_ms": 18.1,
+      "p95_ms": 19.3,
+      "max_ms": 19.8
+    },
+    "GET /observatory/queues": {
+      "status": 200,
+      "bytes": 160,
+      "p50_ms": 13.2,
+      "p95_ms": 16.2,
+      "max_ms": 21.0
+    }
+  },
+  "entities": 122650
+}

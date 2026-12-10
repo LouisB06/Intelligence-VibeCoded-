@@ -1,0 +1,65 @@
+{
+ "SYNTHETIC": true,
+ "seed": 42,
+ "config": {
+  "seed": 42,
+  "scale": 1.0,
+  "n_persons": 1250,
+  "n_orgs": 500,
+  "n_locations": 250,
+  "n_events": 2500,
+  "n_relationships": 5000,
+  "n_documents": 1000,
+  "n_infrastructure": 40,
+  "n_assets": 75,
+  "n_transactions": 200,
+  "person_dup_rate": 0.12,
+  "org_dup_rate": 0.1,
+  "location_dup_rate": 0.05,
+  "event_conflict_rate": 0.03,
+  "error_rate": 0.01
+ },
+ "stats": {
+  "true_entities": {
+   "Location": 250,
+   "Person": 1250,
+   "Organisation": 144,
+   "Company": 273,
+   "Supplier": 89,
+   "Infrastructure": 40,
+   "Asset": 75,
+   "Event": 2500,
+   "Transaction": 203
+  },
+  "source_rows": {
+   "locations": 260,
+   "civil_registry": 992,
+   "hr_feed": 427,
+   "corporate_registry": 447,
+   "supplier_master": 106,
+   "infrastructure": 40,
+   "assets": 75,
+   "events": 2571,
+   "transactions": 203,
+   "ownership_filings": 852,
+   "operations_feed": 4534,
+   "documents": 1000
+  },
+  "records_with_truth": 5121,
+  "planted_anomalies": 5
+ },
+ "files": {
+  "locations": "locations.csv",
+  "civil_registry": "civil_registry.csv",
+  "hr_feed": "hr_feed.json",
+  "corporate_registry": "corporate_registry.xml",
+  "supplier_master": "supplier_master.csv",
+  "infrastructure": "infrastructure.csv",
+  "assets": "assets.csv",
+  "events": "events.json",
+  "transactions": "transactions.csv",
+  "ownership_filings": "ownership_filings.csv",
+  "operations_feed": "operations_feed.csv",
+  "documents": "documents.json"
+ }
+}

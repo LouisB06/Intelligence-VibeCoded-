@@ -7,7 +7,7 @@ resolving duplicate identities, surfacing anomalies, running supervised investig
 with provenance and epistemic status (`VERIFIED` / `INFERRED` / `HYPOTHESIS` / `UNKNOWN`) on everything.
 It uses **public and synthetic data only**; all synthetic/simulated content is labelled as such.
 
-**Current state: Phases 1–6 of 7 are built** (data fusion, entity resolution, bitemporal graph and map, anomaly detection, source-reliability reasoning, and evidence-gated deterministic investigation agents with human approval, a labelled simulation lab and deterministic reports; Phases 3–6 are quick passes with stated limits). You can load real open data (GLEIF company
+**Current state: All 7 phases have a first pass** (data fusion, entity resolution, bitemporal graph and map, anomaly detection, source-reliability reasoning, and evidence-gated deterministic investigation agents with human approval, a labelled simulation lab and deterministic reports; Phases 3–7 are quick passes with stated limits). You can load real open data (GLEIF company
 registry), generate a labelled-SYNTHETIC world, or upload your own CSV/JSON/XML/PDF, watch ingestion jobs, and review duplicate-entity
 candidates with field-by-field evidence, explore the graph as of any date, and review flagged anomalies in the Discovery Centre. See [`PROJECT_STATUS.md`](PROJECT_STATUS.md) for exactly what works, what is measured, and what is
 not built. Unbuilt screens say so on-screen and show no placeholder data.
@@ -54,7 +54,7 @@ Default `ATLAS_DATABASE_URL` is a local SQLite file for development; production 
   GLEIF API (CC0 open data), bounded by country and record count, rate-limited, host allow-listed (`ATLAS_COLLECT_ALLOWED_HOSTS`) and audited.
 * **Synthetic:** *Generate SYNTHETIC data* — fictional entities with planted duplicates, noise and anomalies and known ground truth. Always labelled.
 * **Your files:** choose a CSV/JSON/XML/PDF; ATLAS detects the schema, proposes a mapping, you confirm. Size-capped, content-sniffed, XML DTDs refused.
-* Benchmark (reproducible): `python backend/benchmarks/phase2_benchmark.py --db <url> --scale 1.0`.
+* Benchmarks (reproducible): `python backend/benchmarks/phase2_benchmark.py --db <url> --scale 1.0`, then `python backend/benchmarks/phase7_api_benchmark.py --db <url>` for API latency.
 
 ## Layout
 `backend/` FastAPI + SQLAlchemy + Alembic · `frontend/` React/TS/Vite/Tailwind/Zustand/D3 · `docs/` design · `docker-compose.yml`

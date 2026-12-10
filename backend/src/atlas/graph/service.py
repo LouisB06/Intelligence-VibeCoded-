@@ -13,7 +13,6 @@ Merged entities are collapsed onto their root: edges of every cluster member att
 
 from __future__ import annotations
 
-from collections import deque
 from dataclasses import dataclass, field
 from datetime import datetime
 from typing import Any
@@ -101,6 +100,34 @@ class Clusters:
             self._root[entity_id] = root_of(self.db, entity_id).id
         return self._root[entity_id]
 
+    def prefetch_members(self, roots: list[str]) -> None:
+        """Members of many roots with one query per merge-depth (instead of one per root)."""
+        todo = [r for r in roots if r not in self._members]
+        if not todo:
+            return
+        owner = {r: r for r in todo}  # entity id -> the root whose cluster it belongs to
+        frontier = set(todo)
+        while frontier:
+            rows = self.db.execute(
+                select(Entity.id, Entity.merged_into_id).where(Entity.merged_into_id.in_(frontier))
+            ).all()
+            frontier = set()
+            for eid, parent in rows:
+                if eid not in owner and parent is not None:
+                    owner[eid] = owner[parent]
+                    frontier.add(eid)
+        for r in todo:
+            self._members[r] = {e for e, o in owner.items() if o == r}
+            for m in self._members[r]:
+                self._root[m] = r
+
+    def prefetch_roots(self, ids: set[str]) -> None:
+        todo = [i for i in ids if i not in self._root]
+        if not todo:
+            return
+        for eid, parent in self.db.execute(select(Entity.id, Entity.merged_into_id).where(Entity.id.in_(todo))).all():
+            self._root[eid] = eid if parent is None else root_of(self.db, eid).id
+
 
 @dataclass
 class Subgraph:
@@ -153,6 +180,30 @@ def _step(db: Session, cl: Clusters, root_id: str, view: View) -> list[tuple[Rel
     return [(r, cl.root(r.source_entity_id), cl.root(r.target_entity_id)) for r in rows]
 
 
+def _step_many(db: Session, cl: Clusters, roots: list[str], view: View) -> list[tuple[Relationship, str, str]]:
+    """One level of expansion for many cluster roots at once: 2–3 queries per level, not per node."""
+    cl.prefetch_members(roots)
+    mem: set[str] = set()
+    for r in roots:
+        mem |= cl.members(r)
+    rows = list(
+        db.execute(
+            select(Relationship)
+            .where(
+                visible_clause(view),
+                or_(Relationship.source_entity_id.in_(mem), Relationship.target_entity_id.in_(mem)),
+            )
+            .order_by(Relationship.id)
+        ).scalars()
+    )
+    cl.prefetch_roots({x for r in rows for x in (r.source_entity_id, r.target_entity_id)})
+    return [(r, cl.root(r.source_entity_id), cl.root(r.target_entity_id)) for r in rows]
+
+
+def _entities(db: Session, ids: set[str]) -> dict[str, Entity]:
+    return {e.id: e for e in db.execute(select(Entity).where(Entity.id.in_(ids))).scalars()} if ids else {}
+
+
 def neighbourhood(db: Session, start_id: str, depth: int, view: View, max_nodes: int = MAX_NODES) -> Subgraph:
     if not 0 <= depth <= MAX_DEPTH:
         raise ValidationFailure(f"depth must be between 0 and {MAX_DEPTH}")
@@ -162,30 +213,33 @@ def neighbourhood(db: Session, start_id: str, depth: int, view: View, max_nodes:
         raise NotFoundError("entity not found")
     g = Subgraph()
     g.nodes[start.id] = _node(start) | {"depth": 0}
-    frontier = deque([(start.id, 0)])
     seen = {start.id}
-    while frontier:
-        cur, d = frontier.popleft()
-        if d >= depth:
-            continue
-        for r, s, t in _step(db, cl, cur, view):
-            other = t if s == cur else s
-            if other == cur and s != t:
-                continue
-            if other not in seen:
-                oe = db.get(Entity, other)
-                if oe is None or not _allowed(oe, view):
-                    continue
-                if len(g.nodes) >= max_nodes:
+    level = [start.id]
+    for d in range(depth):
+        if not level:
+            break
+        in_level = set(level)
+        rows = _step_many(db, cl, level, view)
+        ents = _entities(db, {o for _, a, b in rows for o in (a, b)} - seen)
+        nxt: list[str] = []
+        for r, s_, t_ in rows:
+            for cur in {s_, t_} & in_level:
+                other = t_ if s_ == cur else s_
+                if other not in seen:
+                    oe = ents.get(other)
+                    if oe is None or not _allowed(oe, view):
+                        continue
+                    if len(g.nodes) >= max_nodes:
+                        g.truncated = True
+                        continue
+                    seen.add(other)
+                    g.nodes[other] = _node(oe) | {"depth": d + 1}
+                    nxt.append(other)
+                if other in g.nodes and len(g.edges) < MAX_EDGES:
+                    g.edges[r.id] = _edge(r, s_, t_)
+                elif other in g.nodes:
                     g.truncated = True
-                    continue
-                seen.add(other)
-                g.nodes[other] = _node(oe) | {"depth": d + 1}
-                frontier.append((other, d + 1))
-            if other in g.nodes and len(g.edges) < MAX_EDGES:
-                g.edges[r.id] = _edge(r, s, t)
-            elif other in g.nodes:
-                g.truncated = True
+        level = nxt
     return g
 
 
@@ -201,43 +255,48 @@ def shortest_path(
         return {"found": True, "length": 0, "nodes": [_node(a)], "edges": []}
     prev: dict[str, tuple[str, Relationship, str, str]] = {}
     seen = {a.id}
-    q = deque([(a.id, 0)])
+    level = [a.id]
     explored = 0
-    while q:
-        cur, d = q.popleft()
-        if d >= max_depth:
-            continue
-        explored += 1
+    for _ in range(max_depth):
+        if not level:
+            break
+        explored += len(level)
         if explored > max_explored:
             return {"found": False, "reason": "search limit reached", "explored": explored}
-        for r, s, t in _step(db, cl, cur, view):
-            other = t if s == cur else s
-            if other in seen:
-                continue
-            oe = db.get(Entity, other)
-            if oe is None or not _allowed(oe, view):
-                continue
-            seen.add(other)
-            prev[other] = (cur, r, s, t)
-            if other == b.id:
-                chain: list[str] = [b.id]
-                edges = []
-                x = b.id
-                while x != a.id:
-                    p, rel, s2, t2 = prev[x]
-                    edges.append(_edge(rel, s2, t2))
-                    chain.append(p)
-                    x = p
-                chain.reverse()
-                edges.reverse()
-                ents = [db.get(Entity, i) for i in chain]
-                return {
-                    "found": True,
-                    "length": len(edges),
-                    "nodes": [_node(e) for e in ents if e is not None],
-                    "edges": edges,
-                }
-            q.append((other, d + 1))
+        in_level = set(level)
+        rows = _step_many(db, cl, level, view)
+        ents = _entities(db, {o for _, x, y in rows for o in (x, y)} - seen)
+        nxt: list[str] = []
+        for r, s_, t_ in rows:
+            for cur in {s_, t_} & in_level:
+                other = t_ if s_ == cur else s_
+                if other in seen:
+                    continue
+                oe = ents.get(other)
+                if oe is None or not _allowed(oe, view):
+                    continue
+                seen.add(other)
+                prev[other] = (cur, r, s_, t_)
+                nxt.append(other)
+        if b.id in prev:
+            chain: list[str] = [b.id]
+            edges = []
+            x = b.id
+            while x != a.id:
+                p, rel, s2, t2 = prev[x]
+                edges.append(_edge(rel, s2, t2))
+                chain.append(p)
+                x = p
+            chain.reverse()
+            edges.reverse()
+            found = _entities(db, set(chain))
+            return {
+                "found": True,
+                "length": len(edges),
+                "nodes": [_node(found[i]) for i in chain if i in found],
+                "edges": edges,
+            }
+        level = nxt
     return {"found": False, "reason": f"no path within {max_depth} hops under this view", "explored": explored}
 
 

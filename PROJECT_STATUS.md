@@ -172,8 +172,39 @@ Known limits: the plan is a fixed template per subject (no dynamic re-planning);
 
 Known limits: the network is **synthetic or hand-supplied only** — it is deliberately not derived from the ingested real-world graph, because failure rates and recovery times would then look like estimates; failures are independent (no common-cause); no capacity, inventory or demand modelling; the UI can only create scenarios from a seeded generator plus a typed list of node ids (no network editor); simulation runs synchronously (≤ 20,000 trials, ≤ 200 nodes); the DES uses 500 trials regardless of the Monte Carlo count; `report:approve` exists as a permission but nothing consumes it yet.
 
-## Phase 7
-⬜ — see `docs/ROADMAP.md`: benchmarks, optimisation, e2e tests, polish. Still **not implemented**: OpenSearch/Neo4j/Kafka adapters, Search screen (Phase 2 spec, never built), Docker images never built.
+## Phase 7 — Benchmark, optimise, end-to-end test, polish (quick pass)
+**Verification:** 133 backend tests pass on SQLite **and** PostgreSQL 16, ruff + mypy clean; frontend 34 tests, build OK.
+
+**Optimisation found by benchmarking:** the first API benchmark against the 122k-entity database did not finish: graph expansion issued several queries *per node*, so a path search that finds nothing ran for minutes. Traversal (`neighbourhood`, `shortest_path`) now expands **one BFS level per batch** (2–3 queries per level, merged-cluster lookups batched). All 24 graph/API tests still pass unchanged.
+
+API latency, in-process (application + PostgreSQL, **no network or production server**), 122,650 entities / 263,011 relationships, 10 repetitions after warm-up — `docs/benchmarks/phase7_api_postgres_scale1.0_seed42.json`:
+
+| Endpoint | p50 | p95 |
+|---|---|---|
+| entity search | 102 ms | 116 ms |
+| neighbourhood of the top hub, depth 1 (≈ 250 kB) | 111 ms | 122 ms |
+| neighbourhood, depth 2 | 611 ms | 792 ms |
+| map features (5,000 points, ≈ 1 MB) | 190 ms | 323 ms |
+| graph stats | 106 ms | 120 ms |
+| anomaly list | 37 ms | 41 ms |
+| **graph hubs** | **770 ms** | 781 ms |
+| **shortest path when none exists (exhausts depth 6)** | **5.3 s** | 6.3 s |
+
+The two bold rows are the known slow spots and are **not** fixed: hubs aggregates every relationship on each call (needs a materialised degree table), and a no-path search has to expand most of a 120k-node graph. Detection (Phase 4) takes ≈ 24 s at this scale and ingestion ≈ 230 s (Phase 2 benchmark).
+
+**End-to-end test** (`tests/integration/test_e2e_workflow.py`, public API only): synthetic ingest → resolution → detection → anomaly → graph → investigation → human approval by a second user → evidence-gated findings → stable report → simulation → audit chain verified.
+
+**Not done in Phase 7 (be aware):** no browser end-to-end suite — the Phase 4–6 screens are covered by component tests with mocked APIs and were **never opened in a real browser**; Docker images were never built (no daemon in the build environment, `docker compose config` only); no load/concurrency test; no frontend code-splitting or accessibility audit; the Search screen from the original brief was never built.
+
+## Consolidated technical debt, ranked
+1. **Unverified in a browser:** Phases 4–6 UI. Smoke-test it before showing it to anyone.
+2. **Docker images never built**; the compose file is only schema-validated.
+3. **Slow paths:** hubs (770 ms), no-path search (5 s), detection graph load (19 s) — all single-process, in-memory.
+4. **Neo4j / OpenSearch / Kafka projections are not implemented** (PostgreSQL is the only store; ADR-0001).
+5. **Search screen** not built; **notes** endpoint and hypothesis UI missing; no simulation network editor; no Sobol sensitivity; `report:approve` unused.
+6. **All accuracy figures are against synthetic ground truth** and the planted anomalies share a generator with the detectors, so recall is optimistic; hub/supplier detector precision is ≈ 9 %.
+7. **Operational:** ingestion, detection, investigations and simulations run inside the request or FastAPI background tasks (no queue; a restart loses a running job); no malware scanning of uploads; no user-management API.
+8. **No calibration** of any score; Phase 2 ER posteriors are mid-range under-confident, Phase 4 confidence is NULL by design.
 
 ## Deliberate deviations / decisions
 * **Dependencies added when used.** `three`, `maplibre-gl`, PyTorch, scikit-learn, NetworkX, PyMC, neo4j/opensearch/kafka clients are declared as optional extras (backend) or omitted (frontend) until the phase that uses them — avoiding unused dependencies.
@@ -197,7 +228,7 @@ Known limits: the network is **synthetic or hand-supplied only** — it is delib
 13. **Security gaps:** upload scanning for malware is not done; no per-user quota on ingestion; `data_dir` holds generated synthetic files unencrypted.
 14. **Ops:** the Phase 2 pages poll (3–5 s); no SSE yet. Docker images still unbuilt.
 
-## Next: Phase 7 — benchmark, optimise, end-to-end tests, polish
+## All seven phases have a first pass. Next: fix the ranked debt above, starting with a real-browser smoke test and a Docker build.
 
 15. **Phase 4:** see "Known limits" above — synchronous detection, no dataset_id on anomalies, escalation without approval workflow, no calibration of any score.
 16. **Phase 5:** see "Known limits" above — synchronous runs, fixed plan template, no LLM, no notes/hypothesis UI.

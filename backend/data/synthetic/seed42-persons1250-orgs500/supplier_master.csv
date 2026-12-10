@@ -1,0 +1,107 @@
+record_id,supplier_name,sector,country,reg_no,address,lead_time_days
+SUP-0001692,Sterling Mining Ltd,technology,JP,JP-8172651,"248 Mill Square, Tokyo",39
+SUP-0001697,Global Software Inc,manufacturing,CN,CN-6940807,"241 Grove Street, Shenzhen",13
+SUP-0001699,Southern Semiconductors LLC,agriculture,DE,DE-8344039,,17
+SUP-0001706,Maple Semiconductors Ltd,manufacturing,IN,,"182 Ash Ln, Chennai",15
+SUP-0001713,The Granite Partners Inc,technology,CA,CA-4641041,"234 London Ave, Toronto",82
+SUP-0001717,Helix Fisheries AG,technology,CN,CN-6824539,"126 Cross Court, Shanghai",11
+SUP-0001718,Strategic Machinery SA,,US,US-2929175,"185 Canal Street, New York",70
+SUP-0001719,Straategic Machinery SA,healthcare,US,,"185 Canal St, New York",17
+SUP-0001723,Continental Semiconductors Ltd,,ES,ES-8037458,"262 Poplar Court, Madrid",13
+SUP-0001739,Coastal Foods AG,finance,CO,CO-3721719,"132 Windsor Street, Bogota",32
+SUP-0001742,Coastal Electronics Co,retail,NZ,NZ-6962643,"224 Rose Drive, Auckland",7
+SUP-0001743,Crimson Tools PLC,technology,IT,IT-8123072,"241 River Avenue, Genoa",69
+SUP-0001755,Premier Plastics BV,mining,CA,CA-2785491,"112 London Square, Toronto",7
+SUP-0001756,Western Agriculture Holdings,agriculture,IT,IT-8983343,"170 Grove Place, Milan",72
+SUP-0001758,Zenith Agriculture GmbH,mining,NO,NO-7641819,"198 Cedar Court, Oslo",83
+SUP-0001763,Stonegate Networks,manufacturing,PL,PL-5367107,"236 Harbour Ct, Warsaw",52
+SUP-0001770,United Ventures Limited,telecom,DK,,"81 Castle Street, Copenhagen",83
+SUP-0001788,Continental Packaging Co,healthcare,BR,BR-4180902,"31 Spring Court, Santos",69
+SUP-0001798,Pioneer Networks Inc,logistics,DE,DE-2191374,"213 High Place, Berlin",78
+SUP-0001802,CASCADE PARTNERS BV,manufacturing,FR,FR-7239877,"237, spring place, marseille",64
+SUP-0001809,Crimson Waste GmbH,finance,PL,PL-9151054,"287 Poplar Court, Warsaw",72
+SUP-0001810,Vertex Utilities Co,healthcare,IE,IE-3850405,"246 Priory Avenue, Dublin",28
+SUP-0001811,Stonegate Trading AG,manufacturing,US,US-2010333,"265 Maple Drive, Los Angeles",13
+SUP-0001820,Integrated Electronics Holdings,manufacturing,FR,FR-8602862,"233 Windsor Street, Marseille",43
+SUP-0001824,Onyx Power BV,mining,DE,DE-9188419,"24 Queens Drive, Hamburg",20
+SUP-0001839,Western Engineering SA,energy,FI,FI-6742901,"128 Victoria Court, Helsinki",18
+SUP-0001842,Quantum Trading Corp,technology,PT,PT-5974488,"132 Poplar Court, Lisbon",71
+SUP-0001852,Dynamic Consulting Corp,manufacturing,AU,AU-7013992,"54 Mill Street, Melbourne",39
+SUP-0001853,Dynamic Consulting AG,manufacturing,AU,,"Mill St 54, Melbourne",89
+SUP-0001861,Amber Metals GmbH,agriculture,ZA,ZA-8991377,"119 Meadow Court, Johannesburg",65
+SUP-0001862,The Amber Metals GmbH,agriculture,ZA,ZA-8991377,"119 Meadow Court, Johannesburg",79
+SUP-0001865,Sterling Medical Holdings,manufacturing,CL,CL-8784414,"194 Queens Square, Santiago",34
+SUP-0001866,Granite Consulting SA,finance,CN,CN-6780464,"241 Chapel Boulevard, Shanghai",17
+SUP-0001867,Nova Waste Group,manufacturing,BR,BR-4739980,"262 Chestnut Street, Santos",14
+SUP-0001874,Orion Energy Holldings,energy,JP,,"Sycamore Pl 121, Tokyo",15
+SUP-0001877,Ironbridge Medical Corp,finance,MX,MX-9805217,"100 Cedar Drive, Mexico City",89
+SUP-0001880,Birch Construction BV,energy,NG,NG-3649503,"221 Castle Court, Lagos",19
+SUP-0001893,Precision Mining Ltd,logistics,BR,BR-5921393,"255 Elm Place, Santos",22
+SUP-0001904,Alpine Packaging PLC,manufacturing,BR,BR-8355184,"74 Poplar Court, Santos",10
+SUP-0001905,Quantum Aerospace PLC,technology,US,US-7441613,"263 Castle Street, Los Angeles",42
+SUP-0001912,Sterling Water Corp,healthcare,SE,SE-9891259,"34 Spring Boulevard, Stockholm",55
+SUP-0001917,Zenith Pharma Corp,agriculture,IT,IT-8516480,"133 Market Square, Milan",26
+SUP-0001918,Keystone Agriculture BV,technology,ES,ES-6386017,"89 Lake Street, Barcelona",35
+SUP-0001922,Harbor Trading Inc,logistics,SE,SE-9691909,"189 Richmond Drive, Stockholm",47
+SUP-0001924,Helix Retail Inc,,IN,IN-6777863,"241 Chapel Street, Chennai",65
+SUP-0001930,Birch Networks LLC,logistics,PA,PA-5787580,"170 Hawthorn Square, Panama City",9
+SUP-0001931,Beacon Capital LLC,healthcare,PE,PE-5049131,"28 Market Court, Lima",39
+SUP-0001933,Onyx Poower BV,telecom,JP,,"Beech Pl 111, Osaka",13
+SUP-0001936,Crimson Water Group,telecom,EG,EG-7669589,"51 Bank Street, Cairo",67
+SUP-0001939,Western Retail SA,logistics,FR,FR-4469813,"5 Oak Boulevard, Paris",11
+SUP-0001943,Zenith Biotech Co,energy,AR,AR-5367245,"208 Rose Lane, Buenos Aires",52
+SUP-0001947,Eastern Systems Holdings,manufacturing,IN,IN-9023840,"26 Rose Avenue, Chennai",52
+SUP-0001951,Alpine Fisheries Co,mining,SE,SE-5464125,"142 Willow Court, Stockholm",15
+SUP-0001955,Advanced Chemicals LLC,agriculture,PL,PL-3856632,"59 Spring Road, Gdansk",28
+SUP-0001956,Vertex Telecom LLC,telecom,DK,DK-5861909,"164 Bank Street, Copenhagen",63
+SUP-0001964,Ember Energy AG,mining,NO,NO-8644646,"298 Mount Square, Oslo",65
+SUP-0001971,Strategic Metals PLC,manufacturing,ES,ES-4337850,"203 Harbour Court, Madrid",49
+SUP-0001982,The Nordic Capital BV,agriculture,NG,NG-3889293,"182, foundry drive, lagos",50
+SUP-0001985,Continental Electronics AG,healthcare,PL,PL-3764568,"89 Quay Place, Warsaw",57
+SUP-0001990,Northern Software AG,finance,IN,IN-2223457,"214 Foundry Court, Chennai",35
+SUP-0001991,Western Textiles PLC,agriculture,EG,EG-8367543,"108 Chestnut Avenue, Cairo",15
+SUP-0002001,Summit Tools Corp,agriculture,US,US-4635373,"211 Cross Square, Los Angeles",37
+SUP-0002008,Atlantic Plastics SA,technology,ES,ES-2361526,"297 Station Court, Madrid",18
+SUP-0002017,United Systems PLC,healthcare,FR,FR-4159567,,84
+SUP-0002020,Allied Electronics PLC,telecom,JP,JP-9016414,"49 Rose Place, Osaka",87
+SUP-0002029,Zenith Electronics Co,logistics,PA,PA-2793563,"244 Maple Lane, Panama City",75
+SUP-0002031,Pacific Wholesale SA,,CL,CL-4441038,,85
+SUP-0002033,Dynamic Metals Limited,finance,CN,CN-8472359,"129 Abbey Drive, Shenzhen",5
+SUP-0002035,Sterling Timber SA,retail,ZA,ZA-3784517,"264 Foundry Court, Durban",14
+SUP-0002038,Precision Steel Ltd,logistics,US,US-5811633,"265 Bridge Street, Houston",59
+SUP-0002042,Ironbridge Rail Holdings,healthcare,SG,SG-8043532,"144 High Avenue, Singapore",78
+SUP-0002043,Ironbridge Rail,healthcare,SG,SG-8043532,"144, high avenue, singapore",6
+SUP-0002052,Pacific Metals AG,retail,PL,PL-8626561,"217 Bridge Square, Gdansk",57
+SUP-0002054,NOVA CAPITAL LIMITED,finance,US,US-7120008,"195, albert avenue, new york",82
+SUP-0002057,Stonegate Tools BV,,GB,GB-6647749,"243 Lake Place, Manchester",44
+SUP-0002059,Pioneer Tools Co,agriculture,US,US-1383372,"210 Harbour Square, Houston",35
+SUP-0002060,Ivory Systems Inc,healthcare,AR,AR-1774826,"247 Cross Place, Buenos Aires",61
+SUP-0002063,Coastal Trading Holdings,,FI,FI-5721220,"283 High Road, Helsinki",17
+SUP-0002065,Advanced Tools Ltd,telecom,US,US-7455399,"222 Mount Drive, New York",88
+SUP-0002073,Cobalt Logistics LLC,energy,US,US-8470975,"233 York Lane, Los Angeles",14
+SUP-0002077,Baltic Chemicals GmbH,healthcare,KR,KR-1138075,"87 Green Drive, Busan",35
+SUP-0002080,Falcon Waste LLC,agriculture,CN,CN-9282662,"272 Meadow Street, Shanghai",31
+SUP-0002090,Birch Wholesale SA,energy,PT,PT-9989514,"148 Queens Street, Lisbon",71
+SUP-0002091,Maple Automotive Group,telecom,PA,PA-4882892,"3 Richmond Place, Panama City",70
+SUP-0002092,Baltic Software AG,finance,IT,IT-8890502,,9
+SUP-0002097,Zenith Aerospace PLC,telecom,PL,PL-4570879,"79 Quay Place, Gdansk",76
+SUP-0002106,Zenith Pharma SA,logistics,DE,DE-6227410,,56
+SUP-0002120,Eastern Biotech Holdings,healthcare,IT,IT-9496767,,53
+SUP-0002137,Amber Fisheries Co,mining,IE,IE-1946253,,14
+SUP-0002138,Cedar Aviation AG,manufacturing,PA,PA-8846101,"86 Beech Boulevard, Panama City",67
+SUP-0002143,Cedar Tools Co,agriculture,GR,GR-2294732,"207, ash boulevard, athens",49
+SUP-0002159,Cobalt Beverages Corp,telecom,NO,NO-3246352,"227 Chestnut Boulevard, Oslo",88
+SUP-0002168,Vector Pharma LLC,,CA,CA-4447930,,68
+SUP-0002169,Apex Machinery PLC,,BR,BR-4396012,"175 Park Street, Santos",80
+SUP-0002171,Eastern Consulting Ltd,telecom,GB,GB-7431032,"38 Bridge Lane, Manchester",68
+SUP-0002174,Helix Foods LLC,mining,US,,"109, chapel lane, houston",67
+SUP-0002181,Cobalt Electronics Inc,logistics,KE,KE-2879635,"96 River Avenue, Nairobi",50
+SUP-0002182,Cobalt Electronics,logistics,KE,,"96 River Avenue, Nairobi",14
+SUP-0002187,Baltic Packaging SA,healthcare,ZA,ZA-1350617,"206 Kings Place, Durban",27
+SUP-0002196,Advanced Capital AG,healthcare,MX,MX-8860244,"298 Priory Avenue, Mexico City",46
+SUP-0002200,Helix Networks Inc,mining,NL,NL-8281109,"107 Chapel Drive, Rotterdam",65
+SUP-0002211,The Falcon Capital LLC,mining,CA,,"Chapel Rd 209, Toronto",70
+SUP-0002214,Advanced Textiles Group,retail,AR,AR-3604875,"230 Mount Square, Buenos Aires",42
+SUP-0002220,Atlantic Trading LLC,telecom,TR,TR-5640157,"259 Manor Place, Istanbul",41
+SUP-0002225,Beacon Security SA,logistics,MX,MX-6719038,"31 Maple Court, Mexico City",75
+SUP-0002226,Amber Metals PLC,energy,DK,DK-6752446,"41 Canal Place, Copenhagen",49
