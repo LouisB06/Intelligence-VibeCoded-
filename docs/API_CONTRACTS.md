@@ -45,7 +45,7 @@ All reads are filtered by dataset permission; unreadable datasets return 404.
 `GET /relationships/{id}` (evidence).
 
 ## Discovery / Reasoning (Phase 4)
-`GET /anomalies` · `POST /anomalies/run` · `POST /anomalies/{id}/action` {INVESTIGATE|DISMISS|ESCALATE} ·
+**Phase 4 ✅ (note: run is `POST /discovery/run`; also `GET /discovery/evaluation`, `GET /reasoning/sources`, `GET /reasoning/relationships/{id}/belief`, `POST /reasoning/relationships/{id}/assess`.)** `GET /anomalies` · `POST /anomalies/run` · `POST /anomalies/{id}/action` {INVESTIGATE|DISMISS|ESCALATE} ·
 `POST /reasoning/combine-evidence` · `GET /reasoning/calibration` · `GET /sources/{id}/reliability`.
 
 ## Investigations (Phase 5)

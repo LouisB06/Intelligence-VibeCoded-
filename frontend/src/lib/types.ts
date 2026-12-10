@@ -49,3 +49,10 @@ export interface GEdge {
 export interface Subgraph { nodes: GNode[]; edges: GEdge[]; truncated: boolean }
 export interface Hub { id: string; name: string; type: string; origin: Origin; degree: number }
 export interface GeoFeature { type: "Feature"; geometry: { type: "Point"; coordinates: [number, number] }; properties: { id: string; name: string; origin: Origin; country: string | null } }
+
+export interface Anomaly {
+  id: string; method: string; severity: "LOW" | "MEDIUM" | "HIGH" | "CRITICAL"; status: string; explanation: string;
+  entities: { id: string; name: string }[]; n_entities: number; observations: Record<string, unknown>[]; detected_at: string;
+  origin: Origin; reviewed_by: string | null; note: string | null; confidence: number | null; confidence_method: string | null;
+}
+export interface DetectorEval { metric: string; planted: number; found: number; recall: number; flagged: number; flagged_touching_planted: number; precision: number }

@@ -105,8 +105,37 @@ Small-scale tests would never have caught this.
 
 Known limits: a hub with hundreds of edges draws as a dense hairball (no clustering/edge bundling); the same logical relationship can appear several times when several feeds assert it (no cross-feed relationship de-duplication yet); `GET /graph/hubs` ranks by raw degree and is a navigation aid, **not** an anomaly score.
 
-## Phases 4–7
-All ⬜ — see `docs/ROADMAP.md`. In particular **not implemented**: OpenSearch/Kafka adapters, anomaly detection, probabilistic reasoning, agents, simulation, reports. Their UI screens show an explicit
+## Phase 4 — Anomaly detection, probabilistic reasoning (quick pass)
+**Verification:** 107 backend tests pass on SQLite and PostgreSQL 16 (12 new in `tests/integration/test_discovery.py`), ruff + mypy clean; frontend 29 tests, build OK.
+
+| Capability | Status | Notes |
+|---|---|---|
+| Detectors: ownership cycles (iterative Tarjan SCC), hub directors, supplier concentration, relationship bursts (modified z-score 3.5), transaction round-trips (amount buckets ±5 % + SCC) | ✅ | deterministic and explainable; each finding states why it is unusual and that it is a lead, not a conclusion |
+| IsolationForest | ✅ | LOW severity, top 0.5 %, **triage hint only**, no ground truth |
+| Anomaly persistence, re-run safety, reviewed anomalies kept | ✅ | `confidence` is **NULL by design** — no calibrated probability exists; severity is a documented rule of the score |
+| API: `POST /discovery/run`, `GET /anomalies`, `POST /anomalies/{id}/action`, `GET /discovery/evaluation` | ✅ | RBAC (`anomaly:review`), dataset-scoped visibility, audited actions |
+| Source reliability: Beta(α,β) posterior, 95 % interval, updated only by analyst CORRECT/INCORRECT assessments (once per analyst per relationship) | ✅ | `GET /reasoning/sources`, `POST /reasoning/relationships/{id}/assess` |
+| Claim belief: log-odds (bits) over *distinct* sources | ✅ | `GET /reasoning/relationships/{id}/belief`; output is labelled "probability under assumptions" and lists them (independent sources, prior 0.5, uniform reliability) |
+| Discovery Centre UI | ✅ | filters, observations, investigate/dismiss/escalate, evaluation panel |
+| Relationship provenance endpoint, temporal-change and community detectors, LOF | ⬜ | not built; belief endpoint shows which sources assert the same triple |
+
+### Detector evaluation (PostgreSQL, seed 42, scale 1.0: 122,650 entities, 263,011 relationships; graph load 18.8 s, detection ≈ 24 s total)
+| Planted type | Recall | Flagged | Precision (flags touching a planted anomaly) |
+|---|---|---|---|
+| ownership cycle (shared address) | 6/6 | 6 | 100 % |
+| hub director | 5/5 | 52 | **9.6 %** |
+| supplier concentration | 3/3 | 37 | **8.1 %** |
+| relationship burst | 3/3 | 3 | 100 % |
+| transaction round trip | 10/10 | 10 | 100 % |
+
+**Read this honestly:** the planted anomalies come from the same generator family as the detectors were written against, so recall is optimistic and says little about real data. Low precision on hubs/concentration means most flags are ordinary heavy-tailed outliers in the synthetic degree distribution (possibly genuine natural outliers, which we cannot label). IsolationForest flagged 197 entities and cannot be evaluated.
+
+Known limits: detectors are simple thresholds with no calibrated confidence; belief assumes source independence (copying inflates it) and an assumed 0.5 prior; reliabilities stay at the uniform prior until analysts give feedback; `Anomaly` has no `dataset_id` column so visibility follows the dataset of its first entity; escalation is a status change, not yet an approval workflow; detection runs synchronously in the request (≈ 25 s at 120k entities).
+
+**Phase 2 bug fixed during this phase:** synthetic output folders were named after the post-scaling scale (always 1.0), so a small world overwrote a larger one's `truth.json`; now keyed by person/org counts.
+
+## Phases 5–7
+All ⬜ — see `docs/ROADMAP.md`. In particular **not implemented**: OpenSearch/Kafka adapters, agents, simulation, reports. Their UI screens show an explicit
 "not implemented" panel; Command Centre feeds for them are intentionally empty.
 
 ## Deliberate deviations / decisions
@@ -131,4 +160,6 @@ All ⬜ — see `docs/ROADMAP.md`. In particular **not implemented**: OpenSearch
 13. **Security gaps:** upload scanning for malware is not done; no per-user quota on ingestion; `data_dir` holds generated synthetic files unencrypted.
 14. **Ops:** the Phase 2 pages poll (3–5 s); no SSE yet. Docker images still unbuilt.
 
-## Next: Phase 3 — bitemporal knowledge graph: Neo4j projection, graph exploration API/UI, historical ("as-of") reconstruction, global map
+## Next: Phase 5 — agents, orchestration and verification (evidence gate, human approval)
+
+15. **Phase 4:** see "Known limits" above — synchronous detection, no dataset_id on anomalies, escalation without approval workflow, no calibration of any score.

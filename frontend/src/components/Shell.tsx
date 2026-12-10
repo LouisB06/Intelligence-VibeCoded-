@@ -11,7 +11,7 @@ export const NAV = [
   { to: "/graph", label: "Entity Graph", n: "03", phase: 0 },
   { to: "/investigations", label: "Investigations", n: "04", phase: 5 },
   { to: "/search", label: "Intelligence Search", n: "05", phase: 2 },
-  { to: "/discovery", label: "Discovery Centre", n: "06", phase: 4 },
+  { to: "/discovery", label: "Discovery Centre", n: "06", phase: 0 },
   { to: "/simulation", label: "Simulation Lab", n: "07", phase: 6 },
   { to: "/data", label: "Data Operations", n: "08", phase: 2 },
   { to: "/observatory", label: "System Observatory", n: "09", phase: 0 },
