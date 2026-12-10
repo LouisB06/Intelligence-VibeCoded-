@@ -47,3 +47,48 @@ def queues(db: DbSession, _: Principal = Depends(require("system:read"))) -> dic
         ),
         "outbox_unprocessed": count(select(func.count()).select_from(Outbox).where(Outbox.processed_at.is_(None))),
     }
+
+
+@router.get("/agents")
+def agents(db: DbSession, _: Principal = Depends(require("system:read"))) -> dict[str, Any]:
+    """Agent behaviour from the append-only investigation event log and task table."""
+    from atlas.db.models import InvestigationEvent
+
+    ev = dict(db.execute(select(InvestigationEvent.kind, func.count()).group_by(InvestigationEvent.kind)).all())
+    tasks = dict(db.execute(select(InvestigationTask.status, func.count()).group_by(InvestigationTask.status)).all())
+    acc, rej = int(ev.get("claim.accepted", 0)), int(ev.get("claim.rejected", 0))
+    return {
+        "tasks_by_status": tasks,
+        "tool_calls": int(ev.get("tool.call", 0)),
+        "retries": int(ev.get("task.retry", 0)),
+        "tool_denials": int(ev.get("tool.denied", 0)),
+        "claims_accepted": acc,
+        "claims_rejected_by_gate": rej,
+        "gate_rejection_rate": round(rej / (acc + rej), 4) if acc + rej else None,
+        "approvals": int(ev.get("task.approved", 0)),
+        "rejections": int(ev.get("task.rejected", 0)),
+    }
+
+
+@router.get("/models")
+def models(db: DbSession, _: Principal = Depends(require("system:read"))) -> dict[str, Any]:
+    """Latest stored evaluation per (model, metric, dataset). Every row is measured against SYNTHETIC ground truth."""
+    from atlas.db.models import ModelEvaluation
+
+    latest: dict[tuple[str, str, str], Any] = {}
+    for r in db.execute(select(ModelEvaluation).order_by(ModelEvaluation.computed_at, ModelEvaluation.id)).scalars():
+        latest[(r.model, r.metric, r.dataset)] = r
+    return {
+        "basis": "evaluated against planted/synthetic ground truth; not evidence of real-world accuracy",
+        "items": [
+            {
+                "model": r.model,
+                "version": r.version,
+                "metric": r.metric,
+                "value": r.value,
+                "dataset": r.dataset,
+                "computed_at": r.computed_at,
+            }
+            for r in latest.values()
+        ],
+    }

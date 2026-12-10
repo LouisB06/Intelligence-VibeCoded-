@@ -28,7 +28,9 @@ from atlas.api.routers import (
     investigations,
     observatory,
     ontology,
+    reports,
     resolution,
+    sim,
 )
 from atlas.core.config import Settings, get_settings
 from atlas.core.errors import AtlasError
@@ -183,6 +185,8 @@ def create_app(settings: Settings | None = None, engine: Engine | None = None) -
         graph.router,
         discovery.router,
         investigations.router,
+        sim.router,
+        reports.router,
     ):
         app.include_router(r, prefix=API_PREFIX)
     return app
