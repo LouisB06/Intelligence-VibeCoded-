@@ -1,4 +1,4 @@
-# ATLAS — Ontology v1.0.0
+# ATLAS — Ontology v1.1.0
 
 Machine-readable form: `backend/src/atlas/ontology/default_ontology.py` (validated by tests).
 Ontology versions are immutable snapshots; changes create a new semver version with changelog.
@@ -16,7 +16,7 @@ Compatibility rule: *adding* optional properties/types = minor; *removing/renami
 | Document | title | doc_kind, published_at, language, content_hash |
 | Infrastructure | name | infra_kind, capacity, latitude, longitude, operator, criticality |
 | Transaction | amount, currency | occurred_at, reference, channel |
-| Supplier | name | aliases[], sector, registration_id, lead_time_days, country |
+| Supplier | name | aliases[], sector, registration_id, lead_time_days, country, address |
 
 All types additionally carry system fields (origin, epistemic_status, dataset, provenance).
 `Company` and `Supplier` are subtypes of `Organisation` for relationship-domain purposes.
@@ -45,3 +45,9 @@ participation is modelled by `Transaction` entity with `PARTICIPATED_IN`-style e
 3. `valid_to ≥ valid_from` when both present.
 4. `confidence` ∈ [0,1] and requires `confidence_method` ≠ null; `VERIFIED` requires evidence.
 5. Unknown properties are allowed under `attributes.x_*` only (extension namespace) — others rejected.
+
+## Changelog
+* **1.1.0 (minor)** — `Supplier` gained optional `address` (supplier master data carries addresses and entity resolution uses them);
+  `ASSOCIATED_WITH` gained optional `role` (hub-director and associate feeds carry a role). Both additions are optional, so no
+  existing data is invalidated.
+* 1.0.0 — initial ontology.

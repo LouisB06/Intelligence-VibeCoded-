@@ -1,0 +1,144 @@
+{
+  "machine": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v1478-x86_64-with-glibc2.39"
+  },
+  "db": "postgresql+psycopg",
+  "scale": 1.0,
+  "seed": 42,
+  "generate": {
+    "seconds": 5.17,
+    "true_entities": {
+      "Location": 5000,
+      "Person": 25000,
+      "Company": 5437,
+      "Organisation": 2566,
+      "Supplier": 2023,
+      "Infrastructure": 800,
+      "Asset": 1500,
+      "Event": 50000,
+      "Transaction": 4032
+    },
+    "source_rows": {
+      "locations": 5234,
+      "civil_registry": 19807,
+      "hr_feed": 8715,
+      "corporate_registry": 8562,
+      "supplier_master": 2465,
+      "infrastructure": 800,
+      "assets": 1500,
+      "events": 51535,
+      "transactions": 4032,
+      "ownership_filings": 15999,
+      "operations_feed": 86601,
+      "documents": 20000
+    },
+    "records_with_truth": 102650,
+    "planted_anomalies": 27
+  },
+  "ingest": {
+    "seconds": 230.48,
+    "records": 276785,
+    "records_per_s": 1200.9,
+    "accepted": 276785,
+    "rejected": 0,
+    "failed_jobs": 0,
+    "entities": 122650,
+    "relationships": 263011,
+    "documents": 20000,
+    "raw_records": 276785
+  },
+  "resolution": {
+    "seconds_total": 82.61,
+    "families": {
+      "location": {
+        "records": 5234,
+        "candidate_pairs": 51224,
+        "skipped_blocks": 0,
+        "skipped_records": 0,
+        "timings_s": {
+          "blocking_s": 0.546,
+          "compare_blocked_s": 2.494,
+          "compare_random_and_fit_s": 0.855,
+          "score_s": 0.064,
+          "total_s": 3.959
+        },
+        "em_prior": 0.0043,
+        "blocking_recall": 0.9316,
+        "true_pairs": 234,
+        "brier": 0.0,
+        "ece": 0.0,
+        "at_0.5": {
+          "precision": 1.0,
+          "recall_vs_all_true_pairs": 0.9316,
+          "f1": 0.9646
+        },
+        "at_0.9": {
+          "precision": 1.0,
+          "recall_vs_all_true_pairs": 0.9316,
+          "f1": 0.9646
+        },
+        "candidates_for_review": 218
+      },
+      "person": {
+        "records": 28522,
+        "candidate_pairs": 318233,
+        "skipped_blocks": 0,
+        "skipped_records": 0,
+        "timings_s": {
+          "blocking_s": 2.054,
+          "compare_blocked_s": 21.796,
+          "compare_random_and_fit_s": 1.172,
+          "score_s": 1.055,
+          "total_s": 26.077
+        },
+        "em_prior": 0.0117,
+        "blocking_recall": 0.9987,
+        "true_pairs": 3967,
+        "brier": 0.00067,
+        "ece": 0.00071,
+        "at_0.5": {
+          "precision": 0.9995,
+          "recall_vs_all_true_pairs": 0.9408,
+          "f1": 0.9692
+        },
+        "at_0.9": {
+          "precision": 0.9997,
+          "recall_vs_all_true_pairs": 0.8999,
+          "f1": 0.9472
+        },
+        "candidates_for_review": 3783
+      },
+      "org": {
+        "records": 11027,
+        "candidate_pairs": 786897,
+        "skipped_blocks": 8,
+        "skipped_records": 1655,
+        "timings_s": {
+          "blocking_s": 3.704,
+          "compare_blocked_s": 35.894,
+          "compare_random_and_fit_s": 0.728,
+          "score_s": 3.865,
+          "total_s": 44.191
+        },
+        "em_prior": 0.0012,
+        "blocking_recall": 0.988,
+        "true_pairs": 1001,
+        "brier": 3e-05,
+        "ece": 5e-05,
+        "at_0.5": {
+          "precision": 0.9909,
+          "recall_vs_all_true_pairs": 0.977,
+          "f1": 0.9839
+        },
+        "at_0.9": {
+          "precision": 1.0,
+          "recall_vs_all_true_pairs": 0.9041,
+          "f1": 0.9496
+        },
+        "candidates_for_review": 1000
+      }
+    }
+  },
+  "peak_rss_mb": 1130.5
+}

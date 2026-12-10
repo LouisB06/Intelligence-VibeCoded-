@@ -23,16 +23,21 @@ Legend: ✅ implemented in Phase 1 · ⏳ planned (phase)
 | GET | `/audit` | `audit:read` | ✅ |
 | GET | `/stream` (SSE) | any | ⏳ P1/P2 (system events) |
 
-## Data Operations (Phase 2)
-`POST /sources` · `GET /sources` · `POST /ingest/jobs` (multipart or REST config) · `GET /ingest/jobs` ·
-`GET /ingest/jobs/{id}` · `GET /ingest/jobs/{id}/errors` · `POST /ingest/detect-schema` ·
-`GET /datasets` · `GET /datasets/{id}/schema`.
+## Data Operations (Phase 2) — ✅ implemented unless marked
+✅ `GET /sources` · `GET /datasets` · `POST /ingest/detect-schema` (multipart) · `POST /ingest/jobs` (multipart file + `mapping` JSON + `dataset`) ·
+`POST /ingest/synthetic` {seed, scale} · `GET /ingest/jobs` · `GET /ingest/jobs/{id}` · `GET /ingest/jobs/{id}/errors` ·
+`POST /collect/gleif` {country, max_records} — real open data from the GLEIF API (CC0), host allow-listed, bounded, audited.
+⏳ `POST /sources` (sources are currently created by the ingestion calls), `GET /datasets/{id}/schema`, and ingestion of REST/DB sources
+through the API (the parsers exist and are tested; the endpoint that accepts a REST/DB config is not built).
+All reads are filtered by dataset permission; unreadable datasets return 404.
 
-## Entities & Resolution (Phase 2)
+## Entities & Resolution (Phase 2) — ✅ implemented
 `GET /entities?type=&q=&dataset=` · `GET /entities/{id}` · `GET /entities/{id}/provenance` ·
 `GET /resolution/candidates?status=` · `GET /resolution/candidates/{id}` (explanation) ·
 `POST /resolution/candidates/{id}/decision` {CONFIRM|REJECT|DEFER, note} ·
-`POST /resolution/run` · `POST /resolution/merges/{id}/revert`.
+`POST /resolution/run` (background; poll `GET /resolution/runs/{id}`) · `GET /resolution/runs` · `POST /resolution/merges/{id}/revert` ·
+`GET /resolution/metrics` (evaluation vs *synthetic* ground truth only).
+`CONFIRM` needs `entity:merge:approve` (reviewer/admin); `REJECT`/`DEFER` need `entity:resolve`. Nothing merges without a human decision.
 
 ## Graph (Phase 3)
 `GET /graph/neighbors/{id}?depth=&rel_types=&valid_at=&known_at=` · `GET /graph/path?from=&to=` ·
@@ -52,7 +57,7 @@ Legend: ✅ implemented in Phase 1 · ⏳ planned (phase)
 `POST /sim/scenarios` · `POST /sim/scenarios/{id}/run` · `GET /sim/runs/{id}` · `POST /sim/compare` ·
 `POST /sim/sensitivity` · `POST /investigations/{id}/report` · `GET /reports/{id}` (+ `?format=md|json`).
 
-## Search (Phase 2/3)
+## Search (Phase 2/3) — ⏳ only `GET /entities?q=` (substring on canonical name) exists; full-text/semantic search is not built
 `GET /search?q=&mode=fulltext|entity|semantic&type=&source=&from=&to=`.
 
 ## Roles → permissions (Phase 1)

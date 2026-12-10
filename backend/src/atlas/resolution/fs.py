@@ -8,6 +8,10 @@ Estimation (no labels needed): expectation-maximisation on the blocked candidate
 prior together. u is *initialised* from uniformly random pairs (almost all non-matches) but is then re-estimated:
 candidate non-matches are much more alike than random pairs (that is why blocking selected them), so holding u fixed
 at the random-pair value makes EM label nearly every candidate a match (observed in practice — see tests).
+Constraint: for strong identifier fields (registration / national id) the disagree level's m is capped (default 5% in
+engine.py): a true match with both identifiers present almost always agrees on them, but unconstrained EM can drift to a
+latent class that is not "same entity" (observed at full scale: orgs sharing a name token, country and city were labelled
+matches although their registration ids differed). The cap is an explicit modelling assumption, not fitted.
 Assumes conditional independence of fields given match status; correlated fields (e.g. phone & address) make the
 posterior over-confident. `calibration` in engine.py measures this against labelled data.
 """
@@ -115,7 +119,9 @@ def fit(
     max_iter: int = 200,
     tol: float = 1e-9,
     init_prior: float = 0.05,
+    m_disagree_caps: dict[str, float] | None = None,
 ) -> FSModel:
+    caps = m_disagree_caps or {}
     u_random = estimate_u(specs, random)
     u_blocked = estimate_u(specs, blocked)  # marginal over *all* candidates (matches and non-matches mixed)
     # Start between the two: random pairs alone are too extreme for fields that drive blocking (e.g. identical event titles),
@@ -159,6 +165,13 @@ def fit(
         p = min(max(g_sum / n_total, 1e-6), 1 - 1e-6) if n_total else init_prior
         m = [[x / den_m[f] for x in num_m[f]] for f in range(len(k))]
         u = [[x / den_u[f] for x in num_u[f]] for f in range(len(k))]
+        for f, (fname, _) in enumerate(
+            specs
+        ):  # constrained M-step: strong identifiers rarely disagree among true matches
+            cap = caps.get(fname)
+            if cap is not None and m[f][0] > cap:
+                rest = sum(m[f][1:])
+                m[f] = [cap] + [x * (1 - cap) / rest for x in m[f][1:]] if rest > 0 else m[f]
         converged = abs(ll - ll_prev) < tol * max(1.0, abs(ll))
         ll_prev = ll
         if converged:

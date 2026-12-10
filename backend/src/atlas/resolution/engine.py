@@ -13,6 +13,7 @@ from atlas.resolution.compare import SPECS
 from atlas.resolution.fs import FSModel, Pattern, fit
 from atlas.resolution.records import Rec
 
+IDENTIFIER_DISAGREE_CAP = {"national_id": 0.05, "registration_id": 0.05}  # max P(disagree | match); see fs.py docstring
 REVIEW_MIN_POSTERIOR = 0.2  # candidates below this are scored but not queued for analysts
 
 
@@ -60,7 +61,7 @@ def resolve_family(
         i, j = rng.sample(range(n), 2)
         rand[compare_pair(family, recs[i], recs[j])] += 1
     specs = [(name, labels) for name, _, labels in SPECS[family]]
-    model = fit(family, specs, blocked, rand)
+    model = fit(family, specs, blocked, rand, m_disagree_caps=IDENTIFIER_DISAGREE_CAP)
     t3 = time.perf_counter()
     cache: dict[Pattern, tuple[float, float]] = {}
     scored: list[Scored] = []

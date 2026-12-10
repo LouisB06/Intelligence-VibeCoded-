@@ -7,8 +7,10 @@ resolving duplicate identities, surfacing anomalies, running supervised investig
 with provenance and epistemic status (`VERIFIED` / `INFERRED` / `HYPOTHESIS` / `UNKNOWN`) on everything.
 It uses **public and synthetic data only**; all synthetic/simulated content is labelled as such.
 
-**Current state: Phase 1 of 7 (foundations) is complete.** See [`PROJECT_STATUS.md`](PROJECT_STATUS.md) for exactly what
-works, what is stubbed and what is not started. Unbuilt screens say so on-screen and show no placeholder data.
+**Current state: Phase 2 of 7 (data fusion, ontology, entity resolution) is complete.** You can load real open data (GLEIF company
+registry), generate a labelled-SYNTHETIC world, or upload your own CSV/JSON/XML/PDF, watch ingestion jobs, and review duplicate-entity
+candidates with field-by-field evidence. See [`PROJECT_STATUS.md`](PROJECT_STATUS.md) for exactly what works, what is measured, and what is
+not built. Unbuilt screens say so on-screen and show no placeholder data.
 
 ## Documentation
 | Doc | Contents |
@@ -31,10 +33,11 @@ docker compose --profile full up   # also neo4j, opensearch, kafka (health-probe
 
 ## Local development
 ```bash
-# backend (Python ≥ 3.11)
-cd backend && python -m venv .venv && . .venv/bin/activate && pip install -e ".[dev]"
-ATLAS_BOOTSTRAP_ADMIN_PASSWORD=dev-pass-123 alembic upgrade head
-ATLAS_BOOTSTRAP_ADMIN_PASSWORD=dev-pass-123 uvicorn atlas.api.app:app_factory --factory --reload
+# backend (Python ≥ 3.11). Calling the venv's python explicitly avoids picking up another environment's uvicorn (e.g. conda).
+cd backend && python -m venv .venv && .venv/bin/pip install -e ".[dev]"
+ATLAS_BOOTSTRAP_ADMIN_PASSWORD=dev-pass-123 .venv/bin/python -m alembic upgrade head
+ATLAS_BOOTSTRAP_ADMIN_PASSWORD=dev-pass-123 .venv/bin/python -m uvicorn atlas.api.app:app_factory --factory --reload
+# sign in as user "admin" with the password above
 python -m pytest                      # SQLite, hermetic
 ATLAS_TEST_DATABASE_URL=postgresql+psycopg://user@host/db python -m pytest   # real PostgreSQL
 ruff check src tests && mypy          # lint + strict typing
@@ -45,6 +48,13 @@ npm test && npm run build
 ```
 Default `ATLAS_DATABASE_URL` is a local SQLite file for development; production uses PostgreSQL. In
 `ATLAS_ENV=production` the server refuses to start with the default JWT secret.
+
+## Loading data
+* **Real, open:** Data Operations → *Load real data (GLEIF)*, or `POST /api/v1/collect/gleif {"country":"GB","max_records":500}`. Uses the official
+  GLEIF API (CC0 open data), bounded by country and record count, rate-limited, host allow-listed (`ATLAS_COLLECT_ALLOWED_HOSTS`) and audited.
+* **Synthetic:** *Generate SYNTHETIC data* — fictional entities with planted duplicates, noise and anomalies and known ground truth. Always labelled.
+* **Your files:** choose a CSV/JSON/XML/PDF; ATLAS detects the schema, proposes a mapping, you confirm. Size-capped, content-sniffed, XML DTDs refused.
+* Benchmark (reproducible): `python backend/benchmarks/phase2_benchmark.py --db <url> --scale 1.0`.
 
 ## Layout
 `backend/` FastAPI + SQLAlchemy + Alembic · `frontend/` React/TS/Vite/Tailwind/Zustand/D3 · `docs/` design · `docker-compose.yml`
