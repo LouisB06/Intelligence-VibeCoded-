@@ -1,3 +1,5 @@
+import { useEffect, useState } from "react";
+import { api } from "../lib/api";
 import { Empty, Panel } from "../components/Panel";
 import { LatencyChart } from "../components/LatencyChart";
 import { Stat, StatusDot } from "../components/Badges";
@@ -8,6 +10,13 @@ import { useSystem } from "../stores/system";
 export function Observatory() {
   const { services, metrics, queues, auditVerify, verifyAudit } = useSystem();
   const can = useAuth((s) => s.can);
+  const [ag, setAg] = useState<Record<string, unknown> | null>(null);
+  const [mods, setMods] = useState<{ basis: string; items: { model: string; metric: string; value: number; dataset: string }[] } | null>(null);
+  useEffect(() => {
+    if (!can("system:read")) return;
+    api<Record<string, unknown>>("/observatory/agents").then(setAg).catch(() => setAg(null));
+    api<{ basis: string; items: { model: string; metric: string; value: number; dataset: string }[] }>("/observatory/models").then(setMods).catch(() => setMods(null));
+  }, [can]);
   if (!can("system:read")) return <Panel title="System Observatory"><Empty>Requires the system:read permission (admin role).</Empty></Panel>;
 
   const qrows: [string, number, boolean][] = queues ? [
@@ -18,7 +27,7 @@ export function Observatory() {
   return (
     <div className="grid gap-4 grid-cols-12 auto-rows-min">
       <header className="col-span-12"><h1 className="text-[18px]">System Observatory</h1>
-        <p className="text-fg-faint text-[12px]">Backend services, latency, queues and integrity. Model-performance monitoring arrives with Phase 4 (calibration) — not shown until measured.</p></header>
+        <p className="text-fg-faint text-[12px]">Backend services, latency, queues and integrity. Agent and model panels show only what has actually been measured.</p></header>
 
       <Panel title="Backend services" className="col-span-5">
         {!services ? <Empty>Loading…</Empty> : <table className="w-full text-[12px]"><tbody>{services.map((s) => (
@@ -51,6 +60,16 @@ export function Observatory() {
           <p role="status" className={`mt-3 font-mono text-[12px] ${auditVerify.ok ? "text-verified" : "text-anomaly"}`}>
             {auditVerify.ok ? `OK — ${auditVerify.entries_checked} entries verified` : `BROKEN at entry ${auditVerify.first_bad_id}: ${auditVerify.reason}`}
           </p>)}
+      </Panel>
+
+      <Panel title="Agent behaviour" className="col-span-5">
+        {!ag ? <Empty>Loading…</Empty> : <div className="grid grid-cols-2 gap-y-3 gap-x-4">{([["Tool calls", ag.tool_calls], ["Retries", ag.retries], ["Tool denials", ag.tool_denials], ["Claims accepted", ag.claims_accepted], ["Claims rejected by gate", ag.claims_rejected_by_gate], ["Approvals / rejections", `${ag.approvals} / ${ag.rejections}`]] as [string, string | number][]).map(([l, v]) => <Stat key={l} label={l} value={v} />)}</div>}
+      </Panel>
+
+      <Panel title="Model evaluations (synthetic ground truth)" className="col-span-7">
+        {!mods ? <Empty>Loading…</Empty> : mods.items.length === 0 ? <Empty>No evaluations stored yet. They appear after anomaly detection runs on a synthetic dataset.</Empty> : (<>
+          <table className="w-full text-[11.5px]"><tbody>{mods.items.map((m) => <tr key={`${m.model}${m.metric}${m.dataset}`} className="border-b border-line/60"><td className="py-1">{m.model}</td><td>{m.metric}</td><td className="font-mono text-right">{m.value.toFixed(3)}</td></tr>)}</tbody></table>
+          <p className="text-fg-faint text-[11px] mt-2">{mods.basis}.</p></>)}
       </Panel>
     </div>
   );

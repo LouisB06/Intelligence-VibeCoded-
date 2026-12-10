@@ -24,6 +24,7 @@ export function Investigations() {
   const [fin, setFin] = useState<InvFindings | null>(null);
   const [ev, setEv] = useState<InvEvidence[]>([]);
   const [busy, setBusy] = useState(false);
+  const [report, setReport] = useState<string | null>(null);
   const [err, setErr] = useState<string | null>(null);
   const fail = (e: unknown) => setErr(e instanceof ApiError ? e.message : "request failed");
 
@@ -47,6 +48,14 @@ export function Investigations() {
     } catch (e) { fail(e); } finally { setBusy(false); }
   };
   const start = async () => { if (!cur) return; setBusy(true); try { await api(`/investigations/${cur.id}/start`, { method: "POST" }); await open(cur.id); refresh(); } catch (e) { fail(e); } finally { setBusy(false); } };
+  const makeReport = async () => {
+    if (!cur) return;
+    try {
+      const r = await api<{ id: string }>(`/investigations/${cur.id}/report`, { method: "POST" });
+      const res = await fetch(`/api/v1/reports/${r.id}?format=md`, { headers: { Authorization: `Bearer ${useAuth.getState().token}` } });
+      setReport(await res.text());
+    } catch (e) { fail(e); }
+  };
   const decide = async (tid: string, decision: "APPROVE" | "REJECT") => { if (!cur) return; try { await api(`/investigations/${cur.id}/tasks/${tid}/decision`, { method: "POST", body: JSON.stringify({ decision }) }); await open(cur.id); refresh(); } catch (e) { fail(e); } };
 
   const own = cur && me && cur.created_by === me.id;
@@ -79,7 +88,7 @@ export function Investigations() {
         </div>
         <div className="flex flex-col gap-3 min-h-0 overflow-auto">
           {!cur ? <Panel title="Select an investigation"><Empty>Create or open an investigation to see its plan, findings and evidence.</Empty></Panel> : (<>
-            <Panel title={`${cur.title} — ${cur.status}`} right={cur.status === "DRAFT" ? <button className={btn} disabled={busy} onClick={start}>{busy ? "Running…" : "Start"}</button> : undefined}>
+            <Panel title={`${cur.title} — ${cur.status}`} right={cur.status === "DRAFT" ? <button className={btn} disabled={busy} onClick={start}>{busy ? "Running…" : "Start"}</button> : <button className={btn} onClick={makeReport}>Generate report</button>}>
               <p className="text-[12px] mb-2">{cur.objective}</p>
               <table className="w-full text-[11px]"><thead><tr className="text-left text-fg-faint"><th>agent</th><th>tool</th><th>status</th><th>tries</th><th /></tr></thead><tbody>
                 {cur.tasks.map((t) => (
@@ -96,6 +105,7 @@ export function Investigations() {
               {fin && fin.rejected.length > 0 && <p className="text-[11px] text-yellow-300 mt-2">{fin.rejected.length} claim(s) rejected by the evidence gate: {fin.rejected.map((r) => r.reason).join("; ")}</p>}
               {fin?.summary && fin.summary.information_gaps.length > 0 && <div className="mt-2"><div className="text-[11px] text-fg-faint">Information gaps</div><ul className="list-disc ml-4 text-[11px]">{fin.summary.information_gaps.map((g, i) => <li key={i}>{g}</li>)}</ul></div>}
             </Panel>
+            {report && <Panel title="Report (deterministic; hash-stamped)" bodyClass="p-3"><pre className="text-[11px] whitespace-pre-wrap">{report}</pre></Panel>}
             <Panel title={`Evidence (${ev.length})`} bodyClass="p-3"><ul className="text-[11px] flex flex-col gap-1">{ev.map((e) => <li key={e.id}><span className="text-fg-faint">{e.kind}</span> {e.excerpt}</li>)}</ul></Panel>
           </>)}
         </div>

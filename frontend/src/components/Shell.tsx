@@ -12,7 +12,7 @@ export const NAV = [
   { to: "/investigations", label: "Investigations", n: "04", phase: 0 },
   { to: "/search", label: "Intelligence Search", n: "05", phase: 2 },
   { to: "/discovery", label: "Discovery Centre", n: "06", phase: 0 },
-  { to: "/simulation", label: "Simulation Lab", n: "07", phase: 6 },
+  { to: "/simulation", label: "Simulation Lab", n: "07", phase: 0 },
   { to: "/data", label: "Data Operations", n: "08", phase: 2 },
   { to: "/observatory", label: "System Observatory", n: "09", phase: 0 },
 ] as const;

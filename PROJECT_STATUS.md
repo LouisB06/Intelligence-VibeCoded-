@@ -154,9 +154,26 @@ Known limits: detectors are simple thresholds with no calibrated confidence; bel
 
 Known limits: the plan is a fixed template per subject (no dynamic re-planning); claims about record counts are labelled UNKNOWN because the underlying data is unverified; belief claims inherit the Phase 4 assumptions; the run is synchronous and a long run blocks its request; approval resumes the run in the approver's request using the approver's permissions and dataset grants; no per-task timeout; evidence rows have no dataset column, so investigation membership is tracked through the event log; the Workspace has no hypothesis/notes UI yet (API only).
 
-## Phases 6–7
-All ⬜ — see `docs/ROADMAP.md`. In particular **not implemented**: OpenSearch/Kafka adapters, simulation, reports. Their UI screens show an explicit
-"not implemented" panel; Command Centre feeds for them are intentionally empty.
+## Phase 6 — Simulation, reports, observability (quick pass)
+**Verification:** 132 backend tests pass on SQLite (the 14 new sim/report tests also on PostgreSQL 16), ruff + mypy clean; frontend 34 tests, build OK. Not exercised in a real browser.
+
+| Capability | Status | Notes |
+|---|---|---|
+| Supply-network simulation engine (`atlas.sim`), seeded and vectorised | ✅ | node operational iff it has not failed itself and ≥ `needs` suppliers are operational; independent Bernoulli failures |
+| Monte Carlo with common random numbers | ✅ | scenario vs baseline share draws, so the delta has a *paired* 95 % CI (normal approximation); Wilson CIs per node; delivery-fraction percentiles. **Checked against analytic probabilities in tests** (e.g. P(sink down) = 0.1 × 0.1 = 0.01 recovered within tolerance) |
+| Discrete-event restoration | ✅ | heapq of recovery events, Exp(recovery_days) per failed node, 500-trial sample; reports median / p90 time-to-restore given a disruption |
+| Dependency analysis | ✅ | each node failed alone → single points of failure (redundant nodes correctly excluded) |
+| Sensitivity | ✅ partial | one-at-a-time (double a node's failure rate). **Sobol indices not implemented** |
+| Reproducibility + labelling | ✅ | same scenario + seed → identical results (tested); `params_hash`; every result carries `simulated: true` (DB CHECK) and a banner the UI always renders |
+| Scenario/run/compare API + Simulation Lab UI | ✅ | compare flags runs on different networks as not comparable |
+| Deterministic investigation reports (JSON + Markdown) | ✅ | no generated prose; claims with their resolved evidence excerpts, gaps, hypotheses, approvals, task table; `content_hash` identical when the investigation is unchanged (tested), new when inputs change; report access follows investigation membership |
+| Observatory: agent behaviour (tool calls, retries, denials, gate rejection rate, approvals) and stored model evaluations | ✅ | both read from real tables; model panel labelled "synthetic ground truth" |
+| Report approval/sign-off (`report:approve`), PDF export, simulation → investigation linkage, user-supplied network editor, DES for multi-product flows | ⬜ | not built |
+
+Known limits: the network is **synthetic or hand-supplied only** — it is deliberately not derived from the ingested real-world graph, because failure rates and recovery times would then look like estimates; failures are independent (no common-cause); no capacity, inventory or demand modelling; the UI can only create scenarios from a seeded generator plus a typed list of node ids (no network editor); simulation runs synchronously (≤ 20,000 trials, ≤ 200 nodes); the DES uses 500 trials regardless of the Monte Carlo count; `report:approve` exists as a permission but nothing consumes it yet.
+
+## Phase 7
+⬜ — see `docs/ROADMAP.md`: benchmarks, optimisation, e2e tests, polish. Still **not implemented**: OpenSearch/Neo4j/Kafka adapters, Search screen (Phase 2 spec, never built), Docker images never built.
 
 ## Deliberate deviations / decisions
 * **Dependencies added when used.** `three`, `maplibre-gl`, PyTorch, scikit-learn, NetworkX, PyMC, neo4j/opensearch/kafka clients are declared as optional extras (backend) or omitted (frontend) until the phase that uses them — avoiding unused dependencies.
@@ -180,7 +197,8 @@ All ⬜ — see `docs/ROADMAP.md`. In particular **not implemented**: OpenSearch
 13. **Security gaps:** upload scanning for malware is not done; no per-user quota on ingestion; `data_dir` holds generated synthetic files unencrypted.
 14. **Ops:** the Phase 2 pages poll (3–5 s); no SSE yet. Docker images still unbuilt.
 
-## Next: Phase 6 — simulation lab, reporting, observability
+## Next: Phase 7 — benchmark, optimise, end-to-end tests, polish
 
 15. **Phase 4:** see "Known limits" above — synchronous detection, no dataset_id on anomalies, escalation without approval workflow, no calibration of any score.
 16. **Phase 5:** see "Known limits" above — synchronous runs, fixed plan template, no LLM, no notes/hypothesis UI.
+17. **Phase 6:** see "Known limits" above — synthetic-only networks, independence assumption, no Sobol, no network editor, report:approve unused.

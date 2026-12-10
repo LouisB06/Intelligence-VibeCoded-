@@ -53,7 +53,7 @@ All reads are filtered by dataset permission; unreadable datasets return 404.
 `GET /investigations/{id}/tasks|events|evidence|hypotheses` · `POST /investigations/{id}/tasks/{t}/approve` ·
 `POST /investigations/{id}/notes` · `POST /investigations/{id}/hypotheses`.
 
-## Simulation & Reports (Phase 6)
+## Simulation & Reports (Phase 6 ✅ — `POST /sim/scenarios` takes `network` or `generate`; run takes `{trials}`; sensitivity is part of the run result, not a separate endpoint; also `GET /observatory/agents|models`)
 `POST /sim/scenarios` · `POST /sim/scenarios/{id}/run` · `GET /sim/runs/{id}` · `POST /sim/compare` ·
 `POST /sim/sensitivity` · `POST /investigations/{id}/report` · `GET /reports/{id}` (+ `?format=md|json`).
 

@@ -66,3 +66,15 @@ export interface InvFindings {
   hypotheses: { id: string; statement: string; status: string }[];
 }
 export interface InvEvidence { id: string; kind: string; excerpt: string; created_by: string | null }
+
+export interface SimNodeRes { id: string; name: string; unavailable: number; unavailable_ci95: [number, number]; baseline_unavailable: number; is_sink: boolean }
+export interface SimResults {
+  simulated: true; banner: string; seed: number; trials: number; sinks: number; nodes_total: number;
+  delivery_fraction: { baseline_mean: number; scenario_mean: number; delta_mean: number; delta_ci95: [number, number]; scenario_p5_p50_p95: number[]; ci_method: string };
+  node_unavailability: SimNodeRes[];
+  restoration_days: { trials: number; share_with_any_sink_down_at_start: number; median_given_down: number; p90_given_down: number; model: string };
+  single_points_of_failure: { id: string; name: string; sinks_lost: number; of_sinks: number }[];
+  sensitivity_one_at_a_time: { id: string; name: string; p_fail_from: number; p_fail_to: number; delivery_change: number }[];
+  assumptions: string[];
+}
+export interface SimScenario { id: string; name: string; seed: number; nodes: number; banner: string; disruptions: { node_id: string; p_fail: number }[]; network?: { nodes: { id: string; name: string; p_fail: number; recovery_days: number }[] } }

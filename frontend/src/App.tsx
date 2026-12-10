@@ -6,6 +6,7 @@ import type { Me } from "./lib/types";
 import { CommandCentre } from "./screens/CommandCentre";
 import { Discovery } from "./screens/Discovery";
 import { Investigations } from "./screens/Investigations";
+import { SimulationLab } from "./screens/SimulationLab";
 import { EntityGraph } from "./screens/EntityGraph";
 import { GlobalMap } from "./screens/GlobalMap";
 import { DataOps } from "./screens/DataOps";
@@ -30,7 +31,7 @@ export function App() {
           <Route path="investigations" element={<Investigations />} />
           <Route path="search" element={<Planned id="search" />} />
           <Route path="discovery" element={<Discovery />} />
-          <Route path="simulation" element={<Planned id="simulation" />} />
+          <Route path="simulation" element={<SimulationLab />} />
           <Route path="data" element={<DataOps />} />
           <Route path="observatory" element={<Observatory />} />
           <Route path="*" element={<Navigate to="/" replace />} />
