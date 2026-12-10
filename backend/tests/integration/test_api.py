@@ -45,14 +45,14 @@ def test_rbac_enforced(
 
 def test_active_ontology_is_seeded(client: TestClient, viewer: dict[str, str]) -> None:
     o = client.get(f"{P}/ontology", headers=viewer).json()
-    assert o["version"] == "1.0.0" and o["is_active"] and len(o["definition"]["entity_types"]) == 10
+    assert o["version"] == "1.1.0" and o["is_active"] and len(o["definition"]["entity_types"]) == 10
 
 
 def test_validate_endpoints(client: TestClient, analyst: dict[str, str]) -> None:
     ok = client.post(
         f"{P}/ontology/validate/entity", headers=analyst, json={"entity_type": "Person", "properties": {"name": "X"}}
     ).json()
-    assert ok["valid"] and ok["ontology_version"] == "1.0.0"
+    assert ok["valid"] and ok["ontology_version"] == "1.1.0"
     bad = client.post(
         f"{P}/ontology/validate/entity", headers=analyst, json={"entity_type": "Person", "properties": {}}
     ).json()
@@ -76,21 +76,21 @@ def test_ontology_publish_flow_and_audit(client: TestClient, admin: dict[str, st
     cur = client.get(f"{P}/ontology", headers=admin).json()["definition"]
     nxt = {
         **cur,
-        "version": "1.1.0",
+        "version": "1.2.0",
         "changelog": "add Vessel",
         "entity_types": [*cur["entity_types"], {"name": "Vessel", "properties": [{"name": "name", "required": True}]}],
     }
     assert client.post(f"{P}/ontology/versions", headers=analyst, json=nxt).status_code == 403
     r = client.post(f"{P}/ontology/versions", headers=admin, json=nxt)
     assert r.status_code == 201, r.text
-    assert client.get(f"{P}/ontology", headers=admin).json()["version"] == "1.1.0"
-    old = client.get(f"{P}/ontology/versions/1.0.0", headers=admin).json()
+    assert client.get(f"{P}/ontology", headers=admin).json()["version"] == "1.2.0"
+    old = client.get(f"{P}/ontology/versions/1.1.0", headers=admin).json()
     assert not old["is_active"] and len(old["definition"]["entity_types"]) == 10  # history preserved
     # duplicate version and insufficient bump are rejected
     assert client.post(f"{P}/ontology/versions", headers=admin, json=nxt).status_code == 422
     breaking = {
         **nxt,
-        "version": "1.2.0",
+        "version": "1.3.0",
         "entity_types": [e for e in nxt["entity_types"] if e["name"] != "Supplier"],
         "relationship_types": [r for r in nxt["relationship_types"] if r["name"] != "SUPPLIES"],
     }

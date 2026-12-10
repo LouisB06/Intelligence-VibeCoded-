@@ -13,8 +13,8 @@ _lon = P(name="longitude", type="number", minimum=-180, maximum=180)
 _ORG_LIKE = ("Organisation", "Company", "Supplier")
 
 DEFAULT_ONTOLOGY = Ontology(
-    version="1.0.0",
-    changelog="Initial ATLAS ontology: 10 entity types, 9 relationship types.",
+    version="1.1.0",
+    changelog="1.1.0: Supplier gains optional address (needed for entity resolution). 1.0.0: initial 10 entity / 9 relationship types.",
     entity_types=(
         EntityTypeDef(
             name="Person",
@@ -139,6 +139,7 @@ DEFAULT_ONTOLOGY = Ontology(
                 P(name="registration_id"),
                 P(name="lead_time_days", type="number", minimum=0),
                 P(name="country"),
+                _addr,
             ),
         ),
     ),
@@ -169,6 +170,7 @@ DEFAULT_ONTOLOGY = Ontology(
             source_types=("*",),
             target_types=("*",),
             directed=False,
+            properties=(P(name="role"),),
         ),
         RelationshipTypeDef(
             name="SUPPLIES",

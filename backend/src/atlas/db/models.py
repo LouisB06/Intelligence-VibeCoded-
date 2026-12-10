@@ -113,6 +113,9 @@ class IngestionJob(Base):
     records_total: Mapped[int] = mapped_column(Integer, default=0)
     records_accepted: Mapped[int] = mapped_column(Integer, default=0)
     records_rejected: Mapped[int] = mapped_column(Integer, default=0)
+    records_duplicate: Mapped[int] = mapped_column(Integer, default=0)  # exact re-ingest of an identical record
+    config: Mapped[dict[str, Any]] = mapped_column(JSONType, default=dict)  # mapping used (reproducibility)
+    created_by: Mapped[str | None] = mapped_column(String(64))
     quality_score: Mapped[float | None] = mapped_column(Float)
     schema_fingerprint: Mapped[str | None] = mapped_column(String(64))
     error_summary: Mapped[str | None] = mapped_column(Text)
@@ -140,6 +143,7 @@ class RawRecord(Base):
     job_id: Mapped[str] = mapped_column(ForeignKey("ingestion_job.id"), index=True)
     source_id: Mapped[str] = mapped_column(ForeignKey("data_source.id"))
     ingested_at: Mapped[datetime] = mapped_column(UTCDateTime, default=utcnow)
+    external_id: Mapped[str | None] = mapped_column(String(128), index=True)  # id within the source system
     content_hash: Mapped[str] = mapped_column(String(64))
     payload: Mapped[dict[str, Any]] = mapped_column(JSONType)
     normalized: Mapped[dict[str, Any] | None] = mapped_column(JSONType)
@@ -305,6 +309,15 @@ class Document(Base):
     content_hash: Mapped[str] = mapped_column(String(64))
 
 
+class SyntheticTruth(Base):
+    """Ground-truth label for synthetic entities (never consulted by ER itself; used only for evaluation)."""
+
+    __tablename__ = "synthetic_truth"
+
+    entity_id: Mapped[str] = mapped_column(ForeignKey("entity.id", ondelete="CASCADE"), primary_key=True)
+    true_id: Mapped[str] = mapped_column(String(32), index=True)
+
+
 # ---------------------------------------------------------- entity resolution
 class ERCandidate(Base):
     __tablename__ = "er_candidate"
@@ -327,6 +340,23 @@ class ERCandidate(Base):
     decided_by: Mapped[str | None] = mapped_column(String(64))
     decided_at: Mapped[datetime | None] = mapped_column(UTCDateTime)
     decision_note: Mapped[str | None] = mapped_column(Text)
+
+
+class ERRun(Base):
+    """One execution of the entity-resolution engine (runs in the background; the UI polls this row)."""
+
+    __tablename__ = "er_run"
+    __table_args__ = (CheckConstraint(_in("status", ("QUEUED", "RUNNING", "SUCCEEDED", "FAILED")), name="status"),)
+
+    id: Mapped[str] = _pk()
+    status: Mapped[str] = mapped_column(String(16), default="QUEUED")
+    dataset_id: Mapped[str] = mapped_column(ForeignKey("dataset.id"))
+    created_by: Mapped[str | None] = mapped_column(String(64))
+    created_at: Mapped[datetime] = _ts()
+    finished_at: Mapped[datetime | None] = mapped_column(UTCDateTime)
+    params: Mapped[dict[str, Any]] = mapped_column(JSONType, default=dict)
+    summary: Mapped[dict[str, Any] | None] = mapped_column(JSONType)
+    error: Mapped[str | None] = mapped_column(Text)
 
 
 class ERMerge(Base):

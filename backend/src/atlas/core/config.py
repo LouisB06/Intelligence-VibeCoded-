@@ -35,6 +35,13 @@ class Settings(BaseSettings):
     max_upload_mb: int = Field(default=50, ge=1)
     cors_origins: list[str] = ["http://localhost:5173"]
 
+    data_dir: str = "./data"
+    # Remote ingestion is deny-by-default. Hosts must be listed explicitly; DB sources are selected by alias only
+    # (connection strings never travel through the API).
+    ingest_rest_allowed_hosts: list[str] = []
+    ingest_db_aliases: dict[str, str] = {}
+    ingest_rest_max_mb: int = Field(default=20, ge=1)
+
     bootstrap_admin_password: SecretStr | None = None
 
     @model_validator(mode="after")

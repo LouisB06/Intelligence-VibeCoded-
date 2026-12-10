@@ -22,7 +22,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-dev = ["pytest>=8", "pytest-cov", "ruff", "mypy", "types-jsonschema"]
+dev = ["pytest>=8", "pytest-cov", "ruff", "mypy", "types-jsonschema", "types-defusedxml"]
 # Later phases (declared now so the dependency surface is explicit):
 ml = ["numpy", "scikit-learn", "networkx", "pymc", "torch"]
 full = ["neo4j>=5", "opensearch-py>=2", "aiokafka>=0.10"]
@@ -46,7 +46,7 @@ src = ["src", "tests"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B", "SIM"]
-ignore = ["B008"]  # FastAPI Depends() in defaults
+ignore = ["B008", "E501"]  # B008: FastAPI Depends(); E501: ruff format owns wrapping
 
 [tool.mypy]
 python_version = "3.11"

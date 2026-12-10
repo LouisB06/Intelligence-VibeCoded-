@@ -138,7 +138,7 @@ def test_integrity_rejects_bad_semver_and_cycles() -> None:
 
 def test_classify_additive_is_minor() -> None:
     new = _with(
-        version="1.1.0",
+        version="1.2.0",
         entity_types=(
             *DEFAULT_ONTOLOGY.entity_types,
             EntityTypeDef(name="Vessel", properties=(PropertyDef(name="name", required=True),)),
@@ -150,7 +150,7 @@ def test_classify_additive_is_minor() -> None:
 
 def test_classify_removal_is_major_and_minor_bump_rejected() -> None:
     new = _with(
-        version="1.1.0",
+        version="1.2.0",
         entity_types=tuple(e for e in DEFAULT_ONTOLOGY.entity_types if e.name != "Supplier"),
         relationship_types=tuple(r for r in DEFAULT_ONTOLOGY.relationship_types if r.name != "SUPPLIES"),
     )
@@ -170,7 +170,7 @@ def test_new_required_property_is_major() -> None:
 
 
 def test_version_must_increase() -> None:
-    assert "version_not_increasing" in codes(check_version_bump(DEFAULT_ONTOLOGY, _with(version="1.0.0")))
+    assert "version_not_increasing" in codes(check_version_bump(DEFAULT_ONTOLOGY, _with(version="1.1.0")))
 
 
 def test_hash_ignores_metadata_but_not_structure() -> None:
