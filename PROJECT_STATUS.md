@@ -134,8 +134,28 @@ Known limits: detectors are simple thresholds with no calibrated confidence; bel
 
 **Phase 2 bug fixed during this phase:** synthetic output folders were named after the post-scaling scale (always 1.0), so a small world overwrote a larger one's `truth.json`; now keyed by person/org counts.
 
-## Phases 5–7
-All ⬜ — see `docs/ROADMAP.md`. In particular **not implemented**: OpenSearch/Kafka adapters, agents, simulation, reports. Their UI screens show an explicit
+## Phase 5 — Agents, orchestration, verification (quick pass)
+**Verification:** 118 backend tests pass on SQLite (the 11 new agent tests also on PostgreSQL 16), ruff + mypy clean; frontend 32 tests, build OK. Not exercised in a real browser.
+
+**Design (ADR-0004):** agents are *deterministic and tool-driven*; there is **no LLM** in this phase. That is deliberate (auditability, no fabricated sources) and is stated on the screen.
+
+| Capability | Status | Notes |
+|---|---|---|
+| Seven specialist agents: graph_explorer, anomaly_analyst, entity_resolver, reasoner, verifier, escalation_officer, synthesiser | ✅ | each is a capability set over the tool registry, not free-form code |
+| Permissioned tool registry (side-effect class READ / WRITE_INTERNAL / CONSEQUENTIAL, required user permission, allowed agents) | ✅ | a call needs **both** the agent's capability and the user's permission; denials are permanent, logged and audited. *A test caught consequential tools being parked for approval before the capability check — fixed.* |
+| DAG orchestrator: dependency order, retry (max 3, transient errors only), skip dependants of failures, soft deps for verifier/synthesiser so failures surface as reported gaps | ✅ | runs synchronously inside the request; investigation status AWAITING_APPROVAL / COMPLETED / FAILED |
+| Evidence gate | ✅ | a claim is accepted only if it has text, a method, epistemic status INFERRED/UNKNOWN (agents can never assert VERIFIED or HYPOTHESIS), and cites evidence that exists **and was gathered in this investigation**. Tested with a deliberately dishonest tool and with evidence from another investigation |
+| Human approval for consequential actions | ✅ | `anomaly.escalate` parks until someone with `agent:approve` decides; the investigation's creator cannot approve (two-person rule); approve/reject audited; reject skips the task and the run completes |
+| Explicit INSUFFICIENT_EVIDENCE outcome and information gaps | ✅ | no substantive claims → outcome says so; truncated neighbourhoods, missing detection runs, failed tools and "no path found" are listed as gaps (absence of a path is not proof of no connection) |
+| Hypotheses (analyst-authored) | ✅ | status derived from linked evidence: SUPPORTED / REFUTED / INSUFFICIENT_EVIDENCE, conflict → OPEN for the analyst; linking is gated by the same evidence rule |
+| Investigation ACL (creator OWNER, members, admin) + dataset scope | ✅ | non-members get 404; scope = chosen datasets ∩ the runner's grants |
+| Append-only event log, evidence list, findings API; Investigation Workspace UI | ✅ | `/investigations/{id}/events|evidence|findings` |
+| Notes endpoint, report generation, SSE progress, LLM planner behind a port | ⬜ | not built (reports are Phase 6) |
+
+Known limits: the plan is a fixed template per subject (no dynamic re-planning); claims about record counts are labelled UNKNOWN because the underlying data is unverified; belief claims inherit the Phase 4 assumptions; the run is synchronous and a long run blocks its request; approval resumes the run in the approver's request using the approver's permissions and dataset grants; no per-task timeout; evidence rows have no dataset column, so investigation membership is tracked through the event log; the Workspace has no hypothesis/notes UI yet (API only).
+
+## Phases 6–7
+All ⬜ — see `docs/ROADMAP.md`. In particular **not implemented**: OpenSearch/Kafka adapters, simulation, reports. Their UI screens show an explicit
 "not implemented" panel; Command Centre feeds for them are intentionally empty.
 
 ## Deliberate deviations / decisions
@@ -160,6 +180,7 @@ All ⬜ — see `docs/ROADMAP.md`. In particular **not implemented**: OpenSearch
 13. **Security gaps:** upload scanning for malware is not done; no per-user quota on ingestion; `data_dir` holds generated synthetic files unencrypted.
 14. **Ops:** the Phase 2 pages poll (3–5 s); no SSE yet. Docker images still unbuilt.
 
-## Next: Phase 5 — agents, orchestration and verification (evidence gate, human approval)
+## Next: Phase 6 — simulation lab, reporting, observability
 
 15. **Phase 4:** see "Known limits" above — synchronous detection, no dataset_id on anomalies, escalation without approval workflow, no calibration of any score.
+16. **Phase 5:** see "Known limits" above — synchronous runs, fixed plan template, no LLM, no notes/hypothesis UI.

@@ -56,3 +56,13 @@ export interface Anomaly {
   origin: Origin; reviewed_by: string | null; note: string | null; confidence: number | null; confidence_method: string | null;
 }
 export interface DetectorEval { metric: string; planted: number; found: number; recall: number; flagged: number; flagged_touching_planted: number; precision: number }
+
+export interface InvTask { id: string; agent: string; tool: string; status: string; depends_on: string[]; attempts: number; requires_approval: boolean; approved_by: string | null; error: string | null; result: Record<string, unknown> | null }
+export interface InvDetail { id: string; title: string; objective: string; status: string; created_by: string; dataset_scope: string[]; tasks: InvTask[] }
+export interface InvFindings {
+  claims: { text: string; method: string; epistemic: string; evidence_ids: string[]; agent: string }[];
+  rejected: { reason: string; text: string }[];
+  summary: { outcome: string; information_gaps: string[]; statement: string; accepted_claims: number; rejected_claims: number } | null;
+  hypotheses: { id: string; statement: string; status: string }[];
+}
+export interface InvEvidence { id: string; kind: string; excerpt: string; created_by: string | null }

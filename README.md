@@ -7,7 +7,7 @@ resolving duplicate identities, surfacing anomalies, running supervised investig
 with provenance and epistemic status (`VERIFIED` / `INFERRED` / `HYPOTHESIS` / `UNKNOWN`) on everything.
 It uses **public and synthetic data only**; all synthetic/simulated content is labelled as such.
 
-**Current state: Phases 1–4 of 7 are built** (data fusion, entity resolution, bitemporal graph and map, anomaly detection with source-reliability reasoning; Phases 3–4 are quick passes with stated limits). You can load real open data (GLEIF company
+**Current state: Phases 1–5 of 7 are built** (data fusion, entity resolution, bitemporal graph and map, anomaly detection, source-reliability reasoning, and evidence-gated deterministic investigation agents with human approval; Phases 3–5 are quick passes with stated limits). You can load real open data (GLEIF company
 registry), generate a labelled-SYNTHETIC world, or upload your own CSV/JSON/XML/PDF, watch ingestion jobs, and review duplicate-entity
 candidates with field-by-field evidence, explore the graph as of any date, and review flagged anomalies in the Discovery Centre. See [`PROJECT_STATUS.md`](PROJECT_STATUS.md) for exactly what works, what is measured, and what is
 not built. Unbuilt screens say so on-screen and show no placeholder data.

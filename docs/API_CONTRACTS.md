@@ -48,7 +48,7 @@ All reads are filtered by dataset permission; unreadable datasets return 404.
 **Phase 4 ✅ (note: run is `POST /discovery/run`; also `GET /discovery/evaluation`, `GET /reasoning/sources`, `GET /reasoning/relationships/{id}/belief`, `POST /reasoning/relationships/{id}/assess`.)** `GET /anomalies` · `POST /anomalies/run` · `POST /anomalies/{id}/action` {INVESTIGATE|DISMISS|ESCALATE} ·
 `POST /reasoning/combine-evidence` · `GET /reasoning/calibration` · `GET /sources/{id}/reliability`.
 
-## Investigations (Phase 5)
+## Investigations (Phase 5 ✅ — approval is `POST /investigations/{id}/tasks/{t}/decision` {APPROVE|REJECT}; also `/evidence` (POST analyst evidence), `/findings`, `/members`; notes not built)
 `POST /investigations` · `GET /investigations[/{id}]` · `POST /investigations/{id}/start` ·
 `GET /investigations/{id}/tasks|events|evidence|hypotheses` · `POST /investigations/{id}/tasks/{t}/approve` ·
 `POST /investigations/{id}/notes` · `POST /investigations/{id}/hypotheses`.
