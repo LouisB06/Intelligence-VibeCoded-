@@ -201,7 +201,7 @@ The two bold rows are the known slow spots and are **not** fixed: hubs aggregate
 2. **Docker images never built**; the compose file is only schema-validated.
 3. **Slow paths:** hubs (770 ms), no-path search (5 s), detection graph load (19 s) — all single-process, in-memory.
 4. **Neo4j / OpenSearch / Kafka projections are not implemented** (PostgreSQL is the only store; ADR-0001).
-5. **Search screen** not built; **notes** endpoint and hypothesis UI missing; no simulation network editor; no Sobol sensitivity; `report:approve` unused.
+5. **Search** is name-substring search only (no full-text/fuzzy/semantic; needs the OpenSearch index); **notes** endpoint and hypothesis UI missing; no simulation network editor; no Sobol sensitivity; `report:approve` unused.
 6. **All accuracy figures are against synthetic ground truth** and the planted anomalies share a generator with the detectors, so recall is optimistic; hub/supplier detector precision is ≈ 9 %.
 7. **Operational:** ingestion, detection, investigations and simulations run inside the request or FastAPI background tasks (no queue; a restart loses a running job); no malware scanning of uploads; no user-management API.
 8. **No calibration** of any score; Phase 2 ER posteriors are mid-range under-confident, Phase 4 confidence is NULL by design.

@@ -38,13 +38,14 @@ describe("NotImplemented", () => {
 });
 
 describe("Shell navigation", () => {
-  it("exposes all nine screens and marks unbuilt ones", () => {
+  it("exposes all nine screens, none marked unbuilt", () => {
     useAuth.setState({ token: "t", me: { id: "1", username: "alice", role: "admin", permissions: [] } });
     vi.spyOn(globalThis, "fetch").mockResolvedValue(new Response("{}", { status: 200 }));
     render(<MemoryRouter><Shell /></MemoryRouter>);
     expect(NAV).toHaveLength(9);
     for (const n of NAV) expect(screen.getByRole("link", { name: new RegExp(n.label) })).toBeInTheDocument();
-    expect(screen.getAllByTitle(/Not implemented/)).toHaveLength(NAV.filter((n) => n.phase > 0).length);
+    expect(screen.queryAllByTitle(/Not implemented/)).toHaveLength(0);
+    expect(NAV.every((n) => n.phase === 0)).toBe(true);
   });
 });
 

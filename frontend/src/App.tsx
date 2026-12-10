@@ -7,12 +7,12 @@ import { CommandCentre } from "./screens/CommandCentre";
 import { Discovery } from "./screens/Discovery";
 import { Investigations } from "./screens/Investigations";
 import { SimulationLab } from "./screens/SimulationLab";
+import { Search } from "./screens/Search";
 import { EntityGraph } from "./screens/EntityGraph";
 import { GlobalMap } from "./screens/GlobalMap";
 import { DataOps } from "./screens/DataOps";
 import { Login } from "./screens/Login";
 import { Observatory } from "./screens/Observatory";
-import { Planned } from "./screens/Planned";
 import { useAuth } from "./stores/auth";
 
 export function App() {
@@ -29,7 +29,7 @@ export function App() {
           <Route path="map" element={<GlobalMap />} />
           <Route path="graph" element={<EntityGraph />} />
           <Route path="investigations" element={<Investigations />} />
-          <Route path="search" element={<Planned id="search" />} />
+          <Route path="search" element={<Search />} />
           <Route path="discovery" element={<Discovery />} />
           <Route path="simulation" element={<SimulationLab />} />
           <Route path="data" element={<DataOps />} />
