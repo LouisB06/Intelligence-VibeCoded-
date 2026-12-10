@@ -39,6 +39,7 @@ class Settings(BaseSettings):
     # Remote ingestion is deny-by-default. Hosts must be listed explicitly; DB sources are selected by alias only
     # (connection strings never travel through the API).
     ingest_rest_allowed_hosts: list[str] = []
+    collect_allowed_hosts: list[str] = ["api.gleif.org"]  # hosts the open-data collectors may contact
     ingest_db_aliases: dict[str, str] = {}
     ingest_rest_max_mb: int = Field(default=20, ge=1)
 
